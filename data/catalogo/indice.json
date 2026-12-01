@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-11-30T03:38:03.507Z",
- "totale": 650439,
+ "aggiornato": "2026-12-01T01:20:49.302Z",
+ "totale": 650440,
  "con_autori": 37295,
  "miniati": 11029,
  "musica": 21137,
- "manoscritti": 537571,
+ "manoscritti": 537572,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -57,7 +57,7 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26473
+   "codici": 26474
   },
   "de": {
    "nome": "tedesco",
@@ -105,7 +105,7 @@
   },
   "en": {
    "nome": "inglese",
-   "codici": 7158
+   "codici": 7159
   },
   "cop": {
    "nome": "copto",
@@ -461,7 +461,7 @@
   },
   "carta_stampa": {
    "nome": "carte a stampa",
-   "codici": 3215
+   "codici": 3216
   },
   "incunabolo": {
    "nome": "incunaboli",
@@ -5622,6 +5622,7 @@
   "Mannheim, Reiss-Engelhorn-Mus.; Mannheim, Reiss-Engelhorn-Mus. (Kopie)",
   "Mannheim, Reiss-Engelhorn-Mus.; Ubstadt-Weiher, Stettfeld, Römermus. (Kopie)",
   "Mantova, Mus. P.zzo Ducale",
+  "Manuscripts and Archives, New Haven",
   "Marbach/Neckar, Alexanderkirche, vermauert",
   "Maria Saal, Arndorf, Karner, bei",
   "Maria Saal, Karnburg, Annenkapelle",
@@ -8319,9 +8320,9 @@
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
-   "codici": 2980,
+   "codici": 2981,
    "carte": 167,
-   "carte_stampa": 50,
+   "carte_stampa": 51,
    "miniati": 514,
    "musica": 164,
    "papiri": 0,
@@ -8331,8 +8332,8 @@
    "edizioni_principi": 0,
    "con_autori": 627,
    "lingue": {
-    "fr": 168,
-    "en": 588,
+    "fr": 169,
+    "en": 589,
     "nl": 25,
     "xx": 71,
     "la": 1450,
@@ -9782,7 +9783,7 @@
    "lingue": {
     "grc": 38
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 523 https://opac.kalambakalibrary.org/iguana/iiif/3_28/manifest",
    "prefissi": [
     "rousanou-"
    ],
@@ -10772,7 +10773,7 @@
   {
    "file": "indice/yale-0.json",
    "fonte": "yale",
-   "righe": 2980
+   "righe": 2981
   },
   {
    "file": "indice/penn-0.json",
@@ -12520,6 +12521,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -14267,7 +14269,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1454,
+  "biblioteche": 1455,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -18754,6 +18756,7 @@
   null,
   null,
   null,
+  "new-haven",
   null,
   null,
   null,
@@ -21890,6 +21893,7 @@
   1,
   1,
   2,
+  1,
   1,
   1,
   1,
