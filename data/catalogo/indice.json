@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-03T03:17:10.080Z",
- "totale": 650011,
- "con_autori": 37295,
- "miniati": 11027,
- "musica": 21137,
- "manoscritti": 537143,
+ "aggiornato": "2026-12-03T03:43:49.204Z",
+ "totale": 650097,
+ "con_autori": 37338,
+ "miniati": 11028,
+ "musica": 21141,
+ "manoscritti": 537229,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,15 +37,15 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106181
+   "codici": 106244
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58927
+   "codici": 58912
   },
   "grc": {
    "nome": "greco",
-   "codici": 40134
+   "codici": 40136
   },
   "ar": {
    "nome": "arabo",
@@ -57,15 +57,15 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26474
+   "codici": 26477
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23313
+   "codici": 23335
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21191
+   "codici": 21193
   },
   "he": {
    "nome": "ebraico",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4928
+   "codici": 4951
   },
   "bo": {
    "nome": "tibetano",
@@ -137,7 +137,7 @@
   },
   "tr": {
    "nome": "turco",
-   "codici": 2769
+   "codici": 2776
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -169,7 +169,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 865
+   "codici": 864
   },
   "akk": {
    "nome": "accadico",
@@ -435,25 +435,25 @@
  "categorie": {
   "classico-latino": {
    "nome": "classici latini",
-   "codici": 7840
+   "codici": 7839
   },
   "classico-greco": {
    "nome": "classici greci",
-   "codici": 7433
+   "codici": 7449
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15707
+   "codici": 15724
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9768
+   "codici": 9781
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531807
+   "codici": 531893
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -881,7 +881,7 @@
    "nome": "Donato",
    "latino": "Donatus",
    "categoria": "classico-latino",
-   "codici": 339,
+   "codici": 338,
    "forme": [
     "Donati",
     "Donat",
@@ -1624,7 +1624,7 @@
    "nome": "Aristotele",
    "latino": "Aristoteles",
    "categoria": "classico-greco",
-   "codici": 2325,
+   "codici": 2330,
    "forme": [
     "Aristotelis",
     "Aristotle",
@@ -1808,7 +1808,7 @@
    "nome": "Luciano di Samosata",
    "latino": "Lucianus",
    "categoria": "classico-greco",
-   "codici": 127,
+   "codici": 128,
    "forme": [
     "Luciani",
     "Lukian",
@@ -1966,7 +1966,7 @@
    "nome": "Galeno",
    "latino": "Galenus",
    "categoria": "classico-greco",
-   "codici": 533,
+   "codici": 534,
    "forme": [
     "Galeni",
     "Galen",
@@ -1979,7 +1979,7 @@
    "nome": "Ippocrate",
    "latino": "Hippocrates",
    "categoria": "classico-greco",
-   "codici": 423,
+   "codici": 425,
    "forme": [
     "Hippocratis",
     "Hippokrates",
@@ -1992,7 +1992,7 @@
    "nome": "Tolomeo",
    "latino": "Ptolemaeus",
    "categoria": "classico-greco",
-   "codici": 271,
+   "codici": 276,
    "forme": [
     "Claudius Ptolemaeus",
     "Claudii Ptolemaei",
@@ -2184,7 +2184,7 @@
    "nome": "Plotino",
    "latino": "Plotinus",
    "categoria": "classico-greco",
-   "codici": 34,
+   "codici": 35,
    "forme": [
     "Plotini",
     "Plotin",
@@ -2380,7 +2380,7 @@
    "nome": "Ateneo",
    "latino": "Athenaeus",
    "categoria": "classico-greco",
-   "codici": 5,
+   "codici": 6,
    "forme": [
     "Athenaeus Naucratita",
     "Ateneo di Naucrati",
@@ -2437,7 +2437,7 @@
    "nome": "Agostino",
    "latino": "Augustinus",
    "categoria": "cristiano",
-   "codici": 2978,
+   "codici": 2985,
    "forme": [
     "Augustini",
     "Augustino",
@@ -2457,7 +2457,7 @@
    "nome": "Girolamo",
    "latino": "Hieronymus",
    "categoria": "cristiano",
-   "codici": 1385,
+   "codici": 1389,
    "forme": [
     "Hieronymi",
     "Hieronymo",
@@ -2477,7 +2477,7 @@
    "nome": "Ambrogio",
    "latino": "Ambrosius",
    "categoria": "cristiano",
-   "codici": 431,
+   "codici": 432,
    "forme": [
     "Ambrosii",
     "Ambrosio",
@@ -2494,7 +2494,7 @@
    "nome": "Gregorio Magno",
    "latino": "Gregorius Magnus",
    "categoria": "cristiano",
-   "codici": 958,
+   "codici": 959,
    "forme": [
     "Gregorii Magni",
     "Gregorius I papa",
@@ -2530,7 +2530,7 @@
    "nome": "Gregorio di Nazianzo",
    "latino": "Gregorius Nazianzenus",
    "categoria": "cristiano",
-   "codici": 527,
+   "codici": 529,
    "forme": [
     "Gregorii Nazianzeni",
     "Gregorius Theologus",
@@ -2549,7 +2549,7 @@
    "nome": "Giovanni Crisostomo",
    "latino": "Iohannes Chrysostomus",
    "categoria": "cristiano",
-   "codici": 1251,
+   "codici": 1252,
    "forme": [
     "Ioannes Chrysostomus",
     "Johannes Chrysostomus",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7145,
+   "codici": 7147,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -2686,7 +2686,7 @@
    "nome": "Origene",
    "latino": "Origenes",
    "categoria": "cristiano",
-   "codici": 347,
+   "codici": 348,
    "forme": [
     "Origenis",
     "Origen",
@@ -2727,7 +2727,7 @@
    "nome": "Gregorio di Nissa",
    "latino": "Gregorius Nyssenus",
    "categoria": "cristiano",
-   "codici": 265,
+   "codici": 266,
    "forme": [
     "Gregorii Nysseni",
     "Gregory of Nyssa",
@@ -2771,7 +2771,7 @@
    "nome": "Isidoro di Siviglia",
    "latino": "Isidorus Hispalensis",
    "categoria": "medievale",
-   "codici": 689,
+   "codici": 691,
    "forme": [
     "Isidori Hispalensis",
     "Isidore of Seville",
@@ -2783,7 +2783,7 @@
    "nome": "Beda",
    "latino": "Beda Venerabilis",
    "categoria": "medievale",
-   "codici": 737,
+   "codici": 738,
    "forme": [
     "Bedae",
     "Beda il Venerabile",
@@ -2797,7 +2797,7 @@
    "nome": "Alcuino",
    "latino": "Alcuinus",
    "categoria": "medievale",
-   "codici": 293,
+   "codici": 295,
    "forme": [
     "Alcuini",
     "Alcuin",
@@ -2879,7 +2879,7 @@
    "nome": "Pietro Comestore",
    "latino": "Petrus Comestor",
    "categoria": "medievale",
-   "codici": 231,
+   "codici": 232,
    "forme": [
     "Petri Comestoris",
     "Peter Comestor",
@@ -2919,7 +2919,7 @@
    "nome": "Graziano",
    "latino": "Gratianus",
    "categoria": "medievale",
-   "codici": 252,
+   "codici": 256,
    "forme": [
     "Gratiani",
     "Gratian",
@@ -2944,7 +2944,7 @@
    "nome": "Corpus iuris civilis (Giustiniano)",
    "latino": "Corpus iuris civilis",
    "categoria": "medievale",
-   "codici": 750,
+   "codici": 751,
    "forme": [
     "Iustinianus",
     "Justinianus",
@@ -2960,7 +2960,7 @@
    "nome": "Bonaventura",
    "latino": "Bonaventura",
    "categoria": "medievale",
-   "codici": 521,
+   "codici": 522,
    "forme": [
     "Bonaventurae",
     "Bonaventure",
@@ -3104,7 +3104,7 @@
    "nome": "Francesco Petrarca",
    "latino": "Franciscus Petrarca",
    "categoria": "medievale",
-   "codici": 462,
+   "codici": 463,
    "forme": [
     "Francisci Petrarcae",
     "Petrarca",
@@ -3170,7 +3170,7 @@
    "nome": "Benedetto da Norcia",
    "latino": "Benedictus de Nursia",
    "categoria": "cristiano",
-   "codici": 106,
+   "codici": 107,
    "forme": [
     "Benedicti de Nursia",
     "Benedict of Nursia",
@@ -3259,7 +3259,7 @@
    "nome": "Avicenna",
    "latino": "Avicenna",
    "categoria": "medievale",
-   "codici": 568,
+   "codici": 570,
    "forme": [
     "Avicennae",
     "Ibn Sina",
@@ -3284,7 +3284,7 @@
    "nome": "Giovanni di Sacrobosco",
    "latino": "Iohannes de Sacrobosco",
    "categoria": "medievale",
-   "codici": 198,
+   "codici": 199,
    "forme": [
     "Johannes de Sacrobosco",
     "Ioannes de Sacro Bosco",
@@ -4970,6 +4970,7 @@
   "Djemila, Musée, vor",
   "Dokumentationsstelle Oberer Zürichsee, Wädenswil",
   "Dole, Mus. des Beaux-Arts",
+  "Dombibliothek, Freising",
   "Dominikanerinnenkloster St. Katharina, Wil",
   "Domschatz der St.-Ursen-Kathedrale, Solothurn",
   "Donaueschingen, Fürstenberg-Slg.",
@@ -5238,6 +5239,8 @@
   "Hr. Khasbat, Amphitheater",
   "Hr. Makter",
   "Hr. Mest",
+  "https://catalog.princeton.edu/catalog/9962674123506421",
+  "https://catalog.princeton.edu/catalog/9963567263506421",
   "Huerta de Rey, Peñalba de Castro, Mus. Monográf. Clunia",
   "Huesca, Museo; La Puebla de Castro (Kopie)",
   "Husitské muzeum v Táboře, Tábor",
@@ -7372,7 +7375,7 @@
  "fonti": {
   "heidelberg": {
    "nome": "Heidelberg (digi.ub.uni-heidelberg.de)",
-   "codici": 7773,
+   "codici": 7782,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 18,
@@ -7384,7 +7387,7 @@
    "edizioni_principi": 0,
    "con_autori": 441,
    "lingue": {
-    "de": 1473,
+    "de": 1482,
     "la": 1305,
     "ar": 308,
     "he": 48,
@@ -7394,7 +7397,6 @@
     "grc": 3359,
     "cop": 1368,
     "xx": 70,
-    "en": 7,
     "peo": 56,
     "tr": 32,
     "fa": 4,
@@ -7402,7 +7404,8 @@
     "cs": 1,
     "it": 7,
     "es": 3,
-    "nl": 10
+    "nl": 10,
+    "en": 6
    },
    "esito": "ok",
    "prefissi": [
@@ -7462,24 +7465,24 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 28816,
+   "codici": 28871,
    "carte": 197,
    "carte_stampa": 1,
    "miniati": 1158,
-   "musica": 8805,
+   "musica": 8808,
    "papiri": 93,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 2652,
+   "con_autori": 2661,
    "lingue": {
     "?": 5807,
     "it": 529,
-    "de": 11328,
-    "la": 8487,
+    "de": 11338,
+    "la": 8533,
     "fr": 959,
-    "xx": 374,
+    "xx": 375,
     "en": 138,
     "he": 540,
     "sv": 7,
@@ -7532,7 +7535,7 @@
   },
   "berlino": {
    "nome": "Staatsbibliothek zu Berlin (digital.staatsbibliothek-berlin.de)",
-   "codici": 3340,
+   "codici": 3361,
    "carte": 4,
    "carte_stampa": 0,
    "miniati": 2,
@@ -7542,18 +7545,18 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 333,
+   "con_autori": 338,
    "lingue": {
-    "la": 729,
-    "de": 1610,
+    "la": 741,
+    "de": 1612,
     "en": 13,
-    "fr": 99,
+    "fr": 102,
     "xx": 44,
     "he": 7,
-    "grc": 25,
+    "grc": 27,
     "nl": 35,
     "it": 96,
-    "?": 749,
+    "?": 753,
     "sv": 8,
     "cu": 47,
     "oc": 1,
@@ -7644,7 +7647,7 @@
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
-   "codici": 68446,
+   "codici": 68447,
    "carte": 85,
    "carte_stampa": 2,
    "miniati": 1968,
@@ -7654,10 +7657,10 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 9628,
+   "con_autori": 9629,
    "lingue": {
     "fr": 19837,
-    "la": 13167,
+    "la": 13168,
     "grc": 4110,
     "?": 4283,
     "he": 1567,
@@ -8281,8 +8284,8 @@
    "edizioni_principi": 0,
    "con_autori": 757,
    "lingue": {
-    "?": 1429,
-    "la": 2126,
+    "?": 1428,
+    "la": 2127,
     "fr": 204,
     "es": 51,
     "it": 206,
@@ -8309,7 +8312,7 @@
     "ru": 2,
     "syr": 4
    },
-   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)",
+   "esito": "errore: fetch failed",
    "prefissi": [
     "onb-"
    ],
@@ -8456,32 +8459,32 @@
    "codici": 7847,
    "carte": 43,
    "carte_stampa": 1,
-   "miniati": 22,
-   "musica": 228,
+   "miniati": 23,
+   "musica": 229,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 945,
+   "con_autori": 970,
    "lingue": {
     "la": 2561,
     "it": 277,
     "fr": 312,
-    "en": 175,
+    "en": 176,
     "es": 95,
-    "de": 92,
-    "xx": 335,
-    "nl": 65,
+    "de": 93,
+    "xx": 336,
+    "nl": 64,
     "ar": 3148,
     "hy": 23,
     "grc": 107,
     "oc": 4,
     "cu": 4,
-    "fa": 265,
+    "fa": 288,
     "he": 956,
     "pt": 8,
-    "tr": 156,
+    "tr": 163,
     "cop": 6,
     "arc": 125,
     "sa": 13,
@@ -8494,10 +8497,10 @@
     "jv": 2,
     "pi": 3,
     "my": 1,
-    "?": 26,
     "ms": 3,
     "ko": 2,
     "gez": 21,
+    "?": 11,
     "cs": 1,
     "hu": 1,
     "ban": 2
@@ -10347,12 +10350,12 @@
    "incunaboli": 15590,
    "stampe": 72,
    "edizioni_principi": 172,
-   "con_autori": 4906,
+   "con_autori": 4908,
    "lingue": {
     "grc": 178,
-    "la": 6501,
+    "la": 6504,
     "de": 825,
-    "?": 7100,
+    "?": 7097,
     "it": 303,
     "es": 28,
     "fr": 726,
@@ -10595,7 +10598,7 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1672,
+   "con_autori": 1673,
    "lingue": {
     "la": 21051,
     "it": 470,
@@ -10633,7 +10636,7 @@
   {
    "file": "indice/heidelberg-0.json",
    "fonte": "heidelberg",
-   "righe": 7773
+   "righe": 7782
   },
   {
    "file": "indice/ecodices-0.json",
@@ -10648,12 +10651,12 @@
   {
    "file": "indice/bsb-1.json",
    "fonte": "bsb",
-   "righe": 8816
+   "righe": 8871
   },
   {
    "file": "indice/berlino-0.json",
    "fonte": "berlino",
-   "righe": 3340
+   "righe": 3361
   },
   {
    "file": "indice/bodleian-0.json",
@@ -10678,7 +10681,7 @@
   {
    "file": "indice/gallica-3.json",
    "fonte": "gallica",
-   "righe": 8446
+   "righe": 8447
   },
   {
    "file": "indice/laurenziana-0.json",
@@ -11871,6 +11874,7 @@
   "museo",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "biblioteca",
   "biblioteca",
@@ -12137,6 +12141,8 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -14269,7 +14275,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1455,
+  "biblioteche": 1458,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -18104,6 +18110,7 @@
   null,
   "waedenswil",
   null,
+  null,
   "wil",
   "soletta",
   null,
@@ -18367,6 +18374,8 @@
   null,
   "cambridge",
   "praga",
+  null,
+  null,
   null,
   null,
   null,
@@ -20735,7 +20744,7 @@
   10,
   1,
   3,
-  37995,
+  38050,
   1,
   2952,
   6093,
@@ -20929,7 +20938,7 @@
   1,
   1553,
   24,
-  62712,
+  62713,
   28,
   752,
   4,
@@ -21241,6 +21250,7 @@
   1,
   1,
   3,
+  1,
   17,
   3,
   1,
@@ -21509,6 +21519,8 @@
   1,
   3,
   5,
+  1,
+  1,
   3,
   2,
   2,
@@ -22588,7 +22600,7 @@
   1,
   14,
   6,
-  3062,
+  3060,
   452,
   1,
   1,
@@ -23014,7 +23026,7 @@
   17,
   5,
   175,
-  12333,
+  12354,
   7,
   16,
   27,
@@ -23420,7 +23432,7 @@
   241,
   1,
   1,
-  116,
+  124,
   22,
   1,
   1343,

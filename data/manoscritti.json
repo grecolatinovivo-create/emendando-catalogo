@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T04:44:23.042Z",
+ "aggiornato": "2026-12-03T03:43:49.204Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -14,18 +14,18 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 938,
+   "codici": 940,
    "esito": "ok"
   },
   "berlino": {
    "nome": "Staatsbibliothek zu Berlin (digital.staatsbibliothek-berlin.de)",
-   "codici": 136,
+   "codici": 138,
    "esito": "ok"
   },
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
    "codici": 477,
-   "esito": "ok"
+   "esito": "errore: fetch failed"
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
@@ -120,7 +120,7 @@
   "onb": {
    "nome": "Österreichische Nationalbibliothek, Vienna (onb.digital; manifesti api.onb.ac.at)",
    "codici": 367,
-   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)"
+   "esito": "errore: fetch failed"
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
@@ -134,7 +134,7 @@
   },
   "ds": {
    "nome": "Digital Scriptorium: istituzioni statunitensi (search.digital-scriptorium.org)",
-   "codici": 179,
+   "codici": 189,
    "esito": "ok"
   },
   "harvard": {
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11973,
+ "totale": 11987,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -12704,6 +12704,40 @@
    "immagini": null
   },
   {
+   "id": "bsb-bsb00164213",
+   "fonte": "bsb",
+   "biblioteca": "Bayerische Staatsbibliothek",
+   "citta": "München",
+   "segnatura": "Clm 4848",
+   "datazione": "1658-1659",
+   "secolo": [
+    17,
+    17
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Dommentarius in Aristotelis libros de coelo, de ortu et interitu, de anima, de metaphysica, de meteoris",
+   "autori": [
+    {
+     "id": "aristotele",
+     "autore": "Aristotele",
+     "latino": "Aristoteles",
+     "categoria": "classico-greco",
+     "opere": [
+      "Metafisica",
+      "De anima"
+     ],
+     "corrispondenza": "titolo: «Dommentarius in Aristotelis libros de coelo, de ortu et i…»"
+    }
+   ],
+   "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00164213/manifest",
+   "pagina": "https://www.digitale-sammlungen.de/view/bsb00164213",
+   "licenza": null,
+   "immagini": null
+  },
+  {
    "id": "bsb-bsb00164214",
    "fonte": "bsb",
    "biblioteca": "Bayerische Staatsbibliothek",
@@ -12766,6 +12800,39 @@
    ],
    "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00164215/manifest",
    "pagina": "https://www.digitale-sammlungen.de/view/bsb00164215",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "bsb-bsb00164216",
+   "fonte": "bsb",
+   "biblioteca": "Bayerische Staatsbibliothek",
+   "citta": "München",
+   "segnatura": "Clm 4849 c",
+   "datazione": "1663-1665",
+   "secolo": [
+    17,
+    17
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Disputationum philosophicarum (in Aristotelis logicam, physicam, libros de caelo, generatione, elementis, anima) pars III",
+   "autori": [
+    {
+     "id": "aristotele",
+     "autore": "Aristotele",
+     "latino": "Aristoteles",
+     "categoria": "classico-greco",
+     "opere": [
+      "De caelo"
+     ],
+     "corrispondenza": "titolo: «…utationum philosophicarum (in Aristotelis logicam, physicam, libros de…»"
+    }
+   ],
+   "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00164216/manifest",
+   "pagina": "https://www.digitale-sammlungen.de/view/bsb00164216",
    "licenza": null,
    "immagini": null
   },
@@ -313661,7 +313728,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "[Comoediae]. ; Medieval and Early Renaissance Manuscripts (Collection of Distinction)",
+   "titolo": "Medieval and Early Renaissance Manuscripts (Collection of Distinction) ; [Comoediae].",
    "autori": [
     {
      "id": "terenzio",
@@ -320611,7 +320678,7 @@
      "latino": "Iohannes Chrysostomus",
      "categoria": "cristiano",
      "opere": [],
-     "corrispondenza": "autore: «…A.D. ; de Lucedio, Ogerius ; John Chrysostom, Saint, -407»"
+     "corrispondenza": "autore: «de Lucedio, Ogerius ; John Chrysostom, Saint, -407 ; Peter, of Limo…»"
     },
     {
      "id": "ugo-san-vittore",
@@ -331492,8 +331559,8 @@
     13
    ],
    "lingue": [
-    "la",
-    "it"
+    "it",
+    "la"
    ],
    "lingua_dedotta": false,
    "titolo": "Biography of Petrarch; Glosse de libris meteororum (Gloss on the Book of Meteors); Glosse de libris meteororum IV (Gloss on the Book of Meteors IV)",
@@ -362716,7 +362783,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Diodori Siculi Historiarum Priscarum / ; Bibliotheca historica",
+   "titolo": "Bibliotheca historica. ; Diodori Siculi Historiarum Priscarum /",
    "autori": [
     {
      "id": "diodoro",
@@ -362749,7 +362816,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "De Consolatione Philosophie / ; De consolatione philosophiae",
+   "titolo": "De consolatione philosophiae ; De Consolatione Philosophie / ; Boetivs de philo consola m.s. ; De VII liberalibus artibus. ; Phylosophice Consolationis",
    "autori": [
     {
      "id": "boezio",
@@ -362768,6 +362835,304 @@
    "immagini": null
   },
   {
+   "id": "ds-ds28912",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts Garrett no. 1G",
+   "datazione": "1176 and 1726",
+   "secolo": [
+    12,
+    18
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Majmūʻah fī al-ṭibb / ; Ars medica. ; De crisibus libri tres. ; De diebus decretoriis. ; De differentiis febrium. ; De elementis secundum Hippocratem. ; De pulsibus libellus ad tirones. ; De sanitate tuenda. ; De sectis. ; On the therapeutic method. ; Summaria Alexandrinorum. ; Therapeutikē methodos.",
+   "autori": [
+    {
+     "id": "galeno",
+     "autore": "Galeno",
+     "latino": "Galenus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Ars medica"
+     ],
+     "corrispondenza": "titolo: «Majmūʻah fī al-ṭibb / ; Ars medica. ; De crisibus libri tres. ;…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/82636753-a147-487f-ad00-3b757a0681de/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS28912",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds15021",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts Garrett no. 132L",
+   "datazione": "845-896 [1441-1490",
+   "secolo": [
+    9,
+    15
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Risālah al-Ḥanafīyah. ; Baḥth al-naqīḍ. ; Gloss by al-Jurjānī on a work on metaphysics. ; Gloss on a work on logic. ; Gloss on al-Risālah al-Shamsīyah. ; Gloss on Taḥqīq al-maḥṣūrāt. ; Gloss on Ṭawāliʻ al-anwār. ; Ḥāshiyah ʻalá Maṭāliʻ al-anẓār. ; Ḥāshiyat al-Dawwānī. ; Lubāb al-Ishārāt. ; Majmūah bi-sharḥ nusakh fī al-ṣarf ; Majmūʻah fī al-manṭiq. ; Sharḥ Khuṭbat al-Wāfiyah.",
+   "autori": [
+    {
+     "id": "aristotele",
+     "autore": "Aristotele",
+     "latino": "Aristoteles",
+     "categoria": "classico-greco",
+     "opere": [
+      "Metafisica"
+     ],
+     "corrispondenza": "titolo: «…ss by al-Jurjānī on a work on metaphysics. ; Gloss on a work on logic.…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/cb8e9506-4faf-4181-b0f2-6bd819896373/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS15021",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds28833",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts Garrett no. 541H",
+   "datazione": "1200-1299",
+   "secolo": [
+    12,
+    13
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Almagest. ; Bayān al-ḥikmah. ; Method.",
+   "autori": [
+    {
+     "id": "tolomeo",
+     "autore": "Tolomeo",
+     "latino": "Ptolemaeus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Almagesto"
+     ],
+     "corrispondenza": "titolo: «Almagest. ; Bayān al-ḥikmah. ; Method.»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/cd986b34-7c0c-4dc0-8bfa-84df1188fa27/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS28833",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds28721",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts Garrett no. 569H",
+   "datazione": "1337-1339",
+   "secolo": [
+    14,
+    14
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Aphorisms. ; Awdiyat al-adwiyah. ; Fī sharḥ baʻḍ al-masāʼil li-asbāb wa-ʻalāmāt muntakhabah min al-Qānūn. ; Ikhtiṣār Fuṣūl Buqrāṭ. ; Lubāb al-asbāb. ; Risālah al-mutaʻārifah bi-asmāʼihā al-mutarādifah. ; Rumūz al-minhāj wa-kunūz al-ʻilāj. ; Taḥṣīl al-ṣiḥḥah bi-al-asbāb al-sittah. ; Taqdimat al-ʻilāj wa-tadhwiqat al-minhāj. ; Taqdimat al-ʻilāj; Awdiyah al-adwiyah; Rumūz al-minhāj wa-kunūz al-ʻilāj ",
+   "autori": [
+    {
+     "id": "ippocrate",
+     "autore": "Ippocrate",
+     "latino": "Hippocrates",
+     "categoria": "classico-greco",
+     "opere": [
+      "Aforismi"
+     ],
+     "corrispondenza": "titolo: «Aphorisms. ; Awdiyat al-adwiyah. ; Fī s…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/00125ecb-7d68-4652-ae5a-10083e3c74ed/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS28721",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds14966",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts Garrett no. 1029Y",
+   "datazione": "1621",
+   "secolo": [
+    17,
+    17
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "[Treatise on arithmetics] ; Enneades. ; Maṣāriʻ al-muṣāriʻ. ; Maṣāriʻ al-muṣāriʻ. Kitāb Uthūlūjiyā / ; Muṣāraʻat al-falāsifah. ; Risālat al-waḍʻ. ; Taḥqīq maʻná al-ḥarf.",
+   "autori": [
+    {
+     "id": "plotino",
+     "autore": "Plotino",
+     "latino": "Plotinus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Enneadi"
+     ],
+     "corrispondenza": "titolo: «[Treatise on arithmetics] ; Enneades. ; Maṣāriʻ al-muṣāriʻ. ; Maṣā…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/c7321687-ada1-4430-a31f-703585757bd1/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS14966",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds28086",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts Garrett no. 3559Y",
+   "datazione": "1281",
+   "secolo": [
+    13,
+    13
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Qānūn fī al-ṭibb. ; Mulakhkhaṣ fī al-hayʼah. ; Capsula eburnea. ; Masāʼil. ; Aphorisms. ; Faṣl fī al-buḥrān. ; Fīmā yaḥdathu ʻalá wajh al-arḍ wa-taḥtahā. ; Fuṣūl Abuqrāṭ. Faṣl fī qaḍāyā Buqrāṭ fī al-ʻalāmāt al-dāllah ʻalá al-mawt ... [etc.]. ; Ḥudūd. ; Min maqālat al-Shaykh al-ḥakīm Abī al-Majd Majdūd al-Sanāʼī. ; Min Maqālat Fakhr al-Dīn al-Rāzī. ; Najāh. ; Qānūnchah. ; Sī faṣl. ; Tanqīḥāt.",
+   "autori": [
+    {
+     "id": "ippocrate",
+     "autore": "Ippocrate",
+     "latino": "Hippocrates",
+     "categoria": "classico-greco",
+     "opere": [
+      "Aforismi"
+     ],
+     "corrispondenza": "titolo: «…Capsula eburnea. ; Masāʼil. ; Aphorisms. ; Faṣl fī al-buḥrān. ; Fīmā…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/ee47bfac-21d3-42a9-aee1-f90aaffd9e9b/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS28086",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds13181",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts New Series no. 50",
+   "datazione": "1817",
+   "secolo": [
+    19,
+    19
+   ],
+   "lingue": [
+    "fa"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Works. ; Kifāyat al-taʻlīm dar ṣināʻat-i tanjīm. ; Centiloquium. ; Kifāyat al-taʻlīm dar ṣināʻat-i tanjīm ... [etc.]. ; Kitāb-i S̲amarah-ʼi Baṭlamiyūs dar aḥkām-i nujūm.",
+   "autori": [
+    {
+     "id": "tolomeo",
+     "autore": "Tolomeo",
+     "latino": "Ptolemaeus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Centiloquium"
+     ],
+     "corrispondenza": "titolo: «…aʻlīm dar ṣināʻat-i tanjīm. ; Centiloquium. ; Kifāyat al-taʻlīm dar ṣinā…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/dad81926-2a5f-4541-b367-4ee86d464129/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS13181",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds29152",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts New Series no. 548",
+   "datazione": "1843-185-?",
+   "secolo": [
+    2,
+    19
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Burʼ al-sāʻah. ; Talwīḥ ilá asrār al-Tanqīh. ; Centiloquium. ; al-Mughnī fī sharḥ al-Mūjiz ... [etc.]. ; Mughnī fī sharḥ al-Mūjiz.",
+   "autori": [
+    {
+     "id": "tolomeo",
+     "autore": "Tolomeo",
+     "latino": "Ptolemaeus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Centiloquium"
+     ],
+     "corrispondenza": "titolo: «…Talwīḥ ilá asrār al-Tanqīh. ; Centiloquium. ; al-Mughnī fī sharḥ al-Mūji…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/dbf2e6c3-23f9-4207-a8ef-242cb255a5db/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS29152",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "ds-ds13451",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Islamic Manuscripts New Series no. 748",
+   "datazione": "1282-1529",
+   "secolo": [
+    13,
+    16
+   ],
+   "lingue": [
+    "ar",
+    "fa"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Sharḥ-i S̲amarah-i Baṭlamyūs ; Centiloquium. ; [Hāz̲ā Kitāb-i Nujūm-i Baṭlamyūs] ; Risālah-i Muʻīnīyah dar ʻilm-i hayʾat. ; Nujūm-i Baṭlamyūs ; Risālah-i Muʻīnīyah.",
+   "autori": [
+    {
+     "id": "tolomeo",
+     "autore": "Tolomeo",
+     "latino": "Ptolemaeus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Centiloquium"
+     ],
+     "corrispondenza": "titolo: «…harḥ-i S̲amarah-i Baṭlamyūs ; Centiloquium. ; [Hāz̲ā Kitāb-i Nujūm-i Baṭ…»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/cec16325-8ff7-42d3-b5bc-d4611c502054/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS13451",
+   "licenza": null,
+   "immagini": null
+  },
+  {
    "id": "ds-ds29093",
    "fonte": "ds",
    "biblioteca": "Princeton University Library",
@@ -362782,7 +363147,7 @@
     "ar"
    ],
    "lingua_dedotta": false,
-   "titolo": "Kitāb al-ʻIlal wa-al-aʻrāḍ ... [etc. ; Works",
+   "titolo": "Works. ; De crisibus libri tres. ; De diebus decretoriis. ; De differentiis febrium. ; Summaria Alexandrinorum. ; De morborum et symptomatum differentiis et causis. ; De praesagitione ex pulsibus. ; De pulsuum differentiis. ; Jawāmiʻ al-Iskandarānīyīn. ; Kitāb al-ʻIlal wa-al-aʻrāḍ ... [etc.]. ; Peri tōn peponthotōn topōn.",
    "autori": [
     {
      "id": "galeno",
@@ -362813,7 +363178,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Institutionum Arithmeticorum / ; De institutione arithmetica",
+   "titolo": "De institutione arithmetica ; Institutionum Arithmeticorum / ; Boethius ms. ; De arithmetica",
    "autori": [
     {
      "id": "boezio",
@@ -362832,6 +363197,39 @@
    "immagini": null
   },
   {
+   "id": "ds-ds28950",
+   "fonte": "ds",
+   "biblioteca": "Princeton University Library",
+   "citta": "Princeton",
+   "segnatura": "Oversize Islamic Manuscripts Garrett no. 34Yq",
+   "datazione": "1907",
+   "secolo": [
+    20,
+    20
+   ],
+   "lingue": [
+    "ar"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Almagest. ; Taḥrīr al-Mijistī ; Majisṭī ; Taḥrīr al-Majisṭī.",
+   "autori": [
+    {
+     "id": "tolomeo",
+     "autore": "Tolomeo",
+     "latino": "Ptolemaeus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Almagesto"
+     ],
+     "corrispondenza": "titolo: «Almagest. ; Taḥrīr al-Mijistī ; Majisṭī ; Taḥrīr al-Majisṭī.»"
+    }
+   ],
+   "manifest": "https://figgy.princeton.edu/concern/scanned_resources/ed1b26a7-53df-469e-af67-f6b3b4f49c16/manifest",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS28950",
+   "licenza": null,
+   "immagini": null
+  },
+  {
    "id": "ds-ds2234",
    "fonte": "ds",
    "biblioteca": "Princeton University Library",
@@ -362846,15 +363244,17 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Ouidius de remediis amoris ... [etc",
+   "titolo": "Bescheidenheit. ; Consolatio sive Paraclitus. ; De Christi passione. ; Geta. ; Ouidius de remediis amoris ... [etc.] ; Pamphilus de amore. ; Quinque claves sapientiae. ; Remedia amoris. ; Vita Iudae traditoris Christi. ; Vita Pilati.",
    "autori": [
     {
      "id": "ovidio",
      "autore": "Ovidio",
      "latino": "Ovidius",
      "categoria": "classico-latino",
-     "opere": [],
-     "corrispondenza": "titolo: «Ouidius de remediis amoris ... [etc»"
+     "opere": [
+      "Remedia amoris"
+     ],
+     "corrispondenza": "titolo: «…e Christi passione. ; Geta. ; Ouidius de remediis amoris ... [etc.]…»"
     }
    ],
    "manifest": "https://figgy.princeton.edu/concern/scanned_resources/f5f7a6ae-4ccb-4621-957f-041d9d399693/manifest",
@@ -376959,6 +377359,72 @@
    ],
    "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1986250024/manifest",
    "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1986250024",
+   "licenza": "Public Domain Mark 1.0",
+   "immagini": null
+  },
+  {
+   "id": "sbb-PPN1989339891",
+   "fonte": "berlino",
+   "biblioteca": "Staatsbibliothek zu Berlin",
+   "citta": "Berlin",
+   "segnatura": "PPN1989339891",
+   "datazione": "1700",
+   "secolo": [
+    17,
+    17
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Berlin, Staatsbibliothek zu Berlin, Ms. lat. qu. 88; Lambert, J. H., Novum Organon seu Cogitationes de investigatione ac denotatione veri, Teil I",
+   "autori": [
+    {
+     "id": "aristotele",
+     "autore": "Aristotele",
+     "latino": "Aristoteles",
+     "categoria": "classico-greco",
+     "opere": [
+      "Organon"
+     ],
+     "corrispondenza": "titolo: «…qu. 88; Lambert, J. H., Novum Organon seu Cogitationes de investiga…»"
+    }
+   ],
+   "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1989339891/manifest",
+   "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1989339891",
+   "licenza": "Public Domain Mark 1.0",
+   "immagini": null
+  },
+  {
+   "id": "sbb-PPN1989341209",
+   "fonte": "berlino",
+   "biblioteca": "Staatsbibliothek zu Berlin",
+   "citta": "Berlin",
+   "segnatura": "PPN1989341209",
+   "datazione": "1700",
+   "secolo": [
+    17,
+    17
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Berlin, Staatsbibliothek zu Berlin, Ms. lat. qu. 89; Lambert, J. H., Novum Organon seu Cogitationes de investigatione ac denotatione veri, Teil II",
+   "autori": [
+    {
+     "id": "aristotele",
+     "autore": "Aristotele",
+     "latino": "Aristoteles",
+     "categoria": "classico-greco",
+     "opere": [
+      "Organon"
+     ],
+     "corrispondenza": "titolo: «…qu. 89; Lambert, J. H., Novum Organon seu Cogitationes de investiga…»"
+    }
+   ],
+   "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1989341209/manifest",
+   "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1989341209",
    "licenza": "Public Domain Mark 1.0",
    "immagini": null
   },
@@ -421566,12 +422032,43 @@
    "immagini": null
   },
   {
+   "id": "ds-ds20078",
+   "fonte": "ds",
+   "biblioteca": "University of Chicago Library",
+   "citta": "Chicago",
+   "segnatura": "Codex Ms. 686.1",
+   "datazione": "12th century. (1100-1199)",
+   "secolo": [
+    12,
+    12
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Passional. Ado Viennensis, Martyrdom of St. Stephen; Lucian of Caphargamala, Epistola ad omnem ecclesia de revelatione corporis Stephani martyris; unidentified text on St. Luke, possibly a homily; unidentified Acts of St. Christopher; unidentified Acts of St. Pantaleon.",
+   "autori": [
+    {
+     "id": "luciano",
+     "autore": "Luciano di Samosata",
+     "latino": "Lucianus",
+     "categoria": "classico-greco",
+     "opere": [],
+     "corrispondenza": "titolo: «…is, Martyrdom of St. Stephen; Lucian of Caphargamala, Epistola ad…»"
+    }
+   ],
+   "manifest": "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2930842sq2z.json",
+   "pagina": "https://search.digital-scriptorium.org/catalog/DS20078",
+   "licenza": null,
+   "immagini": null
+  },
+  {
    "id": "ds-ds20104",
    "fonte": "ds",
    "biblioteca": "University of Chicago Library",
    "citta": "Chicago",
    "segnatura": "Codex Ms. 686.27",
-   "datazione": "11th century (1000-1099)",
+   "datazione": "11th century. (1000-1099)",
    "secolo": [
     11,
     11
@@ -421580,7 +422077,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "De consolatione philosophiae, 1b V prosa 4",
+   "titolo": "Consolation of Philosophy, Book V Prosa IV.",
    "autori": [
     {
      "id": "boezio",
@@ -421599,52 +422096,21 @@
    "immagini": null
   },
   {
-   "id": "ds-ds20130",
-   "fonte": "ds",
-   "biblioteca": "University of Chicago Library",
-   "citta": "Chicago",
-   "segnatura": "Codex Ms. 686.53",
-   "datazione": "14th century (1300-1399)",
-   "secolo": [
-    14,
-    14
-   ],
-   "lingue": [
-    "la"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "?? De barbarionis (Comm. in Donat.)",
-   "autori": [
-    {
-     "id": "donato",
-     "autore": "Donato",
-     "latino": "Donatus",
-     "categoria": "classico-latino",
-     "opere": [],
-     "corrispondenza": "titolo: «?? De barbarionis (Comm. in Donat.)»"
-    }
-   ],
-   "manifest": "https://iiif-collection.lib.uchicago.edu/object/ark:/61001/b2924v55r82c.json",
-   "pagina": "https://search.digital-scriptorium.org/catalog/DS20130",
-   "licenza": null,
-   "immagini": null
-  },
-  {
    "id": "ds-ds20149",
    "fonte": "ds",
    "biblioteca": "University of Chicago Library",
    "citta": "Chicago",
    "segnatura": "Codex Ms. 686.72",
-   "datazione": "12th or 13th century (1100-1299)",
+   "datazione": "early 13th century. (1200-1225)",
    "secolo": [
-    12,
+    13,
     13
    ],
    "lingue": [
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "De Grammatica, XIV, 28-34",
+   "titolo": "De Grammatica, XIV, 28-34.",
    "autori": [
     {
      "id": "prisciano",
