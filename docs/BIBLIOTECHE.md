@@ -18,7 +18,7 @@ Come leggere le colonne:
 - **Ultima raccolta**: com'è andata l'ultima volta.
 
 <!-- inizio automatico -->
-Codici nel catalogo, in tutto: **650.096**, di cui **37.334** con almeno un autore riconosciuto.
+Codici nel catalogo, in tutto: **650.097**, di cui **37.334** con almeno un autore riconosciuto.
 
 | Biblioteca | Città | Codici totali | Di cui con autori riconosciuti | Lingue | Avanzamento della lettura | Come si aggiorna | Ultimo aggiornamento | Ultima raccolta |
 |---|---|---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Codici nel catalogo, in tutto: **650.096**, di cui **37.334** con almeno un auto
 | e-codices (biblioteche svizzere: San Gallo, Einsiedeln, Bodmer e altre) | Svizzera | 2744 | 1186 | latino 2042, tedesco 674, francese 235, altre 417 | schede lette tutte (2745 schede) | ogni notte, da sola | 2026-12-03 | riuscita |
 | Bayerische Staatsbibliothek | Monaco di Baviera | 28.871 | 2661 | tedesco 11.338, latino 8533, non indicata 5807, altre 4417 | schede lette tutte (29.857 schede) | ogni notte, da sola | 2026-12-03 | riuscita |
 | Staatsbibliothek zu Berlin | Berlino | 3361 | 338 | tedesco 1612, non indicata 753, latino 741, altre 397 | schede lette tutte (3366 schede) | ogni notte, da sola | 2026-12-03 | riuscita |
-| Bodleian Libraries e college | Oxford | 10.087 | 1439 | latino 3789, inglese 2518, greco 985, altre 3584 | 10.624 schede lette su 10.624 | corsia propria: a ruota finché non sono letti tutti, poi ogni notte | 2026-12-01 | non riuscita: fetch failed |
+| Bodleian Libraries e college | Oxford | 10.088 | 1439 | latino 3789, inglese 2518, greco 985, altre 3585 | 10.625 schede lette su 10.625 | corsia propria: a ruota finché non sono letti tutti, poi ogni notte | 2026-12-03 | riuscita |
 | Bibliothèque nationale de France (Gallica) | Parigi | 68.446 | 9628 | francese 19.837, latino 13.167, arabo 7504, altre 30.571 | 157.212 schede raccolte dal browser il 2026-10-25 (raccolta completa, 3 file); 84.198 manoscritti librari; fuori 73.014 schede (carte d'archivio 36.527, lettere e autografi 23.960, documenti e carte d'archivio 4717, pezzi di raccolte di stampe e di libri a stampa 2270, altre 5540) | va rifatta a mano dal browser (ultima raccolta: 2026-10-25) | 2026-12-03 | riuscita |
 | Biblioteca Medicea Laurenziana | Firenze | 4353 | 2459 | non indicata 3611, latino 728, italiano 5, altre 9 | schede lette tutte (4353 codici) | ogni notte, da sola | 2026-11-24 | non riuscita: plutei: HTTP 403 |
 | Veneranda Biblioteca Ambrosiana (Biblioteca Digitale) | Milano | 1116 | 293 | latino 597, italiano 334, greco 192, altre 117 | schede lette tutte (0 codici della Biblioteca Digitale; 0 con la copia digitale) | corsia italia: a ruota finché la prima lettura non è finita, poi ogni notte (elenco ogni 6 giorni) | 2026-12-03 | riuscita |

@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-03T03:56:27.635Z",
- "totale": 650096,
+ "aggiornato": "2026-12-03T04:48:04.204Z",
+ "totale": 650097,
  "con_autori": 37334,
  "miniati": 11028,
  "musica": 21141,
- "manoscritti": 537228,
+ "manoscritti": 537229,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4951
+   "codici": 4952
   },
   "bo": {
    "nome": "tibetano",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531892
+   "codici": 531893
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -7578,7 +7578,7 @@
   },
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
-   "codici": 10087,
+   "codici": 10088,
    "carte": 79,
    "carte_stampa": 0,
    "miniati": 53,
@@ -7591,7 +7591,7 @@
    "con_autori": 1439,
    "lingue": {
     "la": 3789,
-    "fa": 94,
+    "fa": 95,
     "fr": 313,
     "cy": 25,
     "en": 2518,
@@ -7636,7 +7636,7 @@
     "pi": 1,
     "syr": 7
    },
-   "esito": "errore: fetch failed",
+   "esito": "ok",
    "prefissi": [
     "bod-"
    ],
@@ -8596,7 +8596,7 @@
     "tr": 8,
     "de": 1
    },
-   "esito": "ok",
+   "esito": "errore: sinai: HTTP 404",
    "prefissi": [
     "loc-"
    ],
@@ -10661,7 +10661,7 @@
   {
    "file": "indice/bodleian-0.json",
    "fonte": "bodleian",
-   "righe": 10087
+   "righe": 10088
   },
   {
    "file": "indice/gallica-0.json",
@@ -20967,7 +20967,7 @@
   7,
   1,
   12,
-  10358,
+  10359,
   1,
   1,
   1,
