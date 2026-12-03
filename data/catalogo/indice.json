@@ -1,6 +1,6 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-03T04:48:04.204Z",
+ "aggiornato": "2026-12-03T05:28:03.043Z",
  "totale": 650097,
  "con_autori": 37334,
  "miniati": 11028,
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35348
+   "codici": 35349
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -65,7 +65,7 @@
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21193
+   "codici": 21192
   },
   "he": {
    "nome": "ebraico",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4952
+   "codici": 4950
   },
   "bo": {
    "nome": "tibetano",
@@ -9395,9 +9395,8 @@
    "edizioni_principi": 0,
    "con_autori": 14,
    "lingue": {
-    "ar": 6,
-    "fa": 6,
-    "xx": 1,
+    "ar": 7,
+    "fa": 4,
     "cs": 1,
     "fr": 1,
     "it": 1,
