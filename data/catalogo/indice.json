@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-02T03:34:19.771Z",
- "totale": 650440,
+ "aggiornato": "2026-12-03T03:17:10.080Z",
+ "totale": 650011,
  "con_autori": 37295,
- "miniati": 11029,
+ "miniati": 11027,
  "musica": 21137,
- "manoscritti": 537572,
+ "manoscritti": 537143,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106182
+   "codici": 106181
   },
   "?": {
    "nome": "lingua non indicata",
@@ -45,11 +45,11 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 40135
+   "codici": 40134
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35777
+   "codici": 35348
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -69,7 +69,7 @@
   },
   "he": {
    "nome": "ebraico",
-   "codici": 19860
+   "codici": 19859
   },
   "pi": {
    "nome": "pali",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532236
+   "codici": 531807
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -7633,7 +7633,7 @@
     "pi": 1,
     "syr": 7
    },
-   "esito": "ok",
+   "esito": "errore: fetch failed",
    "prefissi": [
     "bod-"
    ],
@@ -7850,10 +7850,10 @@
   },
   "bub": {
    "nome": "Biblioteca Universitaria di Bologna (historica.unibo.it)",
-   "codici": 1336,
+   "codici": 907,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 4,
+   "miniati": 2,
    "musica": 0,
    "papiri": 0,
    "epigrafi": 0,
@@ -7862,13 +7862,13 @@
    "edizioni_principi": 0,
    "con_autori": 14,
    "lingue": {
-    "la": 403,
+    "la": 402,
     "it": 215,
     "de": 1,
-    "grc": 60,
-    "he": 4,
+    "grc": 59,
+    "he": 3,
     "?": 2,
-    "ar": 858
+    "ar": 429
    },
    "esito": "ok",
    "prefissi": [
@@ -9267,7 +9267,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "errore: HTTP 500 https://uvaerfgoed.nl/viewer/api/v1/index/query/",
+   "esito": "ok",
    "prefissi": [
     "uva-"
    ],
@@ -10703,7 +10703,7 @@
   {
    "file": "indice/bub-0.json",
    "fonte": "bub",
-   "righe": 1336
+   "righe": 907
   },
   {
    "file": "indice/bncf-0.json",
@@ -20866,7 +20866,7 @@
   2408,
   210,
   13379,
-  1336,
+  907,
   17,
   708,
   3,
