@@ -1,4 +1,4 @@
-{"aggiornato":"2026-11-27T11:00:18.111Z","completato":"2026-11-27T11:00:18.111Z","totale":1435,"voci":{
+{"aggiornato":"2026-12-04T02:31:01.701Z","completato":"2026-12-04T02:31:01.701Z","totale":1437,"voci":{
 "2-merged_202412":{"t":"BNCF, Magliabechiano XIX.111","c":"Madrigali e chansons , 3 fasc., ms., sec. XVI, cart., mm 185 x 245 (Firenze, BNCF, Magliabechiano XIX.111)","l":["ita"]},
 "13-sala.-mss.-cat.-45.-x.anon.catal.bibl.-stroz":{"t":"BNCF - Indice dei libri in quarto e in ottavo esistenti nella Libreria Strozziana","c":"Indice degli Archivi, pubblici, e privati, da quali sono copiate le Scritture, e memorie contenute ne Libri de la Libreria Strozziana / Indice de Libri in quarto, e in ottavo esistenti nella Suddetta Libreria , ms., 1709 ( Firenze, Biblioteca Nazionale Centrale, Sala Manoscritti e Rari, Cataloghi 45)","l":["ita"]},
 "14_20220906_202209":{"t":"BNCF, Gino Capponi 386","c":"Disegni di architettura (attribuiti alla cerchia dei Sangallo), (Firenze, BNCF, Gino Capponi 386)"},
@@ -164,6 +164,7 @@
 "c.-s.-g.-i.-515":{"t":"BNCF, Conventi Soppressi G.I.515","c":"Ioannes de Sancto Geminiano, Sermones de mortuis, ms., sec. XIV, membr., (Firenze BNCF, Conventi Soppressi G.I.515).","l":["lat"],"a":["Ioannes de Sancto Geminiano"]},
 "c.-s.-g.-iv.-853":{"t":"BNCF, Conventi Soppressi G.IV.853","c":"Iohannis de Pechano, Scriptum super Ethcam , ms., membr., (Fienze, BNCF, Conventi Soppressi G.IV.853).","l":["lat"],"a":["Iohannis de Pechano"]},
 "c.-s.-j.-i.-31":{"t":"BNCF, Conventi Soppressi J.I.31","c":"Bruni Leonardi, De bello punico, ms., cart., sec. XV, (Firenze, BNCF, Conventi Soppressi J.I.31).","l":["lat"],"a":["Bruni Leonardi"]},
+"c.-s.-j.-iii.-4":{"t":"BNCF, Conventi Soppressi J.III.4","c":"Francesco da Buti, Commento al Paradiso , ms., 04 marzo 1455, cart., (Firenze, BNCF, Conventi Soppressi J.III.4).","d":"1455-03-04T00:00:00Z","l":["ita"],"a":["Francesco da Buti"]},
 "c.-vii.-419":{"t":"BNCF, Conventi Soppressi C.VII.419","c":"Philippus De Incontris de Pera, Disputationes contra errores graecorum, ms., sec. XV, cart., mm 295 x 220, (Firenze, BNCF, Conventi Soppressi C.VII.419)","l":["lat"],"a":["Philuppus de Incontris de Pera"]},
 "c.-vii.-1170":{"t":"BNCF, Conventi Soppressi C.VII.1170","c":"Marco Polo, De consuetudinibus et conditionibus orientalium regionum , traduzione di Francesco Pipino del Milione, ms., sec. XIV, membr., (Firenze, BNCF, Conventi Soppressi C.VII.1170)","l":["lat"],"a":["Marco Polo (Venezia, 1254 - Venezia, 1324)","Francesco Pipino (Bologna, 1270 circa - Bologna, dopo il 1328)"]},
 "c.-viii.-16":{"t":"BNCF, Conventi Soppresso C.VIII.16","c":"Alberti B., Theologia, ms., membr., (Firenze, BNCF, Conventi Soppressi C.VIII.16).","l":["lat"],"a":["Alberti B."]},
@@ -458,6 +459,7 @@
 "ii.-iii.-194":{"t":"BNCF, Fondo Nazionale II.III.194","c":"Dante Alighieri, Commedia , ms., sec. XV, cart., (Firenze, BNCF, Fondo Nazionale II.III.194).","l":["ita"],"a":["Dante Alighieri"]},
 "ii.-iii.-210":{"t":"BNCF, Fondo Nazionale II.III.210","c":"Convivio di Dante , ms., sec. XV, cart., (Firenze, BNCF, Fondo Nazionale II.III.210).","l":["ita"]},
 "ii.-iii.-214":{"t":"BNCF, Fondo Nazionale II.III.214","c":"I ncipit liber Thebit Bénchorac de scientia omigarum et imaginum, ms., cart., sec. XV, (FondoaAzonaleFirenze, VBCF","l":["ita"]},
+"ii.-iii.-335":{"t":"Firenze, BNCF, Fondo Nazionale II.III.335","c":"Zibaldone di più cose in volgare fiorentino antico , ms., sec. XIV, cart., (Firenze, BNCF, Fondo Nazionale II.III.335).","l":["ita"]},
 "ii.-iii.-409.-images":{"t":"BNCF, Fondo Nazionale II.III.409","c":"Prediche adespote , ms., sec. XV, cart., in-folio, mm 329 x 228 (Firenze, BNCF, Fondo Nazionale II.III.409)"},
 "ii.-iv.-29":{"t":"BNCF, Fondo Nazionale II.IV.29","c":"Fatti di Alessandro Magno , ms., cart., sec. XV, (Firenze, BNCF, Fondo Nazionale II.IV.29).","l":["ita"]},
 "ii.-iv.-88":{"t":"BNCF, Fondo Nazionale II.IV.88","c":"Marco Polo, Milione, ms., sec. XIII, cart., (Firenze, BNCF, Fondo Nazionale II.IV.88).","l":["lat"],"a":["Marco Polo"]},

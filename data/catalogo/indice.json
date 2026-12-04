@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-04T02:23:03.190Z",
- "totale": 650136,
+ "aggiornato": "2026-12-04T03:02:00.835Z",
+ "totale": 650138,
  "con_autori": 37335,
  "miniati": 11029,
  "musica": 21141,
- "manoscritti": 537268,
+ "manoscritti": 537270,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -101,7 +101,7 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8214
+   "codici": 8216
   },
   "en": {
    "nome": "inglese",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531932
+   "codici": 531934
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -7884,7 +7884,7 @@
   },
   "bncf": {
    "nome": "Biblioteca Nazionale Centrale di Firenze (manoscritti pubblicati dalla Biblioteca su Internet Archive, archive.org)",
-   "codici": 1154,
+   "codici": 1156,
    "carte": 3,
    "carte_stampa": 0,
    "miniati": 20,
@@ -7896,7 +7896,7 @@
    "edizioni_principi": 0,
    "con_autori": 205,
    "lingue": {
-    "it": 875,
+    "it": 877,
     "gl": 1,
     "?": 67,
     "la": 223,
@@ -10710,7 +10710,7 @@
   {
    "file": "indice/bncf-0.json",
    "fonte": "bncf",
-   "righe": 1154
+   "righe": 1156
   },
   {
    "file": "indice/vallicelliana-0.json",
@@ -20857,7 +20857,7 @@
   5721,
   3,
   296,
-  1154,
+  1156,
   49,
   765,
   1,
