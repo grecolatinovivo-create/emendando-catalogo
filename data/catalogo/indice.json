@@ -1,6 +1,6 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-04T03:28:48.358Z",
+ "aggiornato": "2026-12-04T04:03:53.624Z",
  "totale": 650138,
  "con_autori": 37335,
  "miniati": 11029,
@@ -8585,8 +8585,8 @@
    "lingue": {
     "ar": 410,
     "grc": 1753,
-    "cop": 1,
     "fa": 5,
+    "cop": 1,
     "gez": 27,
     "ka": 212,
     "hy": 33,
@@ -8596,7 +8596,7 @@
     "tr": 8,
     "de": 1
    },
-   "esito": "errore: sinai: HTTP 404",
+   "esito": "ok",
    "prefissi": [
     "loc-"
    ],
