@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-05T04:44:01.928Z",
- "totale": 650137,
+ "aggiornato": "2026-12-05T05:22:45.775Z",
+ "totale": 650519,
  "con_autori": 37336,
- "miniati": 11026,
+ "miniati": 11028,
  "musica": 21141,
- "manoscritti": 537269,
+ "manoscritti": 537651,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35348
+   "codici": 35352
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -65,7 +65,7 @@
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21192
+   "codici": 21566
   },
   "he": {
    "nome": "ebraico",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4950
+   "codici": 4951
   },
   "bo": {
    "nome": "tibetano",
@@ -137,7 +137,7 @@
   },
   "tr": {
    "nome": "turco",
-   "codici": 2776
+   "codici": 2778
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -177,7 +177,7 @@
   },
   "hy": {
    "nome": "armeno",
-   "codici": 665
+   "codici": 666
   },
   "arc": {
    "nome": "aramaico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531933
+   "codici": 532315
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9988,10 +9988,10 @@
   },
   "archive": {
    "nome": "Internet Archive (archive.org): manoscritti pubblicati da biblioteche di tutto il mondo (McGill, Columbia, BULAC, Sainte-Geneviève, Joppi di Udine, Starr di Berkeley, John Carter Brown Library, Newberry Library, Fragile Palm Leaves Foundation, biblioteche indiane e altre)",
-   "codici": 16799,
+   "codici": 17181,
    "carte": 70,
    "carte_stampa": 0,
-   "miniati": 185,
+   "miniati": 187,
    "musica": 20,
    "papiri": 0,
    "epigrafi": 0,
@@ -10000,9 +10000,9 @@
    "edizioni_principi": 0,
    "con_autori": 149,
    "lingue": {
-    "tr": 247,
+    "tr": 249,
     "it": 1282,
-    "xx": 9097,
+    "xx": 9471,
     "la": 163,
     "grc": 10,
     "fr": 330,
@@ -10017,11 +10017,11 @@
     "hu": 1,
     "ja": 93,
     "nl": 3,
-    "ar": 653,
+    "ar": 657,
     "syr": 17,
-    "fa": 481,
+    "fa": 482,
     "ru": 1,
-    "hy": 3,
+    "hy": 4,
     "ko": 1221,
     "he": 31,
     "sa": 3198,
@@ -10042,7 +10042,7 @@
    "prefissi": [
     "ia-"
    ],
-   "pezzi_voci": 21,
+   "pezzi_voci": 22,
    "indice": [
     "indice/archive-0.json"
    ]
@@ -11030,7 +11030,7 @@
   {
    "file": "indice/archive-0.json",
    "fonte": "archive",
-   "righe": 16799
+   "righe": 17181
   },
   {
    "file": "indice/crossasia-0.json",
@@ -21157,7 +21157,7 @@
   192,
   32,
   4,
-  896,
+  904,
   420,
   1,
   1,
@@ -21355,7 +21355,7 @@
   1,
   1,
   2,
-  7860,
+  8234,
   1,
   1,
   1,
