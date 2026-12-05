@@ -1,8 +1,8 @@
 {
  "ambrosiana": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-04T03:29:34.943Z"
+  "ultimo_ok": "2026-12-05T02:53:43.271Z"
  },
  "archive": {
   "quando": "2026-12-04T05:16:08.725Z",
@@ -40,9 +40,9 @@
   "ultimo_ok": "2026-12-04T04:48:36.271Z"
  },
  "bncf": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-04T03:29:34.943Z"
+  "ultimo_ok": "2026-12-05T02:53:43.271Z"
  },
  "bnl": {
   "quando": "2026-12-04T03:49:42.638Z",
@@ -60,12 +60,12 @@
   "ultimo_ok": "2026-12-04T03:10:00.210Z"
  },
  "bub": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-04T03:29:34.943Z"
+  "ultimo_ok": "2026-12-05T02:53:43.271Z"
  },
  "casanatense": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "errore: HTTP 403",
   "ultimo_ok": "2026-11-19T10:54:09.134Z"
  },
@@ -205,7 +205,7 @@
   "ultimo_ok": "2026-12-04T03:54:06.443Z"
  },
  "malatestiana": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione",
   "ultimo_ok": null
  },
@@ -230,9 +230,9 @@
   "ultimo_ok": "2026-12-05T01:48:58.976Z"
  },
  "montecassino": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-04T03:29:34.943Z"
+  "ultimo_ok": "2026-12-05T02:53:43.271Z"
  },
  "musei": {
   "quando": "2026-12-04T04:32:55.534Z",
@@ -380,9 +380,9 @@
   "ultimo_ok": "2026-12-05T01:02:38.349Z"
  },
  "vallicelliana": {
-  "quando": "2026-12-04T03:29:34.943Z",
+  "quando": "2026-12-05T02:53:43.271Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-04T03:29:34.943Z"
+  "ultimo_ok": "2026-12-05T02:53:43.271Z"
  },
  "vaticana": {
   "quando": "2026-12-05T00:41:51.693Z",
