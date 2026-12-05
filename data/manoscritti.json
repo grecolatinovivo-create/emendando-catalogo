@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T03:43:49.204Z",
+ "aggiornato": "2026-12-05T04:44:01.928Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -25,7 +25,7 @@
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
    "codici": 477,
-   "esito": "errore: fetch failed"
+   "esito": "ok"
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
@@ -120,7 +120,7 @@
   "onb": {
    "nome": "Österreichische Nationalbibliothek, Vienna (onb.digital; manifesti api.onb.ac.at)",
    "codici": 367,
-   "esito": "errore: fetch failed"
+   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)"
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
@@ -154,7 +154,7 @@
   },
   "wellcome": {
    "nome": "Wellcome Collection, Londra (api.wellcomecollection.org)",
-   "codici": 39,
+   "codici": 40,
    "esito": "ok"
   },
   "bl": {
@@ -180,7 +180,7 @@
   "cbl": {
    "nome": "Chester Beatty, Dublino (viewer.cbl.ie)",
    "codici": 12,
-   "esito": "ok"
+   "esito": "errore: collezione sumatrancollection: HTTP 400"
   },
   "parker": {
    "nome": "Parker Library, Corpus Christi College, Cambridge (manifesti di Stanford, dms-data.stanford.edu; elenco da Biblissima)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11987,
+ "totale": 11988,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -437708,6 +437708,34 @@
    "licenza": "Wellcome Collection, Public Domain Mark",
    "immagini": null,
    "miniato": true
+  },
+  {
+   "id": "wel-anqc5ufk",
+   "fonte": "wellcome",
+   "biblioteca": "Wellcome Collection",
+   "citta": "Londra",
+   "segnatura": "MS.228",
+   "datazione": null,
+   "secolo": null,
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Physiognomia et chiromantia. Fol. 1 (Begins) Chiromantia diuinationis species est, quae per / linearum manuum inspectionem celebratur... 2 Physignomia [sic] M Dani. / Recte Cicero hunc philosophum app",
+   "autori": [
+    {
+     "id": "cicerone",
+     "autore": "Cicerone",
+     "latino": "Cicero",
+     "categoria": "classico-latino",
+     "opere": [],
+     "corrispondenza": "titolo: «…ignomia [sic] M Dani. / Recte Cicero hunc philosophum app»"
+    }
+   ],
+   "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b19695433",
+   "pagina": "https://wellcomecollection.org/works/anqc5ufk",
+   "licenza": "Wellcome Collection, Public Domain Mark",
+   "immagini": null
   },
   {
    "id": "wel-nkn97vsa",
