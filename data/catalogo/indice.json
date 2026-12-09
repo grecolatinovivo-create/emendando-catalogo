@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-08T03:29:19.295Z",
- "totale": 650527,
+ "aggiornato": "2026-12-09T01:10:21.440Z",
+ "totale": 650531,
  "con_autori": 37336,
  "miniati": 11028,
  "musica": 21141,
- "manoscritti": 537659,
+ "manoscritti": 537663,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -129,7 +129,7 @@
   },
   "is": {
    "nome": "islandese e norreno",
-   "codici": 3440
+   "codici": 3443
   },
   "ca": {
    "nome": "catalano",
@@ -185,7 +185,7 @@
   },
   "da": {
    "nome": "danese",
-   "codici": 611
+   "codici": 612
   },
   "ru": {
    "nome": "russo",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532323
+   "codici": 532327
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9047,7 +9047,7 @@
   },
   "handrit": {
    "nome": "handrit.is: Reykjavík e Copenaghen (descrizioni TEI da github.com/Handrit/Manuscripts; manifesti scritti dal catalogo)",
-   "codici": 3830,
+   "codici": 3834,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 9,
@@ -9060,9 +9060,9 @@
    "con_autori": 88,
    "lingue": {
     "xx": 28,
-    "da": 226,
+    "da": 227,
     "la": 293,
-    "is": 3077,
+    "is": 3080,
     "?": 252,
     "de": 29,
     "sv": 20,
@@ -9270,7 +9270,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 403",
    "prefissi": [
     "uva-"
    ],
@@ -10895,7 +10895,7 @@
   {
    "file": "indice/handrit-0.json",
    "fonte": "handrit",
-   "righe": 3830
+   "righe": 3834
   },
   {
    "file": "indice/polona-0.json",
@@ -23048,7 +23048,7 @@
   61,
   956,
   4,
-  928,
+  932,
   3,
   60,
   1,
