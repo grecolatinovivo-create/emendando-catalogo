@@ -20,14 +20,14 @@
   "ultimo_ok": "2026-12-08T06:09:24.586Z"
  },
  "bamberga": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "berlino": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "bl": {
   "quando": "2026-12-08T04:34:02.345Z",
@@ -55,9 +55,9 @@
   "ultimo_ok": "2026-12-08T04:29:42.464Z"
  },
  "bsb": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "bub": {
   "quando": "2026-12-09T02:53:59.812Z",
@@ -75,9 +75,9 @@
   "ultimo_ok": "2026-12-04T04:29:26.294Z"
  },
  "colonia": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "crossasia": {
   "quando": "2026-12-09T01:47:35.424Z",
@@ -100,14 +100,14 @@
   "ultimo_ok": "2026-12-09T01:06:27.557Z"
  },
  "ds": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "ecodices": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "elte": {
   "quando": "2026-12-08T04:22:04.608Z",
@@ -125,9 +125,9 @@
   "ultimo_ok": "2026-12-09T01:06:27.557Z"
  },
  "gallica": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "getty": {
   "quando": "2026-12-08T03:47:41.954Z",
@@ -150,9 +150,9 @@
   "ultimo_ok": "2026-12-08T03:47:41.954Z"
  },
  "heidelberg": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "ija": {
   "quando": "2026-12-08T04:55:19.840Z",
@@ -165,7 +165,7 @@
   "ultimo_ok": "2026-12-08T04:34:02.345Z"
  },
  "karlsruhe": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "sospesa: digital.blb-karlsruhe.de risponde 403",
   "ultimo_ok": "2026-10-24T19:49:16.763Z"
  },
@@ -180,13 +180,13 @@
   "ultimo_ok": "2026-12-08T06:09:24.586Z"
  },
  "laurenziana": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "errore: plutei: HTTP 403",
   "ultimo_ok": "2026-11-24T13:11:54.059Z"
  },
  "leiden": {
-  "quando": "2026-12-08T03:10:04.365Z",
-  "esito": "ok",
+  "quando": "2026-12-09T03:30:01.084Z",
+  "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 92): riprenderà alla prossima esecuzione",
   "ultimo_ok": "2026-12-08T03:10:04.365Z"
  },
  "libfond": {
@@ -195,9 +195,9 @@
   "ultimo_ok": "2026-12-09T02:58:21.255Z"
  },
  "lipsia": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "loc": {
   "quando": "2026-12-08T03:47:41.954Z",
@@ -255,9 +255,9 @@
   "ultimo_ok": "2026-12-08T06:09:24.586Z"
  },
  "nlg": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-08T03:10:04.365Z"
+  "ultimo_ok": "2026-12-09T03:30:01.084Z"
  },
  "nli": {
   "quando": "2026-12-08T06:09:24.586Z",
@@ -280,7 +280,7 @@
   "ultimo_ok": "2026-12-08T06:09:24.586Z"
  },
  "onb": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)",
   "ultimo_ok": "2026-11-21T10:47:39.517Z"
  },
@@ -350,7 +350,7 @@
   "ultimo_ok": "2026-12-08T04:29:45.752Z"
  },
  "stoccarda": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "sospesa: manifesti di Marburgo non raggiungibili",
   "ultimo_ok": "2026-10-24T19:49:16.763Z"
  },
@@ -405,7 +405,7 @@
   "ultimo_ok": "2026-12-08T04:34:02.345Z"
  },
  "wolfenbuettel": {
-  "quando": "2026-12-08T03:10:04.365Z",
+  "quando": "2026-12-09T03:30:01.084Z",
   "esito": "sospesa: server iiif.hab.de non raggiungibile",
   "ultimo_ok": "2026-10-24T19:49:16.763Z"
  },
