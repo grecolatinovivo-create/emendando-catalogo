@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T04:44:01.928Z",
+ "aggiornato": "2026-12-09T04:37:21.957Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -24,7 +24,7 @@
   },
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
-   "codici": 477,
+   "codici": 478,
    "esito": "ok"
   },
   "gallica": {
@@ -80,7 +80,7 @@
   "leiden": {
    "nome": "Universiteitsbibliotheek Leiden (digitalcollections.universiteitleiden.nl)",
    "codici": 510,
-   "esito": "ok"
+   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 92): riprenderà alla prossima esecuzione"
   },
   "bamberga": {
    "nome": "Staatsbibliothek Bamberg, Bamberga (dati dal Handschriftenportal, handschriftenportal.de)",
@@ -225,7 +225,7 @@
   "uva": {
    "nome": "Allard Pierson, Universiteit van Amsterdam (uvaerfgoed.nl)",
    "codici": 3,
-   "esito": "ok"
+   "esito": "errore: HTTP 403"
   },
   "vlaustria": {
    "nome": "Universitätsbibliothek Graz e Universitätsbibliothek Salzburg (unipub.uni-graz.at, eplus.uni-salzburg.at; elenco dalle sitemap, manifesti IIIF delle biblioteche)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11988,
+ "totale": 11989,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -338226,6 +338226,70 @@
    ],
    "manifest": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/ce7070be-9462-4caa-807d-b6d1a2f52116.json",
    "pagina": "https://digital.bodleian.ox.ac.uk/objects/ce7070be-9462-4caa-807d-b6d1a2f52116/",
+   "licenza": "CC BY-NC 4.0",
+   "immagini": null
+  },
+  {
+   "id": "bod-6d3f4c53-acef-447a-a58c-ba0d01658b28",
+   "fonte": "bodleian",
+   "biblioteca": "Lincoln College",
+   "citta": "Oxford",
+   "segnatura": "MS. Lat. 100",
+   "datazione": "1118 × 1125",
+   "secolo": [
+    12,
+    12
+   ],
+   "lingue": [
+    "la",
+    "en"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "De re militari; Stratagemata; Breuiarium ab urbe condita",
+   "autori": [
+    {
+     "id": "livio",
+     "autore": "Livio",
+     "latino": "Livius",
+     "categoria": "classico-latino",
+     "opere": [
+      "Ab urbe condita"
+     ],
+     "corrispondenza": "titolo: «De re militari; Stratagemata; Breuiarium ab urbe condita»"
+    },
+    {
+     "id": "eutropio",
+     "autore": "Eutropio",
+     "latino": "Eutropius",
+     "categoria": "classico-latino",
+     "opere": [
+      "Breviarium ab urbe condita"
+     ],
+     "corrispondenza": "autore: «Frontinus, Sextus Julius ; Vegetius Renatus, Flavius ; Eutropius, active 4th century»"
+    },
+    {
+     "id": "vegezio",
+     "autore": "Vegezio",
+     "latino": "Vegetius",
+     "categoria": "classico-latino",
+     "opere": [
+      "Epitoma rei militaris"
+     ],
+     "corrispondenza": "autore: «Frontinus, Sextus Julius ; Vegetius Renatus, Flavius ; Eutropius, active 4th century»"
+    },
+    {
+     "id": "frontino",
+     "autore": "Frontino",
+     "latino": "Frontinus",
+     "categoria": "classico-latino",
+     "opere": [
+      "Strategemata"
+     ],
+     "corrispondenza": "autore: «Frontinus, Sextus Julius ; Vegetius Renatus, Flavius ; Eutropius, active 4th century»"
+    }
+   ],
+   "manifest": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/6d3f4c53-acef-447a-a58c-ba0d01658b28.json",
+   "pagina": "https://digital.bodleian.ox.ac.uk/objects/6d3f4c53-acef-447a-a58c-ba0d01658b28/",
    "licenza": "CC BY-NC 4.0",
    "immagini": null
   },

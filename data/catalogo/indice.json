@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-09T03:54:28.404Z",
- "totale": 650540,
- "con_autori": 37336,
+ "aggiornato": "2026-12-09T04:37:21.957Z",
+ "totale": 650543,
+ "con_autori": 37337,
  "miniati": 11028,
  "musica": 21141,
- "manoscritti": 537672,
+ "manoscritti": 537675,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106250
+   "codici": 106253
   },
   "?": {
    "nome": "lingua non indicata",
@@ -105,7 +105,7 @@
   },
   "en": {
    "nome": "inglese",
-   "codici": 7164
+   "codici": 7165
   },
   "cop": {
    "nome": "copto",
@@ -435,7 +435,7 @@
  "categorie": {
   "classico-latino": {
    "nome": "classici latini",
-   "codici": 7840
+   "codici": 7841
   },
   "classico-greco": {
    "nome": "classici greci",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532336
+   "codici": 532339
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -668,7 +668,7 @@
    "nome": "Livio",
    "latino": "Livius",
    "categoria": "classico-latino",
-   "codici": 283,
+   "codici": 284,
    "forme": [
     "Titus Livius",
     "Titi Livii",
@@ -997,7 +997,7 @@
    "nome": "Eutropio",
    "latino": "Eutropius",
    "categoria": "classico-latino",
-   "codici": 42,
+   "codici": 43,
    "forme": [
     "Eutropii",
     "Eutrope"
@@ -1007,7 +1007,7 @@
    "nome": "Vegezio",
    "latino": "Vegetius",
    "categoria": "classico-latino",
-   "codici": 99,
+   "codici": 100,
    "forme": [
     "Vegetii",
     "Vegece",
@@ -1058,7 +1058,7 @@
    "nome": "Frontino",
    "latino": "Frontinus",
    "categoria": "classico-latino",
-   "codici": 47,
+   "codici": 48,
    "forme": [
     "Frontini",
     "Frontin",
@@ -7578,7 +7578,7 @@
   },
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
-   "codici": 10088,
+   "codici": 10091,
    "carte": 79,
    "carte_stampa": 0,
    "miniati": 53,
@@ -7588,13 +7588,13 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1439,
+   "con_autori": 1440,
    "lingue": {
-    "la": 3789,
+    "la": 3792,
     "fa": 95,
     "fr": 313,
     "cy": 25,
-    "en": 2518,
+    "en": 2519,
     "?": 947,
     "zh": 656,
     "xx": 391,
@@ -10660,7 +10660,7 @@
   {
    "file": "indice/bodleian-0.json",
    "fonte": "bodleian",
-   "righe": 10088
+   "righe": 10091
   },
   {
    "file": "indice/gallica-0.json",
@@ -21826,7 +21826,7 @@
   2,
   27,
   2,
-  7,
+  10,
   1,
   31,
   1,
