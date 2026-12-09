@@ -1,4 +1,4 @@
-{"aggiornato":"2026-11-24T11:32:30.239Z","elenco":"2026-11-24T11:32:30.239Z","completato":"2026-10-26T13:15:31.598Z","cursore":null,"totali":{"ostasiatische.handschriften":1413,"suedostasiatische.handschriften":321},"voci":{
+{"aggiornato":"2026-12-09T01:18:40.741Z","elenco":"2026-12-09T01:18:40.741Z","completato":"2026-10-26T13:15:31.598Z","cursore":null,"totali":{"ostasiatische.handschriften":1413,"suedostasiatische.handschriften":321},"voci":{
 "PPN73799973X":{"t":"Catalogus van voorwerpen afkomstig uit Soerakarta","g":"s","l":["jav"]},
 "PPN74756521X":{"t":"Hikayat Nabi mikraj","g":"s","l":["may"],"r":"Public Domain Mark 1.0"},
 "PPN74989122X":{"t":"Einzelhandschrift in Khmer- und Thai-Schrift; Astrologie","g":"s","l":["khm"],"d":"1800","r":"Public Domain Mark 1.0"},
@@ -228,7 +228,7 @@
 "PPN828744343":{"t":"Verordnung von 1825","g":"s","l":["may"],"r":"Public Domain Mark 1.0"},
 "PPN828746109":{"t":"Undang-undang Melaka","g":"s","l":["may"],"r":"Public Domain Mark 1.0"},
 "PPN828747806":{"t":"Kitab Faraid Melayu","g":"s","l":["may"],"r":"Public Domain Mark 1.0"},
-"PPN828749639":{"t":"Darma Pātañjala","g":"s","l":["kaw"],"d":"1400","r":"Public Domain Mark 1.0"},
+"PPN828749639":{"t":"Dharma Pātañjala","g":"s","l":["kaw"],"d":"1400","r":"Public Domain Mark 1.0"},
 "PPN828753148":{"t":"Historischer Überblick - Provinz Bagelen","g":"s","l":["jav"],"r":"Public Domain Mark 1.0"},
 "PPN828792542":{"t":"Balinesischer Kalender","g":"s","l":["ban"],"r":"Public Domain Mark 1.0"},
 "PPN828793417":{"t":"Hikayat Nabi Bercukur","g":"s","l":["mak"],"r":"Public Domain Mark 1.0"},

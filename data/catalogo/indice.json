@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-09T01:10:21.440Z",
- "totale": 650531,
+ "aggiornato": "2026-12-09T01:51:38.538Z",
+ "totale": 650540,
  "con_autori": 37336,
  "miniati": 11028,
  "musica": 21141,
- "manoscritti": 537663,
+ "manoscritti": 537672,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -41,7 +41,7 @@
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58914
+   "codici": 58915
   },
   "grc": {
    "nome": "greco",
@@ -61,7 +61,7 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23335
+   "codici": 23339
   },
   "xx": {
    "nome": "altre lingue",
@@ -153,7 +153,7 @@
   },
   "gez": {
    "nome": "etiopico",
-   "codici": 1251
+   "codici": 1253
   },
   "cs": {
    "nome": "ceco",
@@ -177,7 +177,7 @@
   },
   "hy": {
    "nome": "armeno",
-   "codici": 666
+   "codici": 668
   },
   "arc": {
    "nome": "aramaico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532327
+   "codici": 532336
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -10133,7 +10133,7 @@
   },
   "sbbor": {
    "nome": "Staatsbibliothek zu Berlin: manoscritti non europei (tibetani, mongoli, sanscriti, islamici, ebraici, cristiano-orientali, africani; oai.sbb.berlin)",
-   "codici": 7851,
+   "codici": 7860,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 88,
@@ -10146,7 +10146,7 @@
    "con_autori": 88,
    "lingue": {
     "syr": 376,
-    "de": 31,
+    "de": 35,
     "ar": 5162,
     "sa": 296,
     "xx": 344,
@@ -10156,13 +10156,13 @@
     "cop": 137,
     "zh": 6,
     "la": 17,
-    "?": 45,
+    "?": 46,
     "he": 424,
-    "hy": 98,
+    "hy": 100,
     "gn": 3,
     "mnc": 1,
     "bo": 38,
-    "gez": 82,
+    "gez": 84,
     "my": 1,
     "ka": 10,
     "arc": 17,
@@ -11045,7 +11045,7 @@
   {
    "file": "indice/sbbor-0.json",
    "fonte": "sbbor",
-   "righe": 7851
+   "righe": 7860
   },
   {
    "file": "indice/nomfoundation-0.json",
@@ -23025,7 +23025,7 @@
   17,
   5,
   175,
-  12354,
+  12363,
   7,
   16,
   27,
