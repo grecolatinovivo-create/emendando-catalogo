@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T04:31:58.325Z",
- "totale": 638366,
- "con_autori": 37325,
- "miniati": 10201,
+ "aggiornato": "2026-12-10T06:07:40.465Z",
+ "totale": 639819,
+ "con_autori": 37329,
+ "miniati": 10285,
  "musica": 21156,
- "manoscritti": 525498,
+ "manoscritti": 526951,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106243
+   "codici": 106246
   },
   "?": {
    "nome": "lingua non indicata",
@@ -45,11 +45,11 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 40127
+   "codici": 40128
   },
   "ar": {
    "nome": "arabo",
-   "codici": 34615
+   "codici": 34671
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -57,15 +57,15 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26478
+   "codici": 26479
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23307
+   "codici": 23328
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 19623
+   "codici": 19849
   },
   "pi": {
    "nome": "pali",
@@ -85,23 +85,23 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10509
+   "codici": 10510
   },
   "zh": {
    "nome": "cinese",
    "codici": 9660
   },
+  "he": {
+   "nome": "ebraico",
+   "codici": 9552
+  },
   "pl": {
    "nome": "polacco",
    "codici": 8376
   },
-  "he": {
-   "nome": "ebraico",
-   "codici": 8101
-  },
   "it": {
    "nome": "italiano",
-   "codici": 8045
+   "codici": 8062
   },
   "en": {
    "nome": "inglese",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4596
+   "codici": 4625
   },
   "bo": {
    "nome": "tibetano",
@@ -133,11 +133,11 @@
   },
   "ca": {
    "nome": "catalano",
-   "codici": 3419
+   "codici": 3420
   },
   "tr": {
    "nome": "turco",
-   "codici": 2739
+   "codici": 2742
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -185,11 +185,11 @@
   },
   "arc": {
    "nome": "aramaico",
-   "codici": 475
+   "codici": 504
   },
   "ru": {
    "nome": "russo",
-   "codici": 458
+   "codici": 459
   },
   "ka": {
    "nome": "georgiano",
@@ -213,7 +213,7 @@
   },
   "oc": {
    "nome": "occitano",
-   "codici": 177
+   "codici": 178
   },
   "shn": {
    "nome": "shan",
@@ -443,7 +443,7 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15705
+   "codici": 15709
   },
   "medievale": {
    "nome": "autori medievali",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 520162
+   "codici": 521615
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7128,
+   "codici": 7132,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -4487,6 +4487,7 @@
   "Besançon, Mus. des Beaux Arts et d'Arch.",
   "Besançon, Mus. des Beaux Arts et d'Arch. (Frament b); Besançon, S. Madeleine, Kirche, vermauert (Fragmente a u. c)",
   "Besançon, Mus. des Beaux Arts et d'Arch.?",
+  "Bevis of Hampton JER NLI (copia digitale della National Library of Israel)",
   "Béziers, Mus. Biterrois",
   "Bibioteka Wyższego Seminarium Duchownego w Płocku",
   "Bible Society, Cambridge",
@@ -5885,6 +5886,7 @@
   "Nin, Muz. Ninsk. Star.",
   "Nin, Ždrijac, Privatbesitz",
   "Niš, Nar. Muz.",
+  "NLI (copia digitale della National Library of Israel)",
   "Nonaka Usaien (野中烏犀圓), Saga",
   "Norcia",
   "Norcia, P.zzo Bucchi-Corazzini",
@@ -7533,7 +7535,7 @@
     "pi": 1,
     "syr": 7
    },
-   "esito": "ok",
+   "esito": "errore: fetch failed",
    "prefissi": [
     "bod-"
    ],
@@ -9292,8 +9294,9 @@
    "edizioni_principi": 0,
    "con_autori": 14,
    "lingue": {
-    "ar": 7,
-    "fa": 4,
+    "ar": 6,
+    "fa": 6,
+    "xx": 1,
     "cs": 1,
     "fr": 1,
     "it": 1,
@@ -9720,40 +9723,43 @@
   },
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
-   "codici": 1256,
+   "codici": 2709,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 94,
+   "miniati": 178,
    "musica": 0,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1,
+   "con_autori": 5,
    "lingue": {
-    "he": 1256,
-    "ar": 38,
-    "xx": 185,
-    "fa": 12,
-    "it": 16,
-    "de": 20,
-    "la": 2,
-    "arc": 4,
+    "xx": 410,
+    "it": 33,
+    "he": 2707,
+    "fa": 39,
+    "ar": 95,
+    "arc": 33,
+    "de": 41,
+    "la": 5,
     "en": 1,
-    "grc": 1,
-    "tr": 2,
+    "grc": 2,
+    "tr": 5,
     "pl": 1,
     "ka": 1,
     "nl": 1,
-    "fr": 1,
-    "es": 1
+    "fr": 2,
+    "es": 2,
+    "ca": 1,
+    "oc": 1,
+    "ru": 1
    },
-   "esito": "errore: manifesti letti in parte (mancano 14305): riprenderà alla prossima esecuzione",
+   "esito": "errore: manifesti letti in parte (mancano 12845): riprenderà alla prossima esecuzione",
    "prefissi": [
     "nli-"
    ],
-   "pezzi_voci": 2,
+   "pezzi_voci": 4,
    "indice": [
     "indice/nli-0.json"
    ]
@@ -10898,7 +10904,7 @@
   {
    "file": "indice/nli-0.json",
    "fonte": "nli",
-   "righe": 1256
+   "righe": 2709
   },
   {
    "file": "indice/getty-0.json",
@@ -11281,6 +11287,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "biblioteca",
   "biblioteca",
@@ -12680,6 +12687,7 @@
   "museo",
   "museo",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -14064,7 +14072,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1355,
+  "biblioteche": 1357,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -17404,6 +17412,7 @@
   "besancon",
   "besancon",
   "besancon",
+  "gerusalemme",
   null,
   "plock",
   "cambridge",
@@ -18802,6 +18811,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   "jp-saga",
   null,
   null,
@@ -20441,6 +20451,7 @@
   34,
   1,
   5,
+  1,
   3,
   2,
   3,
@@ -21789,7 +21800,7 @@
   1617,
   47,
   1,
-  1256,
+  2707,
   151,
   1,
   58,
@@ -21839,6 +21850,7 @@
   1,
   1,
   9,
+  1,
   14,
   1,
   1,
