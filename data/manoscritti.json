@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T06:10:16.677Z",
+ "aggiornato": "2026-12-10T04:16:10.006Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -70,7 +70,7 @@
   "malatestiana": {
    "nome": "Biblioteca Malatestiana, Cesena (Catalogo aperto dei manoscritti malatestiani; manifesti scritti dal catalogo)",
    "codici": 94,
-   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione"
+   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione"
   },
   "classense": {
    "nome": "Biblioteca Classense, Ravenna (www.cdc.classense.ra.it; elenco raccolto dal browser)",
@@ -225,7 +225,7 @@
   "uva": {
    "nome": "Allard Pierson, Universiteit van Amsterdam (uvaerfgoed.nl)",
    "codici": 3,
-   "esito": "errore: HTTP 403"
+   "esito": "ok"
   },
   "vlaustria": {
    "nome": "Universitätsbibliothek Graz e Universitätsbibliothek Salzburg (unipub.uni-graz.at, eplus.uni-salzburg.at; elenco dalle sitemap, manifesti IIIF delle biblioteche)",
@@ -285,7 +285,7 @@
   "rah": {
    "nome": "Real Academia de la Historia, Madrid (bibliotecadigital.rah.es; manifesti scritti dal catalogo)",
    "codici": 0,
-   "esito": "ok"
+   "esito": "errore: HTTP 500 https://bibliotecadigital.rah.es/es/oai/oai.do?verb=ListRecords&resumptionToken=33545473-7939-4da7-ba2e-ed11c300502f"
   },
   "bnchile": {
    "nome": "Biblioteca Nacional de Chile, Santiago (memoriachilena.gob.cl; codici in pubblico dominio, immagini estratte dai PDF)",
@@ -369,7 +369,7 @@
   },
   "manuscripta": {
    "nome": "manuscripta.se: Kungliga biblioteket, Uppsala universitetsbibliotek e altre biblioteche svedesi (manifesti IIIF di manuscripta.se)",
-   "codici": 36,
+   "codici": 40,
    "esito": "ok"
   },
   "bnl": {
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11988,
+ "totale": 11992,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -336117,9 +336117,9 @@
    "biblioteca": "Kungliga biblioteket",
    "citta": "Stoccolma",
    "segnatura": "Fd 8",
-   "datazione": "17th century, middle (before 1672)",
+   "datazione": "1600-talets mitt (före 1672)",
    "secolo": [
-    17,
+    16,
     17
    ],
    "lingue": [
@@ -336149,9 +336149,9 @@
    "biblioteca": "Kungliga biblioteket",
    "citta": "Stoccolma",
    "segnatura": "Fd 12",
-   "datazione": "17th century, middle (before 1672)",
+   "datazione": "1600-talets mitt (före 1672)",
    "secolo": [
-    17,
+    16,
     17
    ],
    "lingue": [
@@ -336201,7 +336201,7 @@
     "sv"
    ],
    "lingua_dedotta": false,
-   "titolo": "Plato, Critias. Swedish Translation by Johan Fredrik Peringskiöld",
+   "titolo": "Plato, Critias. Svensk översättning av Johan Fredrik Peringskiöld",
    "autori": [
     {
      "id": "platone",
@@ -336209,7 +336209,7 @@
      "latino": "Plato",
      "categoria": "classico-greco",
      "opere": [],
-     "corrispondenza": "titolo: «Plato, Critias. Swedish Translation by Johan Fredrik Peringskiöld»"
+     "corrispondenza": "titolo: «Plato, Critias. Svensk översättning av Johan Fredrik Peringskiöld»"
     }
    ],
    "manifest": "https://www.manuscripta.se/iiif/101926/manifest.json",
@@ -336326,15 +336326,17 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Aristotle commentary, Ethica",
+   "titolo": "Aristotle, Nicomachean Ethics, with Commentary by Eustratius Nicaenus, Translated into Latin by Robert Grosseteste",
    "autori": [
     {
      "id": "aristotele",
      "autore": "Aristotele",
      "latino": "Aristoteles",
      "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Aristotle commentary, Ethica»"
+     "opere": [
+      "Etica Nicomachea"
+     ],
+     "corrispondenza": "titolo: «Aristotle, Nicomachean Ethics, with Com…»"
     }
    ],
    "manifest": "https://www.manuscripta.se/iiif/102937/manifest.json",
@@ -336357,7 +336359,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Consolatio Philosophiae",
+   "titolo": "Boethius, Consolatio Philosophiae",
    "autori": [
     {
      "id": "boezio",
@@ -336367,7 +336369,7 @@
      "opere": [
       "De consolatione philosophiae"
      ],
-     "corrispondenza": "titolo: «Consolatio Philosophiae»"
+     "corrispondenza": "titolo: «Boethius, Consolatio Philosophiae»"
     }
    ],
    "manifest": "https://www.manuscripta.se/iiif/102938/manifest.json",
@@ -336390,7 +336392,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Epistuale ad familiares",
+   "titolo": "Cicero, Epistuale ad familiares",
    "autori": [
     {
      "id": "cicerone",
@@ -336400,11 +336402,99 @@
      "opere": [
       "Epistulae ad familiares"
      ],
-     "corrispondenza": "titolo: «Epistuale ad familiares»"
+     "corrispondenza": "titolo: «Cicero, Epistuale ad familiares»"
     }
    ],
    "manifest": "https://www.manuscripta.se/iiif/102939/manifest.json",
    "pagina": "https://www.manuscripta.se/ms/102939",
+   "licenza": "Public Domain Mark 1.0 (manuscripta.se)",
+   "immagini": null
+  },
+  {
+   "id": "manuscripta-102940",
+   "fonte": "manuscripta",
+   "biblioteca": "Kungliga biblioteket",
+   "citta": "Stoccolma",
+   "segnatura": "Va 10",
+   "datazione": "1465–1468, 1485",
+   "secolo": [
+    15,
+    15
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Cicero, De inventione with commentary. Ps-Cicero, Ad Herennium. Boethius, De differentiis topicis",
+   "autori": [
+    {
+     "id": "cicerone",
+     "autore": "Cicerone",
+     "latino": "Cicero",
+     "categoria": "classico-latino",
+     "opere": [
+      "De inventione"
+     ],
+     "corrispondenza": "titolo: «Cicero, De inventione with commentar…»"
+    },
+    {
+     "id": "boezio",
+     "autore": "Boezio",
+     "latino": "Boethius",
+     "categoria": "classico-latino",
+     "opere": [
+      "De topicis differentiis"
+     ],
+     "corrispondenza": "titolo: «…cero, Ad Herennium. Boethius, De differentiis topicis»"
+    }
+   ],
+   "manifest": "https://www.manuscripta.se/iiif/102940/manifest.json",
+   "pagina": "https://www.manuscripta.se/ms/102940",
+   "licenza": "Public Domain Mark 1.0 (manuscripta.se)",
+   "immagini": null
+  },
+  {
+   "id": "manuscripta-102941",
+   "fonte": "manuscripta",
+   "biblioteca": "Kungliga biblioteket",
+   "citta": "Stoccolma",
+   "segnatura": "Va 13",
+   "datazione": "15th century",
+   "secolo": [
+    15,
+    15
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Cicero, De officiis, De amicitia, De senectute. Sallustius, Bellum Catilinarium, Bellum Iugurthinum",
+   "autori": [
+    {
+     "id": "cicerone",
+     "autore": "Cicerone",
+     "latino": "Cicero",
+     "categoria": "classico-latino",
+     "opere": [
+      "De officiis",
+      "Laelius de amicitia",
+      "Cato maior de senectute"
+     ],
+     "corrispondenza": "titolo: «Cicero, De officiis, De amicitia, De…»"
+    },
+    {
+     "id": "sallustio",
+     "autore": "Sallustio",
+     "latino": "Sallustius",
+     "categoria": "classico-latino",
+     "opere": [
+      "Bellum Iugurthinum"
+     ],
+     "corrispondenza": "titolo: «…s, De amicitia, De senectute. Sallustius, Bellum Catilinarium, Bellum…»"
+    }
+   ],
+   "manifest": "https://www.manuscripta.se/iiif/102941/manifest.json",
+   "pagina": "https://www.manuscripta.se/ms/102941",
    "licenza": "Public Domain Mark 1.0 (manuscripta.se)",
    "immagini": null
   },
@@ -336420,7 +336510,7 @@
     "la"
    ],
    "lingua_dedotta": false,
-   "titolo": "Antiquitates judaicae, Sentences",
+   "titolo": "Josefus Flavius, Antiquitates judaicae. Petrus Lombardus, Sentences",
    "autori": [
     {
      "id": "flavio-giuseppe",
@@ -336430,11 +336520,85 @@
      "opere": [
       "Antichità giudaiche"
      ],
-     "corrispondenza": "titolo: «Antiquitates judaicae, Sentences»"
+     "corrispondenza": "titolo: «Josefus Flavius, Antiquitates judaicae. Petrus Lombardus, Sentences»"
+    },
+    {
+     "id": "pietro-lombardo",
+     "autore": "Pietro Lombardo",
+     "latino": "Petrus Lombardus",
+     "categoria": "medievale",
+     "opere": [],
+     "corrispondenza": "titolo: «Josefus Flavius, Antiquitates judaicae. Petrus Lombardus, Sentences»"
     }
    ],
    "manifest": "https://www.manuscripta.se/iiif/102904/manifest.json",
    "pagina": "https://www.manuscripta.se/ms/102904",
+   "licenza": "Public Domain Mark 1.0 (manuscripta.se)",
+   "immagini": null
+  },
+  {
+   "id": "manuscripta-102905",
+   "fonte": "manuscripta",
+   "biblioteca": "Kungliga biblioteket",
+   "citta": "Stoccolma",
+   "segnatura": "Va 26",
+   "datazione": "1470",
+   "secolo": [
+    15,
+    15
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Seneca, Tragedies",
+   "autori": [
+    {
+     "id": "seneca",
+     "autore": "Seneca",
+     "latino": "Seneca",
+     "categoria": "classico-latino",
+     "opere": [
+      "Tragedie"
+     ],
+     "corrispondenza": "titolo: «Seneca, Tragedies»"
+    }
+   ],
+   "manifest": "https://www.manuscripta.se/iiif/102905/manifest.json",
+   "pagina": "https://www.manuscripta.se/ms/102905",
+   "licenza": "Public Domain Mark 1.0 (manuscripta.se)",
+   "immagini": null
+  },
+  {
+   "id": "manuscripta-101705",
+   "fonte": "manuscripta",
+   "biblioteca": "Kungliga biblioteket",
+   "citta": "Stoccolma",
+   "segnatura": "Va 27",
+   "datazione": "14th century",
+   "secolo": [
+    14,
+    14
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Vita Terentii. Terentius, Comoediae",
+   "autori": [
+    {
+     "id": "terenzio",
+     "autore": "Terenzio",
+     "latino": "Terentius",
+     "categoria": "classico-latino",
+     "opere": [
+      "Commedie"
+     ],
+     "corrispondenza": "titolo: «Vita Terentii. Terentius, Comoediae»"
+    }
+   ],
+   "manifest": "https://www.manuscripta.se/iiif/101705/manifest.json",
+   "pagina": "https://www.manuscripta.se/ms/101705",
    "licenza": "Public Domain Mark 1.0 (manuscripta.se)",
    "immagini": null
   },

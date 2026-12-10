@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T03:13:47.085Z",
- "totale": 638250,
- "con_autori": 37317,
- "miniati": 10209,
- "musica": 21141,
- "manoscritti": 525382,
+ "aggiornato": "2026-12-10T04:16:10.006Z",
+ "totale": 638319,
+ "con_autori": 37322,
+ "miniati": 10201,
+ "musica": 21152,
+ "manoscritti": 525451,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106219
+   "codici": 106227
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58915
+   "codici": 58972
   },
   "grc": {
    "nome": "greco",
@@ -57,11 +57,11 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26476
+   "codici": 26478
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23287
+   "codici": 23288
   },
   "xx": {
    "nome": "altre lingue",
@@ -165,7 +165,7 @@
   },
   "sv": {
    "nome": "svedese",
-   "codici": 870
+   "codici": 873
   },
   "akk": {
    "nome": "accadico",
@@ -173,7 +173,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 822
+   "codici": 823
   },
   "hy": {
    "nome": "armeno",
@@ -435,7 +435,7 @@
  "categorie": {
   "classico-latino": {
    "nome": "classici latini",
-   "codici": 7840
+   "codici": 7844
   },
   "classico-greco": {
    "nome": "classici greci",
@@ -447,13 +447,13 @@
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9780
+   "codici": 9782
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 520046
+   "codici": 520115
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -498,7 +498,7 @@
    "nome": "Terenzio",
    "latino": "Terentius",
    "categoria": "classico-latino",
-   "codici": 270,
+   "codici": 271,
    "forme": [
     "Terentii",
     "Terentio",
@@ -539,7 +539,7 @@
    "nome": "Cicerone",
    "latino": "Cicero",
    "categoria": "classico-latino",
-   "codici": 1389,
+   "codici": 1391,
    "forme": [
     "Ciceronis",
     "Ciceronem",
@@ -574,7 +574,7 @@
    "nome": "Sallustio",
    "latino": "Sallustius",
    "categoria": "classico-latino",
-   "codici": 240,
+   "codici": 241,
    "forme": [
     "Sallustii",
     "Sallustium",
@@ -683,7 +683,7 @@
    "nome": "Seneca",
    "latino": "Seneca",
    "categoria": "classico-latino",
-   "codici": 514,
+   "codici": 515,
    "forme": [
     "Senecae",
     "Senecam",
@@ -918,7 +918,7 @@
    "nome": "Boezio",
    "latino": "Boethius",
    "categoria": "classico-latino",
-   "codici": 761,
+   "codici": 762,
    "forme": [
     "Boetius",
     "Boethii",
@@ -2839,7 +2839,7 @@
    "nome": "Pietro Lombardo",
    "latino": "Petrus Lombardus",
    "categoria": "medievale",
-   "codici": 374,
+   "codici": 375,
    "forme": [
     "Petri Lombardi",
     "Peter Lombard",
@@ -3259,7 +3259,7 @@
    "nome": "Avicenna",
    "latino": "Avicenna",
    "categoria": "medievale",
-   "codici": 569,
+   "codici": 570,
    "forme": [
     "Avicennae",
     "Ibn Sina",
@@ -10103,11 +10103,11 @@
   },
   "nb": {
    "nome": "Nasjonalbiblioteket, Oslo: manoscritti, manoscritti musicali e carte geografiche (api.nb.no; manifesti IIIF della biblioteca)",
-   "codici": 16713,
+   "codici": 16771,
    "carte": 477,
    "carte_stampa": 3145,
    "miniati": 8,
-   "musica": 7600,
+   "musica": 7612,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
@@ -10115,7 +10115,7 @@
    "edizioni_principi": 0,
    "con_autori": 99,
    "lingue": {
-    "?": 16338,
+    "?": 16396,
     "grc": 27,
     "de": 107,
     "la": 131,
@@ -10137,32 +10137,33 @@
   },
   "manuscripta": {
    "nome": "manuscripta.se: Kungliga biblioteket, Uppsala universitetsbibliotek e altre biblioteche svedesi (manifesti IIIF di manuscripta.se)",
-   "codici": 1622,
+   "codici": 1633,
    "carte": 1,
    "carte_stampa": 0,
-   "miniati": 8,
-   "musica": 22,
+   "miniati": 0,
+   "musica": 21,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 97,
+   "con_autori": 102,
    "lingue": {
     "grc": 126,
     "da": 39,
-    "sv": 825,
-    "la": 395,
-    "de": 34,
-    "fr": 23,
+    "sv": 828,
+    "la": 403,
+    "de": 35,
+    "fr": 25,
     "it": 3,
-    "?": 13,
+    "?": 12,
     "fi": 1,
     "es": 2,
     "is": 324,
     "en": 1,
     "no": 12,
-    "el": 1
+    "el": 1,
+    "nl": 1
    },
    "esito": "ok",
    "prefissi": [
@@ -10947,12 +10948,12 @@
   {
    "file": "indice/nb-0.json",
    "fonte": "nb",
-   "righe": 16713
+   "righe": 16771
   },
   {
    "file": "indice/manuscripta-0.json",
    "fonte": "manuscripta",
-   "righe": 1622
+   "righe": 1633
   },
   {
    "file": "indice/bnl-0.json",
@@ -21365,7 +21366,7 @@
   6,
   1,
   1,
-  967,
+  976,
   1,
   4,
   3,
@@ -21776,7 +21777,7 @@
   82,
   3,
   40,
-  16713,
+  16771,
   67,
   1,
   1,
@@ -22245,7 +22246,7 @@
   1,
   69,
   1,
-  1,
+  3,
   2,
   1,
   2,
