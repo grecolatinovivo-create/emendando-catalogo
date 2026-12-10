@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T07:11:08.039Z",
- "totale": 641290,
- "con_autori": 37330,
- "miniati": 10381,
+ "aggiornato": "2026-12-10T08:06:50.834Z",
+ "totale": 642733,
+ "con_autori": 37333,
+ "miniati": 10463,
  "musica": 21156,
- "manoscritti": 528422,
+ "manoscritti": 529865,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106246
+   "codici": 106250
   },
   "?": {
    "nome": "lingua non indicata",
@@ -45,11 +45,11 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 40128
+   "codici": 40129
   },
   "ar": {
    "nome": "arabo",
-   "codici": 34842
+   "codici": 34919
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -61,11 +61,11 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23331
+   "codici": 23332
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 20069
+   "codici": 20253
   },
   "pi": {
    "nome": "pali",
@@ -77,7 +77,7 @@
   },
   "he": {
    "nome": "ebraico",
-   "codici": 11022
+   "codici": 12465
   },
   "lo": {
    "nome": "lao",
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10510
+   "codici": 10513
   },
   "zh": {
    "nome": "cinese",
@@ -101,11 +101,11 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8065
+   "codici": 8093
   },
   "en": {
    "nome": "inglese",
-   "codici": 7152
+   "codici": 7155
   },
   "cop": {
    "nome": "copto",
@@ -117,11 +117,11 @@
   },
   "pt": {
    "nome": "portoghese",
-   "codici": 4949
+   "codici": 4952
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4629
+   "codici": 4631
   },
   "bo": {
    "nome": "tibetano",
@@ -137,7 +137,7 @@
   },
   "tr": {
    "nome": "turco",
-   "codici": 2742
+   "codici": 2746
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -173,7 +173,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 823
+   "codici": 824
   },
   "hy": {
    "nome": "armeno",
@@ -185,11 +185,11 @@
   },
   "arc": {
    "nome": "aramaico",
-   "codici": 533
+   "codici": 541
   },
   "ru": {
    "nome": "russo",
-   "codici": 459
+   "codici": 460
   },
   "ka": {
    "nome": "georgiano",
@@ -443,7 +443,7 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15710
+   "codici": 15713
   },
   "medievale": {
    "nome": "autori medievali",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 523086
+   "codici": 524529
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7133,
+   "codici": 7136,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -4685,6 +4685,7 @@
   "Bodleian Library, Cambridge",
   "Bodleian Library, Oxford",
   "Boǧazköy, Mus., Hof",
+  "BOL Colunga (copia digitale della National Library of Israel)",
   "Bölcske, Múzeum, Lap. 22",
   "Bölcske, Múzeum, Lapidarium",
   "Bonn Center for Digital Humanities",
@@ -4825,11 +4826,13 @@
   "Chester Beatty, Dublino",
   "Chester, Grosvenor Mus.",
   "Chesters, Mus.",
+  "Chicago Hartman MS. (copia digitale della National Library of Israel)",
   "Chieming, Mariä Himmelfahrt, Pfarrkirche, vermauert",
   "Christ Church Mus 1295 (aka, Oxford",
   "Christ Church, Oxford",
   "Christ's College Library, Cambridge",
   "Christ's College, Cambridge",
+  "Christian polemic against the Jewish faith JER NLI Var. (copia digitale della National Library of Israel)",
   "Cingoli, Mus. Arch.",
   "Cingoli, S. Vittore",
   "CIRAD",
@@ -5019,6 +5022,7 @@
   "Eton College Library, Cambridge",
   "Etruscan Academy Museum of the City of Cortona",
   "Ettlingen, Mus. Ettlingen",
+  "Eulogy for Aaron Nunez Cardozo JER NLI Var. (copia digitale della National Library of Israel)",
   "Exeter College, Oxford",
   "Expozice Knihovny Latinské školy, Jáchymov",
   "Expozitura Latinské školy, Jáchymov",
@@ -5118,7 +5122,10 @@
   "Graz, Landesmus. Joanneum, Lapidarium Schloß Eggenberg",
   "Grolier Club, New York",
   "Gross Family Collection (copia digitale della National Library of Israel), Tel Aviv",
+  "Gross William L TLV (copia digitale della National Library of Israel)",
   "Gross William L. Tel Aviv Israel Ms. EE. (copia digitale della National Library of Israel)",
+  "Gross William L. Tel Aviv Israel Ms. IT. (copia digitale della National Library of Israel)",
+  "Gross William L. Tel Aviv Israel Ms. MO. (copia digitale della National Library of Israel)",
   "Groß-Gerau, Privatbesitz",
   "Groß-Gerau, Stadtmus.",
   "Groß-Gerau, StadtmusStadtmusStadtmus.",
@@ -5304,6 +5311,7 @@
   "John Rylands University Library of Manchester, Cambridge",
   "Jonvelle",
   "Jordan Archaeological Museum",
+  "JTS Acc. (copia digitale della National Library of Israel)",
   "Jülich, Mus. Zitadelle Jülich",
   "Jülich, Mus. Zitadelle Jülich; Bonn, Rhein. Landesmus. (Kopie)",
   "Kairo, Egypt. Mus.",
@@ -5498,9 +5506,11 @@
   "Linz, Oberösterreich. Landesmus., Schloßmus.",
   "Lipjan / Lipljan, Janjeva / Janjevo, Pfarrhaus",
   "Liria (Llíria)",
+  "LIVORNO TT (copia digitale della National Library of Israel)",
   "Ljubljana, Nar. Muz. Slov.",
   "Lodi",
   "LON Beth Din (copia digitale della National Library of Israel)",
+  "LON VALM (copia digitale della National Library of Israel)",
   "London Museum",
   "London, Brit. Mus.",
   "London, Brit. Mus.; Frankfurt/Main, Arch. Mus. (Kopie)",
@@ -5613,6 +5623,7 @@
   "Medical Historical Library, Cushing/Whitney Medical Library, New Haven",
   "Medieval Mile Museum, Kilkenny",
   "Medinaceli",
+  "MELBOURNE (copia digitale della National Library of Israel)",
   "Melrose, Abbotsford",
   "Melrose, Abbotsford House",
   "Mémoires d'Ici, Saint-Imier",
@@ -5662,6 +5673,7 @@
   "Monteleone, S. Vict.",
   "Montpellier Méditerranée Métropole - Médiathèque centrale Emile Zola",
   "Montreal Museum of Fine Arts, Cambridge",
+  "MONTSERRAT Or. (copia digitale della National Library of Israel)",
   "Moravská galerie v Brně, Brno",
   "Moravská zemská knihovna v Brně, Brno",
   "Moravské zemské muzeum, Brno",
@@ -6134,6 +6146,7 @@
   "Pförring, S. Sebastian, Kapelle, bei",
   "Pforzheim, Arch. Mus.",
   "Pharmaziemuseum der Universität Basel",
+  "PHIL UP Schoenberg (copia digitale della National Library of Israel)",
   "Pigorini National Museum of Prehistory and Ethnography",
   "Pio-Clementino museum",
   "Pisa, Duomo",
@@ -6622,6 +6635,7 @@
   "Sousse Archaeological Museum",
   "Sousse, Mus. de Sousse",
   "South Shields, Mus. and Art Gall.",
+  "SP IOS A (copia digitale della National Library of Israel)",
   "SP IOS B (copia digitale della National Library of Israel)",
   "Special Collections Library, Cambridge",
   "Special Collections, Cambridge",
@@ -9737,43 +9751,44 @@
   },
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
-   "codici": 4180,
+   "codici": 5623,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 274,
+   "miniati": 356,
    "musica": 0,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 6,
+   "con_autori": 9,
    "lingue": {
-    "he": 4177,
-    "arc": 62,
-    "xx": 630,
-    "ar": 266,
-    "fa": 43,
-    "it": 36,
-    "de": 44,
-    "la": 5,
-    "en": 1,
-    "grc": 2,
-    "tr": 5,
+    "he": 5620,
+    "arc": 70,
+    "xx": 814,
+    "ar": 343,
+    "fa": 45,
+    "es": 5,
+    "it": 64,
+    "pt": 3,
+    "nl": 2,
+    "tr": 9,
+    "ru": 2,
+    "en": 4,
+    "de": 45,
+    "la": 9,
+    "grc": 3,
     "pl": 1,
     "ka": 1,
-    "nl": 1,
     "fr": 2,
-    "es": 2,
     "ca": 1,
-    "oc": 2,
-    "ru": 1
+    "oc": 2
    },
-   "esito": "errore: manifesti letti in parte (mancano 11372): riprenderà alla prossima esecuzione",
+   "esito": "errore: manifesti letti in parte (mancano 9926): riprenderà alla prossima esecuzione",
    "prefissi": [
     "nli-"
    ],
-   "pezzi_voci": 6,
+   "pezzi_voci": 8,
    "indice": [
     "indice/nli-0.json"
    ]
@@ -10918,7 +10933,7 @@
   {
    "file": "indice/nli-0.json",
    "fonte": "nli",
-   "righe": 4180
+   "righe": 5623
   },
   {
    "file": "indice/getty-0.json",
@@ -11499,6 +11514,7 @@
   "biblioteca",
   "biblioteca",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -11639,11 +11655,13 @@
   "biblioteca",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -11839,6 +11857,7 @@
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -11930,9 +11949,12 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12118,6 +12140,7 @@
   "biblioteca",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12312,8 +12335,10 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
+  "biblioteca",
   "biblioteca",
   "museo",
   "museo",
@@ -12427,6 +12452,7 @@
   "biblioteca",
   "biblioteca",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -12474,6 +12500,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
@@ -12948,6 +12975,7 @@
   "museo",
   "museo",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -13436,6 +13464,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
@@ -14100,7 +14129,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1371,
+  "biblioteche": 1385,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -17650,6 +17679,7 @@
   "cambridge",
   "oxford",
   null,
+  "gerusalemme",
   null,
   null,
   "bonn",
@@ -17790,11 +17820,13 @@
   "dublino",
   null,
   null,
+  "gerusalemme",
   null,
   "oxford",
   "oxford",
   "cambridge",
   "cambridge",
+  "gerusalemme",
   null,
   null,
   "parigi",
@@ -17984,6 +18016,7 @@
   "cambridge",
   null,
   null,
+  "gerusalemme",
   "oxford",
   "jachymov",
   "jachymov",
@@ -18083,6 +18116,9 @@
   null,
   "new-york",
   "tel-aviv",
+  "gerusalemme",
+  "gerusalemme",
+  "gerusalemme",
   "gerusalemme",
   null,
   null,
@@ -18269,6 +18305,7 @@
   "cambridge",
   null,
   null,
+  "gerusalemme",
   null,
   null,
   null,
@@ -18463,8 +18500,10 @@
   null,
   null,
   null,
+  "gerusalemme",
   "lubiana",
   null,
+  "gerusalemme",
   "gerusalemme",
   null,
   "londra",
@@ -18578,6 +18617,7 @@
   "new-haven",
   "kilkenny",
   null,
+  "gerusalemme",
   null,
   null,
   "saint-imier",
@@ -18627,6 +18667,7 @@
   null,
   "montpellier",
   "cambridge",
+  "gerusalemme",
   "brno",
   "brno",
   "brno",
@@ -19099,6 +19140,7 @@
   null,
   null,
   "basilea",
+  "gerusalemme",
   null,
   null,
   null,
@@ -19587,6 +19629,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   "gerusalemme",
   "cambridge",
   "cambridge",
@@ -20364,7 +20407,7 @@
   1,
   1,
   2,
-  72,
+  107,
   396,
   38,
   4,
@@ -20459,7 +20502,7 @@
   8,
   4,
   1631,
-  478,
+  678,
   1,
   1,
   1,
@@ -20626,7 +20669,7 @@
   288,
   182,
   1,
-  13,
+  19,
   1,
   3,
   24,
@@ -20702,6 +20745,7 @@
   1,
   12,
   10359,
+  1,
   1,
   1,
   17,
@@ -20843,11 +20887,13 @@
   1313,
   5,
   37,
+  1,
   3,
   1,
   74,
   2,
   19,
+  1,
   1,
   1,
   1,
@@ -20870,7 +20916,7 @@
   1,
   1,
   1,
-  16,
+  17,
   1,
   1,
   9,
@@ -21037,10 +21083,11 @@
   1,
   1,
   3,
+  1,
   31,
   5,
   1,
-  1,
+  7,
   14,
   13,
   2,
@@ -21078,7 +21125,7 @@
   1,
   2,
   8234,
-  1,
+  7,
   2,
   46,
   1,
@@ -21135,7 +21182,10 @@
   1,
   5,
   14,
-  83,
+  202,
+  1,
+  1,
+  1,
   1,
   1,
   2,
@@ -21320,6 +21370,7 @@
   89,
   632,
   9,
+  1,
   1,
   1,
   2,
@@ -21516,9 +21567,11 @@
   1,
   1,
   3,
+  2,
   58,
   1,
-  32,
+  38,
+  19,
   1,
   23,
   3,
@@ -21633,6 +21686,7 @@
   2,
   1,
   1,
+  1,
   2,
   10,
   42,
@@ -21680,6 +21734,7 @@
   1,
   1028,
   6,
+  1,
   1,
   469,
   6,
@@ -21866,7 +21921,7 @@
   1617,
   47,
   1,
-  3460,
+  4459,
   151,
   1,
   58,
@@ -22152,6 +22207,7 @@
   2,
   3,
   10,
+  2,
   1,
   1,
   1,
@@ -22326,7 +22382,7 @@
   1,
   3,
   2,
-  10,
+  20,
   1,
   2,
   77,
@@ -22640,7 +22696,8 @@
   1,
   7,
   2,
-  2,
+  6,
+  18,
   1,
   1,
   4,
