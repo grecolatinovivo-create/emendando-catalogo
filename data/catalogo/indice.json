@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T11:57:59.989Z",
- "totale": 648465,
- "con_autori": 37344,
- "miniati": 10797,
+ "aggiornato": "2026-12-10T12:54:08.145Z",
+ "totale": 649770,
+ "con_autori": 37345,
+ "miniati": 10970,
  "musica": 21156,
- "manoscritti": 535597,
+ "manoscritti": 536902,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106269
+   "codici": 106270
   },
   "?": {
    "nome": "lingua non indicata",
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35105
+   "codici": 35315
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -57,19 +57,19 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26488
+   "codici": 26489
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23355
+   "codici": 23357
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21180
+   "codici": 21417
   },
   "he": {
    "nome": "ebraico",
-   "codici": 18179
+   "codici": 19198
   },
   "pi": {
    "nome": "pali",
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10530
+   "codici": 10532
   },
   "zh": {
    "nome": "cinese",
@@ -101,11 +101,11 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8178
+   "codici": 8216
   },
   "en": {
    "nome": "inglese",
-   "codici": 7162
+   "codici": 7164
   },
   "cop": {
    "nome": "copto",
@@ -117,11 +117,11 @@
   },
   "pt": {
    "nome": "portoghese",
-   "codici": 4957
+   "codici": 4960
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4713
+   "codici": 4791
   },
   "bo": {
    "nome": "tibetano",
@@ -137,7 +137,7 @@
   },
   "tr": {
    "nome": "turco",
-   "codici": 2752
+   "codici": 2774
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -169,7 +169,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 854
+   "codici": 862
   },
   "akk": {
    "nome": "accadico",
@@ -181,7 +181,7 @@
   },
   "arc": {
    "nome": "aramaico",
-   "codici": 622
+   "codici": 628
   },
   "da": {
    "nome": "danese",
@@ -213,7 +213,7 @@
   },
   "oc": {
    "nome": "occitano",
-   "codici": 179
+   "codici": 182
   },
   "shn": {
    "nome": "shan",
@@ -241,7 +241,7 @@
   },
   "hu": {
    "nome": "ungherese",
-   "codici": 91
+   "codici": 92
   },
   "cai": {
    "nome": "altre lingue indigene di Mesoamerica e America centrale",
@@ -447,13 +447,13 @@
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9784
+   "codici": 9785
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 530261
+   "codici": 531566
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -3259,7 +3259,7 @@
    "nome": "Avicenna",
    "latino": "Avicenna",
    "categoria": "medievale",
-   "codici": 570,
+   "codici": 571,
    "forme": [
     "Avicennae",
     "Ibn Sina",
@@ -4920,6 +4920,7 @@
   "Dallas Museum of Art, Cambridge",
   "Damaskus, Nat. Mus.",
   "Dar al-Kutub, Cambridge",
+  "DARM Arch (copia digitale della National Library of Israel)",
   "DARM Arch R (copia digitale della National Library of Israel)",
   "Darmstadt, Hess. Landesmus.",
   "Darmstadt, Hess. Landesmus.?",
@@ -5136,6 +5137,7 @@
   "Gradishtë",
   "Graf-von-Schönborn'sche Schlossbibliothek, Pommersfelden",
   "Grand, Musée",
+  "GRAZ UB Druck (copia digitale della National Library of Israel)",
   "Graz, Landesmus. Joanneum",
   "Graz, Landesmus. Joanneum, Lapidarium Schloß Eggenberg",
   "Grolier Club, New York",
@@ -5227,6 +5229,7 @@
   "Husitské muzeum v Táboře, Tábor",
   "Igel",
   "Iglesia parroquial",
+  "IMOLA Arch. Com. (copia digitale della National Library of Israel)",
   "in situ",
   "Indiana University",
   "Indiana University, Lilly Library, Bloomington",
@@ -5319,6 +5322,7 @@
   "Jagsthausen, Schule",
   "Jatindramohan Sangrahashala, National Council of Education, Bengal (copie digitali di Penn), Kolkata",
   "Jávea, Mus. Arq. Mun.",
+  "JER BEN ZVI (copia digitale della National Library of Israel)",
   "JER Safrai (copia digitale della National Library of Israel)",
   "Jer. HEKHAL GOLDSCHMIDT (copia digitale della National Library of Israel)",
   "Jerash",
@@ -5346,6 +5350,7 @@
   "Kappeln, Pfarrhaus, vermauert",
   "Karataš, Magazin",
   "Karatepe-Aslantaş Open-Air Museum",
+  "KARLSRUHE Ei (copia digitale della National Library of Israel)",
   "Karlsruhe, Bad. Landesmus.",
   "Karlsruhe, Bad. Landesmus.; Badenweiler, Thermen (Kopie)",
   "Karlsruhe, Bad. Landesmus.; Ettlingen, Albbrücke (Kopie)",
@@ -5707,6 +5712,9 @@
   "Mosonmagyaróvár, Hansági Múz.",
   "Moulay Idriss, Caïdat d’Oualili, Site arch. de Volubilis",
   "Mount Melleray Abbey, Cappoquin",
+  "Ms. Ar. (copia digitale della National Library of Israel)",
+  "Ms. Fr. (copia digitale della National Library of Israel)",
+  "Ms. Yah. Ar. (copia digitale della National Library of Israel)",
   "München, Arch. Staatsslg.",
   "München, Arch. Staatsslg.; Passau, Oberhaus-Mus. (Kopie)",
   "München, Arch. Staatsslg.; Seeon-Seebruck, Seebruck, Römermus. Bedaium (Kopie)",
@@ -5966,6 +5974,8 @@
   "Okla., Green Collection, Oklahoma City",
   "Okresní muzeum Klatovy",
   "Okresní muzeum Mladá Boleslav",
+  "Olomouc VK (copia digitale della National Library of Israel)",
+  "Olomouc ZA (copia digitale della National Library of Israel)",
   "Olten, Hist. Mus.",
   "Orăştie, Muz. Etnogr. şi Arta Pop.",
   "Orbe, Boscéaz",
@@ -6123,6 +6133,7 @@
   "P. Heid. Inv. Kopt. 685 (M. Meyer, Heidelberger Papyrussammlung",
   "P. Heid. Inv. Kopt. 686 (A. Kropp, Heidelberger Papyrussammlung",
   "Padova, Mus. Civ.",
+  "Page (copia digitale della National Library of Israel)",
   "Paks, Városi Múz.",
   "Palazzo Albani del Drago (Rome)",
   "Palermo",
@@ -6176,6 +6187,7 @@
   "Pforzheim, Arch. Mus.",
   "Pharmaziemuseum der Universität Basel",
   "PHIL UP (copia digitale della National Library of Israel)",
+  "PHIL UP CAJS Rar (copia digitale della National Library of Israel)",
   "PHIL UP Schoenberg (copia digitale della National Library of Israel)",
   "Pigorini National Museum of Prehistory and Ethnography",
   "Pio-Clementino museum",
@@ -7234,6 +7246,7 @@
   "Wadi Tumilat",
   "Wall0067, South Tower, Palmyrene Gate",
   "Wall0069, South Tower, Palmyrene Gate",
+  "WALLACH (copia digitale della National Library of Israel)",
   "Warszawa, Muz. Nar. War.",
   "Weilerswist, Rathaus?",
   "Weißenburg/Bayern, Römermus.",
@@ -9785,44 +9798,45 @@
   },
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
-   "codici": 11355,
+   "codici": 12660,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 690,
+   "miniati": 863,
    "musica": 0,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 20,
+   "con_autori": 21,
    "lingue": {
-    "he": 11334,
-    "arc": 151,
-    "xx": 1741,
-    "ar": 529,
-    "fa": 127,
-    "tr": 15,
+    "he": 12353,
+    "arc": 157,
+    "xx": 1978,
+    "ar": 739,
+    "fa": 205,
+    "tr": 37,
     "grc": 8,
-    "es": 22,
-    "it": 149,
-    "de": 68,
-    "la": 28,
-    "nl": 32,
-    "pt": 8,
-    "fr": 11,
+    "es": 24,
+    "it": 187,
+    "de": 70,
+    "la": 29,
+    "nl": 40,
+    "pt": 11,
+    "fr": 12,
     "ru": 6,
-    "en": 11,
+    "en": 13,
+    "hu": 1,
     "pl": 1,
     "ka": 1,
     "ca": 1,
-    "oc": 2
+    "oc": 5
    },
-   "esito": "errore: manifesti letti in parte (mancano 4155): riprenderà alla prossima esecuzione",
+   "esito": "errore: manifesti letti in parte (mancano 2666): riprenderà alla prossima esecuzione",
    "prefissi": [
     "nli-"
    ],
-   "pezzi_voci": 15,
+   "pezzi_voci": 16,
    "indice": [
     "indice/nli-0.json"
    ]
@@ -10967,7 +10981,7 @@
   {
    "file": "indice/nli-0.json",
    "fonte": "nli",
-   "righe": 11355
+   "righe": 12660
   },
   {
    "file": "indice/getty-0.json",
@@ -11784,6 +11798,7 @@
   "museo",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -11999,6 +12014,7 @@
   "museo",
   "biblioteca",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -12090,6 +12106,7 @@
   "biblioteca",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -12184,6 +12201,7 @@
   "museo",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12209,6 +12227,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12570,6 +12589,9 @@
   "museo",
   "museo",
   "biblioteca",
+  "biblioteca",
+  "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12825,10 +12847,12 @@
   "biblioteca",
   "museo",
   "museo",
+  "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12986,6 +13010,7 @@
   "biblioteca",
   "biblioteca",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -13040,6 +13065,7 @@
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -14097,6 +14123,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -14197,7 +14224,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1419,
+  "biblioteche": 1432,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -17983,6 +18010,7 @@
   null,
   "cambridge",
   "gerusalemme",
+  "gerusalemme",
   "darmstadt",
   "darmstadt",
   "darmstadt",
@@ -18198,6 +18226,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   null,
   null,
   "new-york",
@@ -18289,6 +18318,7 @@
   "tabor",
   null,
   null,
+  "gerusalemme",
   null,
   null,
   "bloomington",
@@ -18383,6 +18413,7 @@
   null,
   "gerusalemme",
   "gerusalemme",
+  "gerusalemme",
   null,
   null,
   null,
@@ -18408,6 +18439,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   "karlsruhe",
   "karlsruhe",
   "karlsruhe",
@@ -18769,6 +18801,9 @@
   null,
   null,
   "cappoquin",
+  "gerusalemme",
+  "gerusalemme",
+  "gerusalemme",
   "monaco-di-baviera",
   "monaco-di-baviera",
   "monaco-di-baviera",
@@ -19028,6 +19063,8 @@
   null,
   "klatovy",
   "mlada-boleslav",
+  "gerusalemme",
+  "gerusalemme",
   null,
   null,
   null,
@@ -19185,6 +19222,7 @@
   "heidelberg",
   "heidelberg",
   null,
+  "gerusalemme",
   null,
   null,
   null,
@@ -19237,6 +19275,7 @@
   null,
   null,
   "basilea",
+  "gerusalemme",
   "gerusalemme",
   "gerusalemme",
   null,
@@ -20296,6 +20335,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   "varsavia",
   null,
   null,
@@ -20429,7 +20469,7 @@
   2,
   2,
   1,
-  1,
+  2,
   1,
   2,
   5,
@@ -20775,7 +20815,7 @@
   288,
   182,
   1,
-  652,
+  709,
   1,
   3,
   24,
@@ -21065,7 +21105,7 @@
   8,
   13,
   1,
-  25,
+  27,
   3,
   33,
   1,
@@ -21083,6 +21123,7 @@
   20,
   1,
   7,
+  1,
   1,
   26,
   1,
@@ -21237,12 +21278,12 @@
   8234,
   1,
   1,
-  19,
+  21,
   3,
   2,
   1,
   1,
-  395,
+  396,
   47,
   1,
   2,
@@ -21300,9 +21341,10 @@
   1,
   2,
   1,
+  1,
   5,
   14,
-  304,
+  351,
   1,
   2,
   3,
@@ -21390,6 +21432,7 @@
   2,
   1,
   1,
+  5,
   11,
   6,
   101,
@@ -21482,6 +21525,7 @@
   1,
   3279,
   2,
+  1,
   5,
   6,
   1,
@@ -21492,7 +21536,7 @@
   20,
   1,
   2,
-  4,
+  5,
   89,
   632,
   9,
@@ -21506,6 +21550,7 @@
   16,
   53,
   29,
+  1,
   1,
   1,
   1,
@@ -21870,6 +21915,9 @@
   4,
   1,
   13,
+  1,
+  1,
+  9,
   10,
   1,
   1,
@@ -22049,7 +22097,7 @@
   1617,
   47,
   1,
-  8482,
+  9645,
   151,
   1,
   58,
@@ -22129,6 +22177,8 @@
   1,
   3,
   2,
+  2,
+  5,
   2,
   1,
   2,
@@ -22286,6 +22336,7 @@
   1,
   1,
   8,
+  2,
   1,
   1,
   1,
@@ -22338,6 +22389,7 @@
   2,
   3,
   10,
+  1,
   1,
   10,
   1,
@@ -23397,6 +23449,7 @@
   1,
   3,
   5,
+  1,
   2,
   1,
   3,
