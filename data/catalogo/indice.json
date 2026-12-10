@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T04:16:10.006Z",
- "totale": 638319,
- "con_autori": 37322,
+ "aggiornato": "2026-12-10T04:22:55.075Z",
+ "totale": 638367,
+ "con_autori": 37329,
  "miniati": 10201,
- "musica": 21152,
- "manoscritti": 525451,
+ "musica": 21156,
+ "manoscritti": 525499,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106227
+   "codici": 106248
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58972
+   "codici": 58982
   },
   "grc": {
    "nome": "greco",
@@ -61,7 +61,7 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23288
+   "codici": 23307
   },
   "xx": {
    "nome": "altre lingue",
@@ -439,21 +439,21 @@
   },
   "classico-greco": {
    "nome": "classici greci",
-   "codici": 7448
+   "codici": 7449
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15704
+   "codici": 15706
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9782
+   "codici": 9786
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 520115
+   "codici": 520163
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2380,7 +2380,7 @@
    "nome": "Ateneo",
    "latino": "Athenaeus",
    "categoria": "classico-greco",
-   "codici": 5,
+   "codici": 6,
    "forme": [
     "Athenaeus Naucratita",
     "Ateneo di Naucrati",
@@ -2437,7 +2437,7 @@
    "nome": "Agostino",
    "latino": "Augustinus",
    "categoria": "cristiano",
-   "codici": 2984,
+   "codici": 2985,
    "forme": [
     "Augustini",
     "Augustino",
@@ -2477,7 +2477,7 @@
    "nome": "Ambrogio",
    "latino": "Ambrosius",
    "categoria": "cristiano",
-   "codici": 432,
+   "codici": 433,
    "forme": [
     "Ambrosii",
     "Ambrosio",
@@ -2771,7 +2771,7 @@
    "nome": "Isidoro di Siviglia",
    "latino": "Isidorus Hispalensis",
    "categoria": "medievale",
-   "codici": 690,
+   "codici": 691,
    "forme": [
     "Isidori Hispalensis",
     "Isidore of Seville",
@@ -2783,7 +2783,7 @@
    "nome": "Beda",
    "latino": "Beda Venerabilis",
    "categoria": "medievale",
-   "codici": 738,
+   "codici": 737,
    "forme": [
     "Bedae",
     "Beda il Venerabile",
@@ -2891,7 +2891,7 @@
    "nome": "Iacopo da Varazze",
    "latino": "Iacobus de Voragine",
    "categoria": "medievale",
-   "codici": 445,
+   "codici": 447,
    "forme": [
     "Jacobus de Voragine",
     "Iacobus de Varagine",
@@ -2919,7 +2919,7 @@
    "nome": "Graziano",
    "latino": "Gratianus",
    "categoria": "medievale",
-   "codici": 255,
+   "codici": 256,
    "forme": [
     "Gratiani",
     "Gratian",
@@ -2984,7 +2984,7 @@
    "nome": "Ugo di San Vittore",
    "latino": "Hugo de Sancto Victore",
    "categoria": "medievale",
-   "codici": 319,
+   "codici": 320,
    "forme": [
     "Hugonis de Sancto Victore",
     "Hugo de S Victore",
@@ -3104,7 +3104,7 @@
    "nome": "Francesco Petrarca",
    "latino": "Franciscus Petrarca",
    "categoria": "medievale",
-   "codici": 462,
+   "codici": 463,
    "forme": [
     "Francisci Petrarcae",
     "Petrarca",
@@ -7272,7 +7272,7 @@
  "fonti": {
   "heidelberg": {
    "nome": "Heidelberg (digi.ub.uni-heidelberg.de)",
-   "codici": 7782,
+   "codici": 7787,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 18,
@@ -7284,7 +7284,7 @@
    "edizioni_principi": 0,
    "con_autori": 441,
    "lingue": {
-    "de": 1482,
+    "de": 1487,
     "la": 1305,
     "ar": 308,
     "he": 48,
@@ -7362,22 +7362,22 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 28871,
+   "codici": 28896,
    "carte": 197,
    "carte_stampa": 1,
    "miniati": 1158,
-   "musica": 8808,
+   "musica": 8812,
    "papiri": 93,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 2661,
+   "con_autori": 2663,
    "lingue": {
-    "?": 5807,
+    "?": 5811,
     "it": 529,
-    "de": 11338,
-    "la": 8533,
+    "de": 11350,
+    "la": 8544,
     "fr": 959,
     "xx": 375,
     "en": 138,
@@ -7432,7 +7432,7 @@
   },
   "berlino": {
    "nome": "Staatsbibliothek zu Berlin (digital.staatsbibliothek-berlin.de)",
-   "codici": 3361,
+   "codici": 3378,
    "carte": 4,
    "carte_stampa": 0,
    "miniati": 2,
@@ -7442,10 +7442,10 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 338,
+   "con_autori": 339,
    "lingue": {
-    "la": 741,
-    "de": 1612,
+    "la": 746,
+    "de": 1614,
     "en": 13,
     "fr": 102,
     "xx": 44,
@@ -7453,7 +7453,7 @@
     "grc": 27,
     "nl": 35,
     "it": 96,
-    "?": 753,
+    "?": 763,
     "sv": 8,
     "cu": 47,
     "oc": 1,
@@ -7544,7 +7544,7 @@
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
-   "codici": 68446,
+   "codici": 68447,
    "carte": 85,
    "carte_stampa": 2,
    "miniati": 1968,
@@ -7554,10 +7554,10 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 9628,
+   "con_autori": 9629,
    "lingue": {
     "fr": 19837,
-    "la": 13167,
+    "la": 13168,
     "grc": 4110,
     "?": 4283,
     "he": 1567,
@@ -7926,7 +7926,7 @@
     "he": 8,
     "en": 1
    },
-   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 92): riprenderà alla prossima esecuzione",
+   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 182): riprenderà alla prossima esecuzione",
    "prefissi": [
     "lei-"
    ],
@@ -8181,8 +8181,8 @@
    "edizioni_principi": 0,
    "con_autori": 757,
    "lingue": {
-    "?": 1429,
-    "la": 2126,
+    "?": 1428,
+    "la": 2127,
     "fr": 204,
     "es": 51,
     "it": 206,
@@ -10242,12 +10242,12 @@
    "incunaboli": 15590,
    "stampe": 72,
    "edizioni_principi": 172,
-   "con_autori": 4906,
+   "con_autori": 4908,
    "lingue": {
     "grc": 178,
-    "la": 6501,
+    "la": 6504,
     "de": 825,
-    "?": 7100,
+    "?": 7097,
     "it": 303,
     "es": 28,
     "fr": 726,
@@ -10490,7 +10490,7 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1672,
+   "con_autori": 1673,
    "lingue": {
     "la": 21059,
     "it": 470,
@@ -10528,7 +10528,7 @@
   {
    "file": "indice/heidelberg-0.json",
    "fonte": "heidelberg",
-   "righe": 7782
+   "righe": 7787
   },
   {
    "file": "indice/ecodices-0.json",
@@ -10543,12 +10543,12 @@
   {
    "file": "indice/bsb-1.json",
    "fonte": "bsb",
-   "righe": 8871
+   "righe": 8896
   },
   {
    "file": "indice/berlino-0.json",
    "fonte": "berlino",
-   "righe": 3361
+   "righe": 3378
   },
   {
    "file": "indice/bodleian-0.json",
@@ -10573,7 +10573,7 @@
   {
    "file": "indice/gallica-3.json",
    "fonte": "gallica",
-   "righe": 8446
+   "righe": 8447
   },
   {
    "file": "indice/laurenziana-0.json",
@@ -20412,7 +20412,7 @@
   10,
   1,
   3,
-  38050,
+  38075,
   1,
   2952,
   6093,
@@ -20604,7 +20604,7 @@
   1,
   1553,
   24,
-  62712,
+  62713,
   28,
   752,
   4,
@@ -22599,7 +22599,7 @@
   17,
   5,
   175,
-  12363,
+  12380,
   7,
   16,
   27,
@@ -23005,7 +23005,7 @@
   241,
   1,
   1,
-  124,
+  129,
   22,
   1,
   1343,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T04:16:10.006Z",
+ "aggiornato": "2026-12-10T04:22:55.075Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -80,7 +80,7 @@
   "leiden": {
    "nome": "Universiteitsbibliotheek Leiden (digitalcollections.universiteitleiden.nl)",
    "codici": 510,
-   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 92): riprenderà alla prossima esecuzione"
+   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 182): riprenderà alla prossima esecuzione"
   },
   "bamberga": {
    "nome": "Staatsbibliothek Bamberg, Bamberga (dati dal Handschriftenportal, handschriftenportal.de)",
@@ -331527,8 +331527,8 @@
     13
    ],
    "lingue": [
-    "it",
-    "la"
+    "la",
+    "it"
    ],
    "lingua_dedotta": false,
    "titolo": "Biography of Petrarch; Glosse de libris meteororum (Gloss on the Book of Meteors); Glosse de libris meteororum IV (Gloss on the Book of Meteors IV)",
@@ -363306,8 +363306,8 @@
     16
    ],
    "lingue": [
-    "ar",
-    "fa"
+    "fa",
+    "ar"
    ],
    "lingua_dedotta": false,
    "titolo": "Sharḥ-i S̲amarah-i Baṭlamyūs ; Centiloquium. ; [Hāz̲ā Kitāb-i Nujūm-i Baṭlamyūs] ; Risālah-i Muʻīnīyah dar ʻilm-i hayʾat. ; Nujūm-i Baṭlamyūs ; Risālah-i Muʻīnīyah.",
@@ -403310,8 +403310,11 @@
    "biblioteca": "Universiteitsbibliotheek Leiden",
    "citta": "Leiden",
    "segnatura": "BPG 5",
-   "datazione": null,
-   "secolo": null,
+   "datazione": "[plaats (Parijs?) en naam drukker onbekend], [ca. 1550]",
+   "secolo": [
+    16,
+    16
+   ],
    "lingue": [
     "grc"
    ],
@@ -403326,7 +403329,7 @@
      "opere": [
       "Menone"
      ],
-     "corrispondenza": "titolo: «Platonis Meno BPG 5»"
+     "corrispondenza": "autore: «Plato, Nansius, Franciscus»"
     }
    ],
    "manifest": "https://iiif-endpoint.universiteitleiden.nl/iiif_manifest/item:3230213/manifest",

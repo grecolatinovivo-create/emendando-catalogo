@@ -1,4 +1,4 @@
-{"versione":2,"aggiornato":"2026-12-09T03:20:08.992Z","completato":"2026-12-02T03:12:21.278Z","cursore":{"c":0,"p":91},"totale":6226,"totali":{"ubl_manuscripts":4288,"bnm":1938},"voci":{
+{"versione":2,"aggiornato":"2026-12-10T03:42:27.730Z","completato":"2026-12-02T03:12:21.278Z","cursore":{"c":0,"p":181},"totale":6226,"totali":{"ubl_manuscripts":4288,"bnm":1938},"voci":{
 "28616":{"s":null,"t":"La Galigo - Part 2","a":null,"d":null},
 "28821":{"s":null,"t":"La Galigo - Part 3","a":null,"d":null},
 "29062":{"s":null,"t":"La Galigo - Part 4","a":null,"d":null},
@@ -4311,7 +4311,7 @@
 "3220329":{"s":"BPL 140","t":"De gratia Dei et libero arbitrio / Bernard of Clairvaux","a":"Bernard","d":"France?, 12th/13th century, c. 1200"},
 "3220346":{"s":"BPL 187","t":"Ecloga / Theodulus","a":"Theodulus","d":"France?, 14th century, second half"},
 "3220359":{"s":"LTK 2194","t":"[Album amicorum van een nader te identificeren nicht van Eelco Verwijs] LTK 2194","a":"Verwijs","d":"Dokkum, 1846-1858"},
-"3230213":{"s":null,"t":"Platonis Meno BPG 5","a":null,"d":null},
+"3230213":{"s":"BPG 5","t":"Platonis Meno BPG 5","a":"Plato, Nansius, Franciscus","d":"[plaats (Parijs?) en naam drukker onbekend], [ca. 1550]"},
 "3230240":{"s":"BPL 127 B","t":"De oratore / Cicero","a":"Cicero, Marcus Tullius., Sozomenos","d":"Apennine Peninsula ; Florence, 15th century, first quarter"},
 "3230355":{"s":"BPL 120 A","t":"Old Testament: Book of Deuteronomy (Latin)","a":"Long, Isaäc le","d":"Apennine Peninsula?, 12th century, second half"},
 "3240745":{"s":"BPL 130 A","t":"Collectanea rerum memorabilium / Solinus","a":"Solinus, C. Julius, Johannes.","d":"Apennine Peninsula ; Florence, 15th century, 1472"},
