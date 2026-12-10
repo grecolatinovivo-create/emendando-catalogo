@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T12:54:08.145Z",
- "totale": 649770,
+ "aggiornato": "2026-12-10T13:48:37.723Z",
+ "totale": 650151,
  "con_autori": 37345,
- "miniati": 10970,
+ "miniati": 11009,
  "musica": 21156,
- "manoscritti": 536902,
+ "manoscritti": 537283,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -45,11 +45,11 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 40134
+   "codici": 40135
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35315
+   "codici": 35337
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -61,15 +61,15 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23357
+   "codici": 23358
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21417
+   "codici": 21496
   },
   "he": {
    "nome": "ebraico",
-   "codici": 19198
+   "codici": 19534
   },
   "pi": {
    "nome": "pali",
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10532
+   "codici": 10534
   },
   "zh": {
    "nome": "cinese",
@@ -97,7 +97,7 @@
   },
   "pl": {
    "nome": "polacco",
-   "codici": 8376
+   "codici": 8377
   },
   "it": {
    "nome": "italiano",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4791
+   "codici": 4805
   },
   "bo": {
    "nome": "tibetano",
@@ -137,7 +137,7 @@
   },
   "tr": {
    "nome": "turco",
-   "codici": 2774
+   "codici": 2778
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -169,7 +169,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 862
+   "codici": 865
   },
   "akk": {
    "nome": "accadico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531566
+   "codici": 531947
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -4852,6 +4852,7 @@
   "Clare College Archive, Cambridge",
   "Clare College Archives, Cambridge",
   "Clare College, Cambridge",
+  "Cleveland Klein (copia digitale della National Library of Israel)",
   "Clonalis House, Castlerea",
   "Cluj-Napoca, Muz. Naţ. Ist. Transilv.",
   "codices restituti, [sine loco]",
@@ -4884,6 +4885,7 @@
   "Conception Abbey and Seminary, Conception (Missouri)",
   "Concordia Sagittaria",
   "Concordia Sagittaria, P.zza d. Cattedrale",
+  "Confiansa de Ysrael Ms. Var. (copia digitale della National Library of Israel)",
   "Conservatoire",
   "Conservatoire et Jardin botaniques de la Ville de Genève",
   "Constanţa, Muz. Ist. Naţ. Arh.",
@@ -5473,6 +5475,7 @@
   "La Coruña, Mus. Hist. Arq.",
   "La Iglesuela del Cid",
   "La Puebla de Castro, Pfarrkirche",
+  "La Puerta de las Reencarnaciones JER NLI Var. (copia digitale della National Library of Israel)",
   "La Turbie",
   "La Turbie, Musée",
   "Ladenburg, Lobdengau-Mus.",
@@ -5690,6 +5693,7 @@
   "Ministère des Affaires étrangères, Rés",
   "Minneapolis Institute of Art",
   "Mirna Peč, Gorenji Globodol, Haus Nr. 29, vermauert",
+  "Mittheilung der Neusten und Vortheilhafthen Practischen Destileur Kunst und Liquerfabrikation JER NLI (copia digitale della National Library of Israel)",
   "Monastero di Rousanou, Meteore (copie digitali della Biblioteca di Kalambaka), Meteore (Kalambaka)",
   "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress), Sinai (Egitto)",
   "Mönchengladbach, Städt. Mus. Schloss Rheydt",
@@ -5712,6 +5716,7 @@
   "Mosonmagyaróvár, Hansági Múz.",
   "Moulay Idriss, Caïdat d’Oualili, Site arch. de Volubilis",
   "Mount Melleray Abbey, Cappoquin",
+  "Ms. AP Ar. (copia digitale della National Library of Israel)",
   "Ms. Ar. (copia digitale della National Library of Israel)",
   "Ms. Fr. (copia digitale della National Library of Israel)",
   "Ms. Yah. Ar. (copia digitale della National Library of Israel)",
@@ -5975,6 +5980,7 @@
   "Okresní muzeum Klatovy",
   "Okresní muzeum Mladá Boleslav",
   "Olomouc VK (copia digitale della National Library of Israel)",
+  "Olomouc VK D (copia digitale della National Library of Israel)",
   "Olomouc ZA (copia digitale della National Library of Israel)",
   "Olten, Hist. Mus.",
   "Orăştie, Muz. Etnogr. şi Arta Pop.",
@@ -6322,6 +6328,7 @@
   "Queens' College Library, Cambridge",
   "Queens' College, Cambridge",
   "Rabat, Mus. Arch.",
+  "Ramat Gan Israel (copia digitale della National Library of Israel)",
   "Rampur Raza Library P. 742, Cambridge",
   "Rampur Raza Library P. 3909, Cambridge",
   "Rampur Raza Library P. 3911, Cambridge",
@@ -9798,10 +9805,10 @@
   },
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
-   "codici": 12660,
+   "codici": 13041,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 863,
+   "miniati": 902,
    "musica": 0,
    "papiri": 0,
    "epigrafi": 0,
@@ -9810,33 +9817,33 @@
    "edizioni_principi": 0,
    "con_autori": 21,
    "lingue": {
-    "he": 12353,
+    "he": 12689,
     "arc": 157,
-    "xx": 1978,
-    "ar": 739,
-    "fa": 205,
-    "tr": 37,
-    "grc": 8,
-    "es": 24,
+    "xx": 2057,
+    "ar": 761,
+    "fa": 219,
+    "tr": 41,
+    "grc": 9,
+    "es": 26,
     "it": 187,
-    "de": 70,
+    "de": 71,
     "la": 29,
-    "nl": 40,
+    "nl": 43,
     "pt": 11,
     "fr": 12,
     "ru": 6,
+    "pl": 2,
     "en": 13,
     "hu": 1,
-    "pl": 1,
     "ka": 1,
     "ca": 1,
     "oc": 5
    },
-   "esito": "errore: manifesti letti in parte (mancano 2666): riprenderà alla prossima esecuzione",
+   "esito": "errore: manifesti letti in parte (mancano 947): riprenderà alla prossima esecuzione",
    "prefissi": [
     "nli-"
    ],
-   "pezzi_voci": 16,
+   "pezzi_voci": 17,
    "indice": [
     "indice/nli-0.json"
    ]
@@ -10981,7 +10988,7 @@
   {
    "file": "indice/nli-0.json",
    "fonte": "nli",
-   "righe": 12660
+   "righe": 13041
   },
   {
    "file": "indice/getty-0.json",
@@ -11730,6 +11737,7 @@
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "biblioteca",
   "biblioteca",
@@ -11763,6 +11771,7 @@
   "museo",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -12350,6 +12359,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12569,6 +12579,7 @@
   "museo",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -12588,6 +12599,7 @@
   "biblioteca",
   "museo",
   "museo",
+  "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
@@ -12853,6 +12865,7 @@
   "biblioteca",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -13199,6 +13212,7 @@
   "biblioteca",
   "biblioteca",
   "museo",
+  "biblioteca",
   "biblioteca",
   "biblioteca",
   "biblioteca",
@@ -14224,7 +14238,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1432,
+  "biblioteche": 1439,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -17941,6 +17955,7 @@
   "cambridge",
   "cambridge",
   "cambridge",
+  "gerusalemme",
   "castlerea",
   null,
   null,
@@ -17973,6 +17988,7 @@
   "conception",
   null,
   null,
+  "gerusalemme",
   "parigi",
   "ginevra",
   null,
@@ -18562,6 +18578,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   null,
   null,
   null,
@@ -18779,6 +18796,7 @@
   "parigi",
   "minneapolis",
   null,
+  "gerusalemme",
   "meteore",
   "sinai",
   null,
@@ -18801,6 +18819,7 @@
   null,
   null,
   "cappoquin",
+  "gerusalemme",
   "gerusalemme",
   "gerusalemme",
   "gerusalemme",
@@ -19063,6 +19082,7 @@
   null,
   "klatovy",
   "mlada-boleslav",
+  "gerusalemme",
   "gerusalemme",
   "gerusalemme",
   null,
@@ -19411,6 +19431,7 @@
   "cambridge",
   "cambridge",
   null,
+  "gerusalemme",
   "cambridge",
   "cambridge",
   "cambridge",
@@ -20647,7 +20668,7 @@
   4,
   1631,
   1,
-  949,
+  954,
   1,
   1,
   1,
@@ -20815,7 +20836,7 @@
   288,
   182,
   1,
-  709,
+  728,
   1,
   3,
   24,
@@ -21055,6 +21076,7 @@
   1,
   1,
   3,
+  2,
   4,
   51,
   6,
@@ -21087,6 +21109,7 @@
   39,
   1,
   2,
+  1,
   1,
   13,
   2,
@@ -21344,7 +21367,7 @@
   1,
   5,
   14,
-  351,
+  409,
   1,
   2,
   3,
@@ -21536,7 +21559,7 @@
   20,
   1,
   2,
-  5,
+  6,
   89,
   632,
   9,
@@ -21675,6 +21698,7 @@
   1,
   7,
   3,
+  1,
   1,
   1,
   5,
@@ -21893,6 +21917,7 @@
   11,
   1,
   1,
+  1,
   38,
   1668,
   1,
@@ -21915,6 +21940,7 @@
   4,
   1,
   13,
+  1,
   1,
   1,
   9,
@@ -22097,7 +22123,7 @@
   1617,
   47,
   1,
-  9645,
+  9925,
   151,
   1,
   58,
@@ -22147,7 +22173,7 @@
   1,
   1,
   9,
-  2,
+  3,
   14,
   1,
   1,
@@ -22178,6 +22204,7 @@
   3,
   2,
   2,
+  1,
   5,
   2,
   1,
@@ -22336,7 +22363,7 @@
   1,
   1,
   8,
-  2,
+  11,
   1,
   1,
   1,
@@ -22525,6 +22552,7 @@
   7,
   54,
   5,
+  1,
   1,
   1,
   1,
