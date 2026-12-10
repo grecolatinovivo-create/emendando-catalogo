@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T10:05:05.285Z",
- "totale": 645647,
- "con_autori": 37338,
- "miniati": 10671,
+ "aggiornato": "2026-12-10T11:02:22.207Z",
+ "totale": 647008,
+ "con_autori": 37339,
+ "miniati": 10732,
  "musica": 21156,
- "manoscritti": 532779,
+ "manoscritti": 534140,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106258
+   "codici": 106263
   },
   "?": {
    "nome": "lingua non indicata",
@@ -45,11 +45,11 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 40133
+   "codici": 40134
   },
   "ar": {
    "nome": "arabo",
-   "codici": 34979
+   "codici": 35021
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -57,15 +57,15 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26482
+   "codici": 26485
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23341
+   "codici": 23344
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 20689
+   "codici": 20931
   },
   "pi": {
    "nome": "pali",
@@ -73,7 +73,7 @@
   },
   "he": {
    "nome": "ebraico",
-   "codici": 15376
+   "codici": 16733
   },
   "cu": {
    "nome": "slavo ecclesiastico",
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10523
+   "codici": 10529
   },
   "zh": {
    "nome": "cinese",
@@ -101,11 +101,11 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8120
+   "codici": 8158
   },
   "en": {
    "nome": "inglese",
-   "codici": 7155
+   "codici": 7160
   },
   "cop": {
    "nome": "copto",
@@ -117,11 +117,11 @@
   },
   "pt": {
    "nome": "portoghese",
-   "codici": 4956
+   "codici": 4957
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4682
+   "codici": 4704
   },
   "bo": {
    "nome": "tibetano",
@@ -137,7 +137,7 @@
   },
   "tr": {
    "nome": "turco",
-   "codici": 2748
+   "codici": 2751
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
@@ -169,7 +169,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 852
+   "codici": 853
   },
   "akk": {
    "nome": "accadico",
@@ -185,11 +185,11 @@
   },
   "arc": {
    "nome": "aramaico",
-   "codici": 591
+   "codici": 595
   },
   "ru": {
    "nome": "russo",
-   "codici": 462
+   "codici": 464
   },
   "ka": {
    "nome": "georgiano",
@@ -443,7 +443,7 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15717
+   "codici": 15718
   },
   "medievale": {
    "nome": "autori medievali",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 527443
+   "codici": 528804
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7140,
+   "codici": 7141,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -4442,6 +4442,7 @@
   "Balliol College, Oxford",
   "Banasa",
   "Bancroft Library, University of California, Berkeley (Center for the Tebtunis Papyri)",
+  "Bar-Ilan University Library (copia digitale della National Library of Israel)",
   "Bar-Ilan University Library (copia digitale della National Library of Israel), Ramat Gan",
   "Baranello, Mus. Civ.",
   "Barbadillo del Pez",
@@ -5198,6 +5199,7 @@
   "Heinsheim, Privatbesitz",
   "Hekal",
   "Hekal, Shkollë",
+  "Hekhal Shlomo Ms. Qu. (copia digitale della National Library of Israel)",
   "Heraklion Archaeological Museum",
   "Herzog August Bibliothek Wolfenbüttel",
   "Hévíz, Thermalbad",
@@ -5314,6 +5316,7 @@
   "Jagsthausen, Schule",
   "Jatindramohan Sangrahashala, National Council of Education, Bengal (copie digitali di Penn), Kolkata",
   "Jávea, Mus. Arq. Mun.",
+  "JER Safrai (copia digitale della National Library of Israel)",
   "Jer. HEKHAL GOLDSCHMIDT (copia digitale della National Library of Israel)",
   "Jerash",
   "Jerash, Theater, bei",
@@ -9774,44 +9777,44 @@
   },
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
-   "codici": 8537,
+   "codici": 9898,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 564,
+   "miniati": 625,
    "musica": 0,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 14,
+   "con_autori": 15,
    "lingue": {
-    "he": 8531,
-    "arc": 120,
-    "xx": 1250,
-    "ar": 403,
-    "fa": 96,
-    "tr": 11,
-    "grc": 7,
-    "es": 15,
-    "it": 91,
-    "la": 17,
-    "de": 54,
-    "nl": 30,
-    "pt": 7,
-    "fr": 5,
-    "ru": 4,
-    "en": 4,
+    "he": 9888,
+    "arc": 124,
+    "xx": 1492,
+    "ar": 445,
+    "fa": 118,
+    "tr": 14,
+    "grc": 8,
+    "es": 21,
+    "it": 129,
+    "de": 57,
+    "la": 22,
+    "nl": 31,
+    "pt": 8,
+    "fr": 8,
+    "ru": 6,
+    "en": 9,
     "pl": 1,
     "ka": 1,
     "ca": 1,
     "oc": 2
    },
-   "esito": "errore: manifesti letti in parte (mancano 6991): riprenderà alla prossima esecuzione",
+   "esito": "errore: manifesti letti in parte (mancano 5623): riprenderà alla prossima esecuzione",
    "prefissi": [
     "nli-"
    ],
-   "pezzi_voci": 11,
+   "pezzi_voci": 13,
    "indice": [
     "indice/nli-0.json"
    ]
@@ -10956,7 +10959,7 @@
   {
    "file": "indice/nli-0.json",
    "fonte": "nli",
-   "righe": 8537
+   "righe": 9898
   },
   {
    "file": "indice/getty-0.json",
@@ -11295,6 +11298,7 @@
   "museo",
   "biblioteca",
   "biblioteca",
+  "biblioteca",
   "museo",
   "museo",
   "biblioteca",
@@ -12050,6 +12054,7 @@
   "museo",
   "museo",
   "museo",
+  "biblioteca",
   "museo",
   "biblioteca",
   "museo",
@@ -12166,6 +12171,7 @@
   "museo",
   "biblioteca",
   "museo",
+  "biblioteca",
   "biblioteca",
   "museo",
   "museo",
@@ -14175,7 +14181,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1408,
+  "biblioteche": 1411,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -17482,6 +17488,7 @@
   "oxford",
   null,
   "berkeley",
+  "gerusalemme",
   "ramat-gan",
   null,
   null,
@@ -18238,6 +18245,7 @@
   null,
   null,
   null,
+  "gerusalemme",
   null,
   "wolfenbuettel",
   null,
@@ -18354,6 +18362,7 @@
   null,
   "calcutta",
   null,
+  "gerusalemme",
   "gerusalemme",
   null,
   null,
@@ -20572,7 +20581,8 @@
   8,
   4,
   1631,
-  855,
+  1,
+  930,
   1,
   1,
   1,
@@ -20740,7 +20750,7 @@
   288,
   182,
   1,
-  638,
+  644,
   1,
   3,
   24,
@@ -20987,7 +20997,7 @@
   1,
   1,
   1,
-  17,
+  23,
   1,
   1,
   9,
@@ -21265,7 +21275,7 @@
   1,
   5,
   14,
-  289,
+  292,
   1,
   2,
   2,
@@ -21319,11 +21329,12 @@
   14,
   19,
   1,
-  4,
+  42,
   1,
   36,
   4,
   4633,
+  1,
   1,
   1,
   1,
@@ -21444,6 +21455,7 @@
   1,
   3279,
   2,
+  5,
   6,
   1,
   1,
@@ -21657,7 +21669,7 @@
   2,
   58,
   1,
-  50,
+  108,
   20,
   1,
   23,
@@ -21821,7 +21833,7 @@
   1,
   1028,
   6,
-  2,
+  3,
   1,
   469,
   6,
@@ -22008,7 +22020,7 @@
   1617,
   47,
   1,
-  5954,
+  7119,
   151,
   1,
   58,
@@ -22296,7 +22308,7 @@
   2,
   3,
   10,
-  5,
+  7,
   1,
   1,
   1,
