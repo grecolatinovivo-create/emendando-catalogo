@@ -1,4 +1,4 @@
-{"aggiornato":"2026-12-04T02:31:01.701Z","completato":"2026-12-04T02:31:01.701Z","totale":1437,"voci":{
+{"aggiornato":"2026-12-10T02:36:59.139Z","completato":"2026-12-10T02:36:59.139Z","totale":1438,"voci":{
 "2-merged_202412":{"t":"BNCF, Magliabechiano XIX.111","c":"Madrigali e chansons , 3 fasc., ms., sec. XVI, cart., mm 185 x 245 (Firenze, BNCF, Magliabechiano XIX.111)","l":["ita"]},
 "13-sala.-mss.-cat.-45.-x.anon.catal.bibl.-stroz":{"t":"BNCF - Indice dei libri in quarto e in ottavo esistenti nella Libreria Strozziana","c":"Indice degli Archivi, pubblici, e privati, da quali sono copiate le Scritture, e memorie contenute ne Libri de la Libreria Strozziana / Indice de Libri in quarto, e in ottavo esistenti nella Suddetta Libreria , ms., 1709 ( Firenze, Biblioteca Nazionale Centrale, Sala Manoscritti e Rari, Cataloghi 45)","l":["ita"]},
 "14_20220906_202209":{"t":"BNCF, Gino Capponi 386","c":"Disegni di architettura (attribuiti alla cerchia dei Sangallo), (Firenze, BNCF, Gino Capponi 386)"},
@@ -462,6 +462,7 @@
 "ii.-iii.-335":{"t":"Firenze, BNCF, Fondo Nazionale II.III.335","c":"Zibaldone di più cose in volgare fiorentino antico , ms., sec. XIV, cart., (Firenze, BNCF, Fondo Nazionale II.III.335).","l":["ita"]},
 "ii.-iii.-409.-images":{"t":"BNCF, Fondo Nazionale II.III.409","c":"Prediche adespote , ms., sec. XV, cart., in-folio, mm 329 x 228 (Firenze, BNCF, Fondo Nazionale II.III.409)"},
 "ii.-iv.-29":{"t":"BNCF, Fondo Nazionale II.IV.29","c":"Fatti di Alessandro Magno , ms., cart., sec. XV, (Firenze, BNCF, Fondo Nazionale II.IV.29).","l":["ita"]},
+"ii.-iv.-58":{"t":"BNCF, Fondo Nazionale II.IV.58","c":"Giovanni Boccaccio, Comento sopra la Commedia di Dante, ms., sec. XV, cart., (Firenze, BNCF, Fondo Nazionale II.IV.58).","l":["ita"],"a":["Giovanni Boccaccio"]},
 "ii.-iv.-88":{"t":"BNCF, Fondo Nazionale II.IV.88","c":"Marco Polo, Milione, ms., sec. XIII, cart., (Firenze, BNCF, Fondo Nazionale II.IV.88).","l":["lat"],"a":["Marco Polo"]},
 "ii.-iv.-124.-images":{"t":"BNCF, Fondo Nazionale II.IV.124","c":"Brunetto Latini, Rettorica , ms., sec. XIV, cart., in-folio, mm 304 x 225 (Firenze, BNCF, Fondo Nazionale II.IV.124)","a":["Brunetto Latini (Firenze, 1220 - Firenze, 1294)"]},
 "ii.-iv.-258":{"t":"BNCF, Fondo Nazionale II.IV.258","c":"Della milizia et armatura de' Romani in volgare, d'incerto... , ms., cart., sec. XVI, (Firenze, BNCF, Fondo Nazionale II.IV.258).","l":["ita"]},
@@ -1434,6 +1435,6 @@
 "xix.-71":{"t":"BNCF, Magliabechiano XIX.71","c":"Alcuni disegni antichi di vary instrumenti e macchine , ms., cart., sec. XVI, (Firenze, BNCF, Magliabechiano XIX.71).","l":["ita"]},
 "xix.-72":{"t":"BNCF, Magliabechiano XIX.72","c":"Vegeti, Antiqua Militia Romanorum, Libr.III , ms., sec. XV, membr., (Firenze, BNCF, Magliabechiano XIX.72).","l":["lat"],"a":["Vegeti"]},
 "xix.-95":{"t":"BNCF, Magliabechiano XIX.95","c":"Frontini, Sexti Yulii, Strategema , ms., cart., sec. XV, (Firenze, BNCF, Magliabechiano XIX.95).","l":["ita"],"a":["Frontini"]},
-"xxi.-111":{"t":"Magliabechiano XXI.111","c":"Johannes de Casa, De Uxore, Autogr ., ms., cart., 1537, (Firenze, BNCF, Magliabechiano XXI,111).","d":"1537-01-01T00:00:00Z","l":["lat"],"a":["Johannes de Casa"]},
+"xxi.-111":{"t":"BNCF, Magliabechiano XXI.111","c":"Johannes de Casa, De Uxore, Autogr ., ms., cart., 1537, (Firenze, BNCF, Magliabechiano XXI,111).","d":"1537-01-01T00:00:00Z","l":["lat"],"a":["Johannes de Casa"]},
 "xxxv-19":{"t":"BNCF, Magliabechiano XXXV.19","c":"Celso Cittadini, Espositione dell'oratione del Signore, volgarmente il Patern Nostro appellata, al Ser.mo Don Cosimo De' Medici gran principe di Toscana, ms., 10 giugno 1602, (Firenze, BNCF, Magliabechiano XXXV,19).","l":["ita"],"a":["Celsi Cittadini"]}
 }}

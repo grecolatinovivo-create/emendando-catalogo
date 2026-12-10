@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-09T06:10:16.677Z",
- "totale": 638249,
- "con_autori": 37316,
+ "aggiornato": "2026-12-10T03:13:47.085Z",
+ "totale": 638250,
+ "con_autori": 37317,
  "miniati": 10209,
  "musica": 21141,
- "manoscritti": 525381,
+ "manoscritti": 525382,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -101,7 +101,7 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8044
+   "codici": 8045
   },
   "en": {
    "nome": "inglese",
@@ -447,13 +447,13 @@
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9779
+   "codici": 9780
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 520045
+   "codici": 520046
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -3092,7 +3092,7 @@
    "nome": "Dante Alighieri",
    "latino": "Dantes Alagherius",
    "categoria": "medievale",
-   "codici": 308,
+   "codici": 309,
    "forme": [
     "Dantis Alagherii",
     "Dante Alagherii",
@@ -3118,7 +3118,7 @@
    "nome": "Giovanni Boccaccio",
    "latino": "Iohannes Boccaccius",
    "categoria": "medievale",
-   "codici": 312,
+   "codici": 313,
    "forme": [
     "Johannes Boccaccius",
     "Boccaccio",
@@ -7781,7 +7781,7 @@
   },
   "bncf": {
    "nome": "Biblioteca Nazionale Centrale di Firenze (manoscritti pubblicati dalla Biblioteca su Internet Archive, archive.org)",
-   "codici": 1156,
+   "codici": 1157,
    "carte": 3,
    "carte_stampa": 0,
    "miniati": 20,
@@ -7791,9 +7791,9 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 205,
+   "con_autori": 206,
    "lingue": {
-    "it": 877,
+    "it": 878,
     "gl": 1,
     "?": 67,
     "la": 223,
@@ -7858,7 +7858,7 @@
     "la": 88,
     "it": 7
    },
-   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione",
+   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione",
    "prefissi": [
     "mala-"
    ],
@@ -9167,7 +9167,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "errore: HTTP 403",
+   "esito": "ok",
    "prefissi": [
     "uva-"
    ],
@@ -9579,7 +9579,7 @@
     "pt": 1,
     "nah": 1
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 500 https://bibliotecadigital.rah.es/es/oai/oai.do?verb=ListRecords&resumptionToken=33545473-7939-4da7-ba2e-ed11c300502f",
    "prefissi": [
     "rah-"
    ],
@@ -10602,7 +10602,7 @@
   {
    "file": "indice/bncf-0.json",
    "fonte": "bncf",
-   "righe": 1156
+   "righe": 1157
   },
   {
    "file": "indice/vallicelliana-0.json",
@@ -20524,7 +20524,7 @@
   5721,
   3,
   296,
-  1156,
+  1157,
   49,
   765,
   1,
