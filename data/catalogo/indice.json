@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-11T05:16:35.017Z",
- "totale": 650540,
+ "aggiornato": "2026-12-11T05:24:59.593Z",
+ "totale": 650542,
  "con_autori": 37300,
  "miniati": 10995,
  "musica": 21138,
- "manoscritti": 537672,
+ "manoscritti": 537674,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35351
+   "codici": 35353
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532336
+   "codici": 532338
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9980,7 +9980,7 @@
   },
   "archive": {
    "nome": "Internet Archive (archive.org): manoscritti pubblicati da biblioteche di tutto il mondo (McGill, Columbia, BULAC, Sainte-Geneviève, Joppi di Udine, Starr di Berkeley, John Carter Brown Library, Newberry Library, Fragile Palm Leaves Foundation, biblioteche indiane e altre)",
-   "codici": 17181,
+   "codici": 17183,
    "carte": 70,
    "carte_stampa": 0,
    "miniati": 187,
@@ -10009,7 +10009,7 @@
     "hu": 1,
     "ja": 93,
     "nl": 3,
-    "ar": 657,
+    "ar": 659,
     "syr": 17,
     "fa": 482,
     "ru": 1,
@@ -11023,7 +11023,7 @@
   {
    "file": "indice/archive-0.json",
    "fonte": "archive",
-   "righe": 17181
+   "righe": 17183
   },
   {
    "file": "indice/crossasia-0.json",
@@ -20939,7 +20939,7 @@
   1,
   15,
   6,
-  791,
+  793,
   18,
   1,
   1,
