@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-10T14:26:29.572Z",
- "totale": 650660,
- "con_autori": 37346,
+ "aggiornato": "2026-12-11T02:04:48.501Z",
+ "totale": 650702,
+ "con_autori": 37348,
  "miniati": 11020,
  "musica": 21156,
- "manoscritti": 537792,
+ "manoscritti": 537834,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106277
+   "codici": 106286
   },
   "?": {
    "nome": "lingua non indicata",
@@ -57,11 +57,11 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26497
+   "codici": 26503
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23359
+   "codici": 23375
   },
   "xx": {
    "nome": "altre lingue",
@@ -97,7 +97,7 @@
   },
   "pl": {
    "nome": "polacco",
-   "codici": 8377
+   "codici": 8403
   },
   "it": {
    "nome": "italiano",
@@ -105,7 +105,7 @@
   },
   "en": {
    "nome": "inglese",
-   "codici": 7165
+   "codici": 7167
   },
   "cop": {
    "nome": "copto",
@@ -443,17 +443,17 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15724
+   "codici": 15725
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9785
+   "codici": 9786
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532456
+   "codici": 532498
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2457,7 +2457,7 @@
    "nome": "Girolamo",
    "latino": "Hieronymus",
    "categoria": "cristiano",
-   "codici": 1389,
+   "codici": 1390,
    "forme": [
     "Hieronymi",
     "Hieronymo",
@@ -2624,7 +2624,7 @@
    "nome": "Lattanzio",
    "latino": "Lactantius",
    "categoria": "cristiano",
-   "codici": 144,
+   "codici": 145,
    "forme": [
     "Lactantii",
     "Lactance",
@@ -2905,7 +2905,7 @@
    "nome": "Nicola di Lira",
    "latino": "Nicolaus de Lyra",
    "categoria": "medievale",
-   "codici": 361,
+   "codici": 362,
    "forme": [
     "Nicolai de Lyra",
     "Nicholas of Lyra",
@@ -9087,7 +9087,7 @@
   },
   "polona": {
    "nome": "Polona: Biblioteka Narodowa e altre biblioteche polacche (polona.pl)",
-   "codici": 14060,
+   "codici": 14102,
    "carte": 2,
    "carte_stampa": 0,
    "miniati": 184,
@@ -9097,16 +9097,16 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 448,
+   "con_autori": 450,
    "lingue": {
-    "la": 3368,
+    "la": 3377,
     "?": 1914,
-    "pl": 8293,
-    "de": 1213,
-    "fr": 1306,
+    "pl": 8319,
+    "de": 1229,
+    "fr": 1312,
     "it": 130,
     "cs": 31,
-    "en": 100,
+    "en": 102,
     "ru": 303,
     "he": 19,
     "grc": 103,
@@ -10902,7 +10902,7 @@
   {
    "file": "indice/polona-0.json",
    "fonte": "polona",
-   "righe": 14060
+   "righe": 14102
   },
   {
    "file": "indice/manuscriptorium-0.json",
@@ -20882,10 +20882,10 @@
   3,
   99,
   5,
-  4843,
+  4866,
   317,
   4,
-  7316,
+  7335,
   48,
   41,
   191,
