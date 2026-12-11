@@ -18,7 +18,7 @@ Come leggere le colonne:
 - **Ultima raccolta**: com'è andata l'ultima volta.
 
 <!-- inizio automatico -->
-Codici nel catalogo, in tutto: **650.709**, di cui **37.348** con almeno un autore riconosciuto.
+Codici nel catalogo, in tutto: **650.533**, di cui **37.299** con almeno un autore riconosciuto.
 
 | Biblioteca | Città | Codici totali | Di cui con autori riconosciuti | Lingue | Avanzamento della lettura | Come si aggiorna | Ultimo aggiornamento | Ultima raccolta |
 |---|---|---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Codici nel catalogo, in tutto: **650.709**, di cui **37.348** con almeno un auto
 | Real Biblioteca (Palacio Real) e Real Biblioteca del Monasterio de El Escorial (Real Biblioteca Digital, Patrimonio Nacional) | Madrid e San Lorenzo de El Escorial (Spagna) | 2188 | 235 | spagnolo 1102, non indicata 683, latino 178, altre 424 | schede lette tutte (6288 schede; entrano solo i manoscritti librari) | corsia iberia, ogni notte (raccolta completa ogni 6 giorni) | 2026-12-11 | riuscita |
 | Universidad Complutense de Madrid, Biblioteca Histórica Marqués de Valdecilla | Madrid (Spagna) | 6522 | 120 | spagnolo 6054, latino 389, francese 36, altre 46 | in corso, a ruota (corsia iberia) | corsia iberia, ogni notte (raccolta completa ogni 6 giorni) | 2026-11-25 | non riuscita: fetch failed |
 | Biblioteca de la Universidad de Sevilla (copie digitali su Internet Archive) | Siviglia (Spagna) | 1164 | 79 | spagnolo 765, latino 364, arabo 26, altre 9 | schede lette tutte (1323 schede; entrano solo i manoscritti librari) | corsia iberia, ogni notte (raccolta completa ogni 6 giorni) | 2026-12-11 | riuscita |
-| Real Academia de la Historia (manifesti IIIF scritti da Emendando) | Madrid (Spagna) | 184 | 49 | latino 122, spagnolo 52, greco 3, altre 11 | in corso: 10.300 schede OAI lette su 24.911 | corsia iberia: a ruota finché la prima lettura non è finita, poi ogni notte (elenco ogni 14 giorni; manifesti scritti dal catalogo) | 2026-12-09 | non riuscita: HTTP 500 https://bibliotecadigital.rah.es/es/oai/oai.do?verb=ListRecords&resumptionToken=43c95be5-c412-4500-b956-683483c |
+| Real Academia de la Historia (manifesti IIIF scritti da Emendando) | Madrid (Spagna) | 8 | 0 | spagnolo 7, nahuatl 1 | schede lette tutte (24.911 schede OAI, quasi tutte documenti e lettere; 8 codici); misure delle immagini prese per 8 codici | corsia iberia: a ruota finché la prima lettura non è finita, poi ogni notte (elenco ogni 14 giorni; manifesti scritti dal catalogo) | 2026-12-11 | riuscita |
 | Biblioteca Nacional de Chile (codici in pubblico dominio, per Memoria Chilena o per età; immagini estratte dai PDF) | Santiago (Cile) | 10 | 1 | spagnolo 8, latino 2, ebraico 1 | 10 codici librari estratti dai PDF della biblioteca (pagine nel ramo «immagini») | fatta una volta a mano: PDF estratti nel ramo «immagini», manifesti scritti dal catalogo | 2026-10-26 | — |
 | Biblioteca Nacional de Venezuela (Biblioteca Digital César Rengifo; immagini estratte dai PDF) | Caracas (Venezuela) | 3 | 0 | spagnolo 3 | 3 codici librari estratti dai PDF della biblioteca (pagine nel ramo «immagini») | fatta una volta a mano: PDF estratti nel ramo «immagini», manifesti scritti dal catalogo | 2026-10-26 | — |
 | Università di Atene, Biblioteca della Facoltà di Filosofia: codici in Pergamos (manifesti IIIF scritti da Emendando) | Atene | 39 | 7 | greco 38, slavo ecclesiastico 1 | codici letti tutti (82 nella collezione; 40 con immagini) | corsia mondo, ogni notte (raccolta completa ogni 14 giorni; manifesti scritti dal catalogo) | 2026-12-10 | riuscita |
