@@ -50,9 +50,9 @@
   "ultimo_ok": "2026-12-11T03:51:20.446Z"
  },
  "bodleian": {
-  "quando": "2026-12-10T04:37:04.089Z",
-  "esito": "errore: fetch failed",
-  "ultimo_ok": "2026-12-09T04:33:10.534Z"
+  "quando": "2026-12-11T04:33:43.112Z",
+  "esito": "ok",
+  "ultimo_ok": "2026-12-11T04:33:43.112Z"
  },
  "bsb": {
   "quando": "2026-12-11T03:24:21.332Z",
