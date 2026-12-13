@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:05:05.285Z",
+ "aggiornato": "2026-12-13T07:02:45.086Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -25,7 +25,7 @@
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
    "codici": 478,
-   "esito": "errore: fetch failed"
+   "esito": "ok"
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
@@ -80,7 +80,7 @@
   "leiden": {
    "nome": "Universiteitsbibliotheek Leiden (digitalcollections.universiteitleiden.nl)",
    "codici": 510,
-   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 182): riprenderà alla prossima esecuzione"
+   "esito": "ok"
   },
   "bamberga": {
    "nome": "Staatsbibliothek Bamberg, Bamberga (dati dal Handschriftenportal, handschriftenportal.de)",
@@ -124,7 +124,7 @@
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
-   "codici": 257,
+   "codici": 258,
    "esito": "ok"
   },
   "penn": {
@@ -225,7 +225,7 @@
   "uva": {
    "nome": "Allard Pierson, Universiteit van Amsterdam (uvaerfgoed.nl)",
    "codici": 3,
-   "esito": "ok"
+   "esito": "errore: HTTP 403"
   },
   "vlaustria": {
    "nome": "Universitätsbibliothek Graz e Universitätsbibliothek Salzburg (unipub.uni-graz.at, eplus.uni-salzburg.at; elenco dalle sitemap, manifesti IIIF delle biblioteche)",
@@ -275,7 +275,7 @@
   "ucm": {
    "nome": "Universidad Complutense de Madrid, Biblioteca Histórica (patrimoniodigital.ucm.es)",
    "codici": 41,
-   "esito": "errore: fetch failed"
+   "esito": "ok"
   },
   "sevilla": {
    "nome": "Biblioteca de la Universidad de Sevilla (copie digitali su Internet Archive)",
@@ -285,7 +285,7 @@
   "rah": {
    "nome": "Real Academia de la Historia, Madrid (bibliotecadigital.rah.es; manifesti scritti dal catalogo)",
    "codici": 0,
-   "esito": "errore: HTTP 500 https://bibliotecadigital.rah.es/es/oai/oai.do?verb=ListRecords&resumptionToken=33545473-7939-4da7-ba2e-ed11c300502f"
+   "esito": "ok"
   },
   "bnchile": {
    "nome": "Biblioteca Nacional de Chile, Santiago (memoriachilena.gob.cl; codici in pubblico dominio, immagini estratte dai PDF)",
@@ -315,7 +315,7 @@
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
    "codici": 1,
-   "esito": "errore: manifesti letti in parte (mancano 6991): riprenderà alla prossima esecuzione"
+   "esito": "ok"
   },
   "getty": {
    "nome": "J. Paul Getty Museum, Los Angeles: manoscritti (data.getty.edu; manifesti media.getty.edu)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11993,
+ "totale": 11994,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -35490,6 +35490,39 @@
    ],
    "manifest": "https://collections.library.yale.edu/manifests/2004137",
    "pagina": "https://collections.library.yale.edu/catalog/2004137",
+   "licenza": "Yale University Library: condizioni d'uso nella pagina del codice",
+   "immagini": null
+  },
+  {
+   "id": "yale-34018329",
+   "fonte": "yale",
+   "biblioteca": "Beinecke Rare Book and Manuscript Library",
+   "citta": "New Haven",
+   "segnatura": "Beinecke MS 489",
+   "datazione": "[between 1550 and 1600]",
+   "secolo": [
+    16,
+    16
+   ],
+   "lingue": [
+    "es"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Cancionero, etc",
+   "autori": [
+    {
+     "id": "tacito",
+     "autore": "Tacito",
+     "latino": "Tacitus",
+     "categoria": "classico-latino",
+     "opere": [
+      "Annales"
+     ],
+     "corrispondenza": "descrizione: «…3 sorts of friends, etc. 28) Tacitus, Annales 14.52-56, in an unid…»"
+    }
+   ],
+   "manifest": "https://collections.library.yale.edu/manifests/34018329",
+   "pagina": "https://collections.library.yale.edu/catalog/34018329",
    "licenza": "Yale University Library: condizioni d'uso nella pagina del codice",
    "immagini": null
   },

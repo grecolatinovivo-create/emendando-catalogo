@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-13T03:33:54.009Z",
- "totale": 650586,
- "con_autori": 37300,
+ "aggiornato": "2026-12-13T07:02:45.086Z",
+ "totale": 650592,
+ "con_autori": 37302,
  "miniati": 10995,
- "musica": 21138,
- "manoscritti": 537718,
+ "musica": 21139,
+ "manoscritti": 537724,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106165
+   "codici": 106166
   },
   "?": {
    "nome": "lingua non indicata",
@@ -61,7 +61,7 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23375
+   "codici": 23377
   },
   "xx": {
    "nome": "altre lingue",
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10538
+   "codici": 10539
   },
   "zh": {
    "nome": "cinese",
@@ -101,11 +101,11 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8214
+   "codici": 8215
   },
   "en": {
    "nome": "inglese",
-   "codici": 7166
+   "codici": 7167
   },
   "cop": {
    "nome": "copto",
@@ -435,7 +435,7 @@
  "categorie": {
   "classico-latino": {
    "nome": "classici latini",
-   "codici": 7845
+   "codici": 7846
   },
   "classico-greco": {
    "nome": "classici greci",
@@ -447,13 +447,13 @@
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9766
+   "codici": 9767
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532382
+   "codici": 532388
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -791,7 +791,7 @@
    "nome": "Tacito",
    "latino": "Tacitus",
    "categoria": "classico-latino",
-   "codici": 57,
+   "codici": 58,
    "forme": [
     "Taciti",
     "Tacite",
@@ -3118,7 +3118,7 @@
    "nome": "Giovanni Boccaccio",
    "latino": "Iohannes Boccaccius",
    "categoria": "medievale",
-   "codici": 313,
+   "codici": 314,
    "forme": [
     "Johannes Boccaccius",
     "Boccaccio",
@@ -8323,26 +8323,26 @@
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
-   "codici": 2981,
+   "codici": 2987,
    "carte": 167,
    "carte_stampa": 51,
    "miniati": 514,
-   "musica": 164,
+   "musica": 165,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 627,
+   "con_autori": 629,
    "lingue": {
     "fr": 169,
-    "en": 589,
+    "en": 590,
     "nl": 25,
     "xx": 71,
-    "la": 1450,
-    "de": 84,
-    "es": 48,
-    "it": 215,
+    "la": 1451,
+    "de": 86,
+    "es": 49,
+    "it": 216,
     "?": 39,
     "ar": 309,
     "syr": 9,
@@ -10768,7 +10768,7 @@
   {
    "file": "indice/yale-0.json",
    "fonte": "yale",
-   "righe": 2981
+   "righe": 2987
   },
   {
    "file": "indice/penn-0.json",
@@ -20738,7 +20738,7 @@
   3,
   38075,
   1,
-  2952,
+  2958,
   6093,
   2,
   1,
