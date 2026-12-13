@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-12T03:58:09.069Z",
- "totale": 650542,
+ "aggiornato": "2026-12-13T01:57:01.263Z",
+ "totale": 650586,
  "con_autori": 37300,
  "miniati": 10995,
  "musica": 21138,
- "manoscritti": 537674,
+ "manoscritti": 537718,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10494
+   "codici": 10538
   },
   "zh": {
    "nome": "cinese",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532338
+   "codici": 532382
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9270,7 +9270,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 403",
    "prefissi": [
     "uva-"
    ],
@@ -9591,7 +9591,7 @@
   },
   "ucm": {
    "nome": "Universidad Complutense de Madrid, Biblioteca Histórica (patrimoniodigital.ucm.es)",
-   "codici": 6522,
+   "codici": 6566,
    "carte": 21,
    "carte_stampa": 0,
    "miniati": 2,
@@ -9603,7 +9603,7 @@
    "edizioni_principi": 0,
    "con_autori": 120,
    "lingue": {
-    "es": 6054,
+    "es": 6098,
     "la": 389,
     "en": 3,
     "fr": 36,
@@ -9617,7 +9617,7 @@
     "ca": 1,
     "?": 1
    },
-   "esito": "errore: fetch failed",
+   "esito": "ok",
    "prefissi": [
     "ucm-"
    ],
@@ -10958,7 +10958,7 @@
   {
    "file": "indice/ucm-0.json",
    "fonte": "ucm",
-   "righe": 6522
+   "righe": 6566
   },
   {
    "file": "indice/sevilla-0.json",
@@ -23212,7 +23212,7 @@
   2,
   1,
   1,
-  6522,
+  6566,
   350,
   12,
   704,
