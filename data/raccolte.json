@@ -1,8 +1,8 @@
 {
  "ambrosiana": {
-  "quando": "2026-12-14T03:02:45.102Z",
+  "quando": "2026-12-15T02:59:55.093Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-14T03:02:45.102Z"
+  "ultimo_ok": "2026-12-15T02:59:55.093Z"
  },
  "archive": {
   "quando": "2026-12-14T05:20:08.832Z",
@@ -40,9 +40,9 @@
   "ultimo_ok": "2026-12-14T04:55:31.082Z"
  },
  "bncf": {
-  "quando": "2026-12-14T03:02:45.102Z",
+  "quando": "2026-12-15T02:59:55.093Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-14T03:02:45.102Z"
+  "ultimo_ok": "2026-12-15T02:59:55.093Z"
  },
  "bnl": {
   "quando": "2026-12-14T03:55:23.046Z",
@@ -60,12 +60,12 @@
   "ultimo_ok": "2026-12-14T03:09:29.049Z"
  },
  "bub": {
-  "quando": "2026-12-14T03:02:45.102Z",
+  "quando": "2026-12-15T02:59:55.093Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-14T03:02:45.102Z"
+  "ultimo_ok": "2026-12-15T02:59:55.093Z"
  },
  "casanatense": {
-  "quando": "2026-12-14T03:02:45.102Z",
+  "quando": "2026-12-15T02:59:55.093Z",
   "esito": "errore: HTTP 403",
   "ultimo_ok": "2026-11-19T10:54:09.134Z"
  },
@@ -205,8 +205,8 @@
   "ultimo_ok": "2026-12-14T03:55:13.406Z"
  },
  "malatestiana": {
-  "quando": "2026-12-14T03:02:45.102Z",
-  "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione",
+  "quando": "2026-12-15T02:59:55.093Z",
+  "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione",
   "ultimo_ok": null
  },
  "manchester": {
@@ -230,9 +230,9 @@
   "ultimo_ok": "2026-12-15T01:53:06.822Z"
  },
  "montecassino": {
-  "quando": "2026-12-14T03:02:45.102Z",
+  "quando": "2026-12-15T02:59:55.093Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-14T03:02:45.102Z"
+  "ultimo_ok": "2026-12-15T02:59:55.093Z"
  },
  "musei": {
   "quando": "2026-12-14T04:42:24.257Z",
@@ -380,9 +380,9 @@
   "ultimo_ok": "2026-12-15T01:12:05.158Z"
  },
  "vallicelliana": {
-  "quando": "2026-12-14T03:02:45.102Z",
-  "esito": "errore: fetch failed",
-  "ultimo_ok": "2026-12-13T02:59:08.822Z"
+  "quando": "2026-12-15T02:59:55.093Z",
+  "esito": "ok",
+  "ultimo_ok": "2026-12-15T02:59:55.093Z"
  },
  "vaticana": {
   "quando": "2026-12-15T00:47:18.295Z",
