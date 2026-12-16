@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-16T03:26:40.913Z",
- "totale": 650592,
+ "aggiornato": "2026-12-16T04:42:39.371Z",
+ "totale": 650596,
  "con_autori": 37302,
- "miniati": 10995,
+ "miniati": 10996,
  "musica": 21139,
- "manoscritti": 537724,
+ "manoscritti": 537728,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -41,7 +41,7 @@
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58994
+   "codici": 58995
   },
   "grc": {
    "nome": "greco",
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35353
+   "codici": 35355
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4953
+   "codici": 4954
   },
   "bo": {
    "nome": "tibetano",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532388
+   "codici": 532392
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -8875,10 +8875,10 @@
   },
   "cbl": {
    "nome": "Chester Beatty, Dublino (viewer.cbl.ie)",
-   "codici": 1313,
+   "codici": 1317,
    "carte": 2,
    "carte_stampa": 0,
-   "miniati": 720,
+   "miniati": 721,
    "musica": 5,
    "papiri": 0,
    "epigrafi": 0,
@@ -8887,8 +8887,8 @@
    "edizioni_principi": 0,
    "con_autori": 108,
    "lingue": {
-    "ar": 186,
-    "?": 60,
+    "ar": 188,
+    "?": 61,
     "hy": 51,
     "my": 4,
     "zh": 26,
@@ -8897,7 +8897,7 @@
     "cop": 66,
     "grc": 19,
     "he": 24,
-    "fa": 427,
+    "fa": 428,
     "sa": 3,
     "ja": 68,
     "tr": 54,
@@ -8915,7 +8915,7 @@
     "en": 1,
     "gez": 1
    },
-   "esito": "errore: collezione sumatrancollection: HTTP 400",
+   "esito": "ok",
    "prefissi": [
     "cbl-"
    ],
@@ -10823,7 +10823,7 @@
   {
    "file": "indice/cbl-0.json",
    "fonte": "cbl",
-   "righe": 1313
+   "righe": 1317
   },
   {
    "file": "indice/parker-0.json",
@@ -21099,7 +21099,7 @@
   4,
   4,
   1,
-  1313,
+  1317,
   5,
   37,
   1,
