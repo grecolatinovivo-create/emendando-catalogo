@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-17T02:56:32.138Z",
- "totale": 650598,
- "con_autori": 37303,
- "miniati": 10996,
- "musica": 21139,
- "manoscritti": 537730,
+ "aggiornato": "2026-12-17T03:43:20.769Z",
+ "totale": 650635,
+ "con_autori": 37309,
+ "miniati": 10997,
+ "musica": 21142,
+ "manoscritti": 537767,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106167
+   "codici": 106189
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58995
+   "codici": 58992
   },
   "grc": {
    "nome": "greco",
@@ -57,15 +57,15 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26503
+   "codici": 26508
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23377
+   "codici": 23390
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21566
+   "codici": 21570
   },
   "he": {
    "nome": "ebraico",
@@ -101,7 +101,7 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8216
+   "codici": 8217
   },
   "en": {
    "nome": "inglese",
@@ -439,21 +439,21 @@
   },
   "classico-greco": {
    "nome": "classici greci",
-   "codici": 7448
+   "codici": 7449
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15696
+   "codici": 15698
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9768
+   "codici": 9772
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532394
+   "codici": 532431
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2380,7 +2380,7 @@
    "nome": "Ateneo",
    "latino": "Athenaeus",
    "categoria": "classico-greco",
-   "codici": 5,
+   "codici": 6,
    "forme": [
     "Athenaeus Naucratita",
     "Ateneo di Naucrati",
@@ -2437,7 +2437,7 @@
    "nome": "Agostino",
    "latino": "Augustinus",
    "categoria": "cristiano",
-   "codici": 2980,
+   "codici": 2982,
    "forme": [
     "Augustini",
     "Augustino",
@@ -2549,7 +2549,7 @@
    "nome": "Giovanni Crisostomo",
    "latino": "Iohannes Chrysostomus",
    "categoria": "cristiano",
-   "codici": 1249,
+   "codici": 1250,
    "forme": [
     "Ioannes Chrysostomus",
     "Johannes Chrysostomus",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7136,
+   "codici": 7135,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -2771,7 +2771,7 @@
    "nome": "Isidoro di Siviglia",
    "latino": "Isidorus Hispalensis",
    "categoria": "medievale",
-   "codici": 685,
+   "codici": 686,
    "forme": [
     "Isidori Hispalensis",
     "Isidore of Seville",
@@ -2865,7 +2865,7 @@
    "nome": "Bernardo di Chiaravalle",
    "latino": "Bernardus Claraevallensis",
    "categoria": "medievale",
-   "codici": 416,
+   "codici": 417,
    "forme": [
     "Bernardi Claraevallensis",
     "Bernardus abbas Claraevallensis",
@@ -2891,7 +2891,7 @@
    "nome": "Iacopo da Varazze",
    "latino": "Iacobus de Voragine",
    "categoria": "medievale",
-   "codici": 447,
+   "codici": 448,
    "forme": [
     "Jacobus de Voragine",
     "Iacobus de Varagine",
@@ -2919,7 +2919,7 @@
    "nome": "Graziano",
    "latino": "Gratianus",
    "categoria": "medievale",
-   "codici": 252,
+   "codici": 253,
    "forme": [
     "Gratiani",
     "Gratian",
@@ -2960,7 +2960,7 @@
    "nome": "Bonaventura",
    "latino": "Bonaventura",
    "categoria": "medievale",
-   "codici": 522,
+   "codici": 524,
    "forme": [
     "Bonaventurae",
     "Bonaventure",
@@ -3040,7 +3040,7 @@
    "nome": "Egidio Romano",
    "latino": "Aegidius Romanus",
    "categoria": "medievale",
-   "codici": 150,
+   "codici": 151,
    "forme": [
     "Aegidii Romani",
     "Giles of Rome",
@@ -3104,7 +3104,7 @@
    "nome": "Francesco Petrarca",
    "latino": "Franciscus Petrarca",
    "categoria": "medievale",
-   "codici": 462,
+   "codici": 463,
    "forme": [
     "Francisci Petrarcae",
     "Petrarca",
@@ -3131,7 +3131,7 @@
    "nome": "Tommaso da Kempis",
    "latino": "Thomas a Kempis",
    "categoria": "medievale",
-   "codici": 134,
+   "codici": 135,
    "forme": [
     "Thomas von Kempen",
     "Thomas Hemerken",
@@ -3259,7 +3259,7 @@
    "nome": "Avicenna",
    "latino": "Avicenna",
    "categoria": "medievale",
-   "codici": 571,
+   "codici": 570,
    "forme": [
     "Avicennae",
     "Ibn Sina",
@@ -7375,7 +7375,7 @@
  "fonti": {
   "heidelberg": {
    "nome": "Heidelberg (digi.ub.uni-heidelberg.de)",
-   "codici": 7787,
+   "codici": 7789,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 18,
@@ -7385,10 +7385,10 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 441,
+   "con_autori": 443,
    "lingue": {
     "de": 1487,
-    "la": 1305,
+    "la": 1307,
     "ar": 308,
     "he": 48,
     "fr": 18,
@@ -7418,25 +7418,25 @@
   },
   "ecodices": {
    "nome": "e-codices",
-   "codici": 2744,
+   "codici": 2757,
    "carte": 1,
    "carte_stampa": 0,
-   "miniati": 526,
-   "musica": 205,
+   "miniati": 527,
+   "musica": 206,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1186,
+   "con_autori": 1188,
    "lingue": {
     "xx": 170,
-    "la": 2042,
+    "la": 2051,
     "he": 106,
-    "de": 674,
+    "de": 676,
     "?": 3,
-    "fr": 235,
-    "it": 35,
+    "fr": 237,
+    "it": 36,
     "ar": 8,
     "hy": 4,
     "grc": 52,
@@ -7465,11 +7465,11 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 28896,
+   "codici": 28917,
    "carte": 197,
    "carte_stampa": 1,
    "miniati": 1158,
-   "musica": 8812,
+   "musica": 8814,
    "papiri": 93,
    "epigrafi": 0,
    "incunaboli": 0,
@@ -7477,12 +7477,12 @@
    "edizioni_principi": 0,
    "con_autori": 2663,
    "lingue": {
-    "?": 5811,
+    "?": 5812,
     "it": 529,
-    "de": 11350,
-    "la": 8544,
-    "fr": 959,
-    "xx": 375,
+    "de": 11361,
+    "la": 8550,
+    "fr": 962,
+    "xx": 379,
     "en": 138,
     "he": 540,
     "sv": 7,
@@ -7647,7 +7647,7 @@
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
-   "codici": 68446,
+   "codici": 68447,
    "carte": 85,
    "carte_stampa": 2,
    "miniati": 1968,
@@ -7657,10 +7657,10 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 9628,
+   "con_autori": 9629,
    "lingue": {
     "fr": 19837,
-    "la": 13167,
+    "la": 13168,
     "grc": 4110,
     "?": 4283,
     "he": 1567,
@@ -7961,7 +7961,7 @@
     "la": 88,
     "it": 7
    },
-   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione",
+   "esito": "errore: schede lette in parte (mancano 65): riprenderà alla prossima esecuzione",
    "prefissi": [
     "mala-"
    ],
@@ -8284,8 +8284,8 @@
    "edizioni_principi": 0,
    "con_autori": 757,
    "lingue": {
-    "?": 1429,
-    "la": 2126,
+    "?": 1428,
+    "la": 2127,
     "fr": 204,
     "es": 51,
     "it": 206,
@@ -8466,7 +8466,7 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 970,
+   "con_autori": 968,
    "lingue": {
     "la": 2561,
     "it": 277,
@@ -10342,12 +10342,12 @@
    "incunaboli": 15590,
    "stampe": 72,
    "edizioni_principi": 172,
-   "con_autori": 4906,
+   "con_autori": 4908,
    "lingue": {
     "grc": 178,
-    "la": 6501,
+    "la": 6504,
     "de": 825,
-    "?": 7100,
+    "?": 7097,
     "it": 303,
     "es": 28,
     "fr": 726,
@@ -10590,7 +10590,7 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1672,
+   "con_autori": 1673,
    "lingue": {
     "la": 21059,
     "it": 470,
@@ -10628,12 +10628,12 @@
   {
    "file": "indice/heidelberg-0.json",
    "fonte": "heidelberg",
-   "righe": 7787
+   "righe": 7789
   },
   {
    "file": "indice/ecodices-0.json",
    "fonte": "ecodices",
-   "righe": 2744
+   "righe": 2757
   },
   {
    "file": "indice/bsb-0.json",
@@ -10643,7 +10643,7 @@
   {
    "file": "indice/bsb-1.json",
    "fonte": "bsb",
-   "righe": 8896
+   "righe": 8917
   },
   {
    "file": "indice/berlino-0.json",
@@ -10673,7 +10673,7 @@
   {
    "file": "indice/gallica-3.json",
    "fonte": "gallica",
-   "righe": 8446
+   "righe": 8447
   },
   {
    "file": "indice/laurenziana-0.json",
@@ -20736,7 +20736,7 @@
   10,
   1,
   3,
-  38075,
+  38096,
   1,
   2958,
   6093,
@@ -20891,7 +20891,7 @@
   77,
   13,
   34,
-  121,
+  126,
   53,
   997,
   5,
@@ -20930,7 +20930,7 @@
   1,
   1553,
   24,
-  62712,
+  62713,
   28,
   752,
   4,
@@ -21028,7 +21028,7 @@
   31,
   3,
   1,
-  67,
+  69,
   1,
   8,
   1,
@@ -21634,7 +21634,7 @@
   1,
   15,
   16,
-  53,
+  57,
   29,
   1,
   1,
@@ -23039,7 +23039,7 @@
   2,
   79,
   61,
-  956,
+  958,
   4,
   932,
   3,
@@ -23574,7 +23574,7 @@
   1,
   1,
   10,
-  618,
+  620,
   3,
   1,
   438,

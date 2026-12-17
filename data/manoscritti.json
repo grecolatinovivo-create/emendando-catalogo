@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T07:02:45.086Z",
+ "aggiornato": "2026-12-17T03:43:20.769Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -70,7 +70,7 @@
   "malatestiana": {
    "nome": "Biblioteca Malatestiana, Cesena (Catalogo aperto dei manoscritti malatestiani; manifesti scritti dal catalogo)",
    "codici": 94,
-   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione"
+   "esito": "errore: schede lette in parte (mancano 65): riprenderà alla prossima esecuzione"
   },
   "classense": {
    "nome": "Biblioteca Classense, Ravenna (www.cdc.classense.ra.it; elenco raccolto dal browser)",
@@ -180,7 +180,7 @@
   "cbl": {
    "nome": "Chester Beatty, Dublino (viewer.cbl.ie)",
    "codici": 12,
-   "esito": "errore: collezione sumatrancollection: HTTP 400"
+   "esito": "ok"
   },
   "parker": {
    "nome": "Parker Library, Corpus Christi College, Cambridge (manifesti di Stanford, dms-data.stanford.edu; elenco da Biblissima)",
@@ -19931,7 +19931,7 @@
    "biblioteca": "Bayerische Staatsbibliothek",
    "citta": "München",
    "segnatura": "Clm 23462",
-   "datazione": "16. Jh.",
+   "datazione": "Zwischen 1526 und 1534",
    "secolo": [
     16,
     16
@@ -363371,8 +363371,8 @@
     16
    ],
    "lingue": [
-    "fa",
-    "ar"
+    "ar",
+    "fa"
    ],
    "lingua_dedotta": false,
    "titolo": "Sharḥ-i S̲amarah-i Baṭlamyūs ; Centiloquium. ; [Hāz̲ā Kitāb-i Nujūm-i Baṭlamyūs] ; Risālah-i Muʻīnīyah dar ʻilm-i hayʾat. ; Nujūm-i Baṭlamyūs ; Risālah-i Muʻīnīyah.",
