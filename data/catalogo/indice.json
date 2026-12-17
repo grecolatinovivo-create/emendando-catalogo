@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-16T04:42:39.371Z",
- "totale": 650596,
- "con_autori": 37302,
+ "aggiornato": "2026-12-17T02:56:32.138Z",
+ "totale": 650598,
+ "con_autori": 37303,
  "miniati": 10996,
  "musica": 21139,
- "manoscritti": 537728,
+ "manoscritti": 537730,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106166
+   "codici": 106167
   },
   "?": {
    "nome": "lingua non indicata",
@@ -101,7 +101,7 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8215
+   "codici": 8216
   },
   "en": {
    "nome": "inglese",
@@ -447,13 +447,13 @@
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9767
+   "codici": 9768
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532392
+   "codici": 532394
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -3092,7 +3092,7 @@
    "nome": "Dante Alighieri",
    "latino": "Dantes Alagherius",
    "categoria": "medievale",
-   "codici": 309,
+   "codici": 310,
    "forme": [
     "Dantis Alagherii",
     "Dante Alagherii",
@@ -7884,7 +7884,7 @@
   },
   "bncf": {
    "nome": "Biblioteca Nazionale Centrale di Firenze (manoscritti pubblicati dalla Biblioteca su Internet Archive, archive.org)",
-   "codici": 1157,
+   "codici": 1159,
    "carte": 3,
    "carte_stampa": 0,
    "miniati": 20,
@@ -7894,12 +7894,12 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 206,
+   "con_autori": 207,
    "lingue": {
-    "it": 878,
+    "it": 879,
     "gl": 1,
     "?": 67,
-    "la": 223,
+    "la": 224,
     "fr": 10,
     "grc": 4,
     "es": 3,
@@ -7961,7 +7961,7 @@
     "la": 88,
     "it": 7
    },
-   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione",
+   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione",
    "prefissi": [
     "mala-"
    ],
@@ -9270,7 +9270,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 403",
    "prefissi": [
     "uva-"
    ],
@@ -10703,7 +10703,7 @@
   {
    "file": "indice/bncf-0.json",
    "fonte": "bncf",
-   "righe": 1157
+   "righe": 1159
   },
   {
    "file": "indice/vallicelliana-0.json",
@@ -20850,7 +20850,7 @@
   5721,
   3,
   296,
-  1157,
+  1159,
   49,
   765,
   1,

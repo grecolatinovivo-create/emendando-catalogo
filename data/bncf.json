@@ -1,4 +1,4 @@
-{"aggiornato":"2026-12-10T02:36:59.139Z","completato":"2026-12-10T02:36:59.139Z","totale":1438,"voci":{
+{"aggiornato":"2026-12-17T02:27:06.984Z","completato":"2026-12-17T02:27:06.984Z","totale":1440,"voci":{
 "2-merged_202412":{"t":"BNCF, Magliabechiano XIX.111","c":"Madrigali e chansons , 3 fasc., ms., sec. XVI, cart., mm 185 x 245 (Firenze, BNCF, Magliabechiano XIX.111)","l":["ita"]},
 "13-sala.-mss.-cat.-45.-x.anon.catal.bibl.-stroz":{"t":"BNCF - Indice dei libri in quarto e in ottavo esistenti nella Libreria Strozziana","c":"Indice degli Archivi, pubblici, e privati, da quali sono copiate le Scritture, e memorie contenute ne Libri de la Libreria Strozziana / Indice de Libri in quarto, e in ottavo esistenti nella Suddetta Libreria , ms., 1709 ( Firenze, Biblioteca Nazionale Centrale, Sala Manoscritti e Rari, Cataloghi 45)","l":["ita"]},
 "14_20220906_202209":{"t":"BNCF, Gino Capponi 386","c":"Disegni di architettura (attribuiti alla cerchia dei Sangallo), (Firenze, BNCF, Gino Capponi 386)"},
@@ -463,6 +463,7 @@
 "ii.-iii.-409.-images":{"t":"BNCF, Fondo Nazionale II.III.409","c":"Prediche adespote , ms., sec. XV, cart., in-folio, mm 329 x 228 (Firenze, BNCF, Fondo Nazionale II.III.409)"},
 "ii.-iv.-29":{"t":"BNCF, Fondo Nazionale II.IV.29","c":"Fatti di Alessandro Magno , ms., cart., sec. XV, (Firenze, BNCF, Fondo Nazionale II.IV.29).","l":["ita"]},
 "ii.-iv.-58":{"t":"BNCF, Fondo Nazionale II.IV.58","c":"Giovanni Boccaccio, Comento sopra la Commedia di Dante, ms., sec. XV, cart., (Firenze, BNCF, Fondo Nazionale II.IV.58).","l":["ita"],"a":["Giovanni Boccaccio"]},
+"ii.-iv.-82":{"t":"BNCF, Fondo Nazionale II.IV.82","c":"Dante Alighieri, Commedia in versi latini di Matteo Ronto, ms., sec. XV, cart., (Firenze, BNCF, Fondo Nazionale II.IV.82).","l":["lat"],"a":["Dante Alighieri"]},
 "ii.-iv.-88":{"t":"BNCF, Fondo Nazionale II.IV.88","c":"Marco Polo, Milione, ms., sec. XIII, cart., (Firenze, BNCF, Fondo Nazionale II.IV.88).","l":["lat"],"a":["Marco Polo"]},
 "ii.-iv.-124.-images":{"t":"BNCF, Fondo Nazionale II.IV.124","c":"Brunetto Latini, Rettorica , ms., sec. XIV, cart., in-folio, mm 304 x 225 (Firenze, BNCF, Fondo Nazionale II.IV.124)","a":["Brunetto Latini (Firenze, 1220 - Firenze, 1294)"]},
 "ii.-iv.-258":{"t":"BNCF, Fondo Nazionale II.IV.258","c":"Della milizia et armatura de' Romani in volgare, d'incerto... , ms., cart., sec. XVI, (Firenze, BNCF, Fondo Nazionale II.IV.258).","l":["ita"]},
@@ -1421,6 +1422,7 @@
 "vieusseux-85-123-images":{"t":"BNCF, Vieusseux 85, 123","c":"Lettera di Giacomo Leopardi a Giovan Pietro Viessuex (Firenze, BNCF, Vieusseux 85, 123)","d":"1831-11-21T00:00:00Z","l":["ita"],"a":["Antonio Ranieri (Napoli, 1806 - Portici, 1888)"]},
 "vincenzio-capponi-70-images":{"t":"BNCF, Vincenzio Capponi 70","c":"Federico Frezzi, Quadriregio, ms., sec. XV, cart. in-folio, mm 277 x 200 (Firenze, BNCF, Vincenzio Capponi 70).","l":["ita"],"a":["Federico Frezzi (Foligno, 1346 - Costanza, 1416)"]},
 "vincenzio-capponi-126-images":{"t":"BNCF, Vincenzio Capponi 126","c":"Leon Battista Alberti , Dialoghi di economia, ms., sec. XV, membr., mm 239 x 163 (Firenze, BNCF, Vincenzio Capponi 126).","l":["ita"],"a":["Leon Battista Alberti (Genova, 1404 - Roma, 1472)"]},
+"x.-57":{"t":"BNCF, Fondo Nazionale II.X.57","c":"Miscellanea , ms., sec. XV, cart., (Firenze, BNCF, Fondo Nazionale II.X.57).","l":["ita"]},
 "xix-126":{"t":"BNCF, Magliabechiano XIX.126","c":"Francesco Ferretti, Dell'osservanza militare , ms., sec. XVI, cart., (Firenze, BNCF, Magliabechiano XIX.126).","l":["ita"],"a":["Francesco Ferretti"]},
 "xix-merged":{"t":"BNCF, Magliabechiano XIX.101bis","c":"Madrigali a quattro voci. Tenor , ms., sec. XVI, cart., mm 145 x 210 (Firenze, BNCF, Magliabechiano XIX.101 bis)","l":["ita"]},
 "xix.-3":{"t":"BNCF, Magliabechiano XIX.3","c":"Disciplina militare , ms., cart., 1568, (Firenze, BNCF, Magliabechiano XIX.3).","d":"1568-01-01T00:00:00Z","l":["ita"]},
