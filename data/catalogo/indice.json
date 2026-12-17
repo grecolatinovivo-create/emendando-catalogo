@@ -1,10 +1,10 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-17T03:51:35.484Z",
+ "aggiornato": "2026-12-17T05:23:35.658Z",
  "totale": 650634,
- "con_autori": 37305,
- "miniati": 10997,
- "musica": 21142,
+ "con_autori": 37304,
+ "miniati": 10998,
+ "musica": 21143,
  "manoscritti": 537766,
  "papiri": 46179,
  "epigrafi": 51027,
@@ -443,7 +443,7 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15697
+   "codici": 15696
   },
   "medievale": {
    "nome": "autori medievali",
@@ -2457,7 +2457,7 @@
    "nome": "Girolamo",
    "latino": "Hieronymus",
    "categoria": "cristiano",
-   "codici": 1389,
+   "codici": 1388,
    "forme": [
     "Hieronymi",
     "Hieronymo",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7135,
+   "codici": 7134,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -9386,14 +9386,14 @@
    "codici": 40,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 10,
-   "musica": 3,
+   "miniati": 11,
+   "musica": 4,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 14,
+   "con_autori": 13,
    "lingue": {
     "ar": 6,
     "fa": 6,
