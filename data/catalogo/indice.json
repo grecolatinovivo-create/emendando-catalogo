@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-17T05:23:35.658Z",
- "totale": 650634,
- "con_autori": 37304,
+ "aggiornato": "2026-12-18T01:49:40.458Z",
+ "totale": 650828,
+ "con_autori": 37307,
  "miniati": 10998,
  "musica": 21143,
- "manoscritti": 537766,
+ "manoscritti": 537960,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106184
+   "codici": 106205
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 58996
+   "codici": 58999
   },
   "grc": {
    "nome": "greco",
@@ -57,11 +57,11 @@
   },
   "fr": {
    "nome": "francese",
-   "codici": 26508
+   "codici": 26516
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23390
+   "codici": 23530
   },
   "xx": {
    "nome": "altre lingue",
@@ -77,7 +77,7 @@
   },
   "cu": {
    "nome": "slavo ecclesiastico",
-   "codici": 14262
+   "codici": 14261
   },
   "lo": {
    "nome": "lao",
@@ -97,15 +97,15 @@
   },
   "pl": {
    "nome": "polacco",
-   "codici": 8403
+   "codici": 8453
   },
   "it": {
    "nome": "italiano",
-   "codici": 8217
+   "codici": 8218
   },
   "en": {
    "nome": "inglese",
-   "codici": 7167
+   "codici": 7168
   },
   "cop": {
    "nome": "copto",
@@ -117,7 +117,7 @@
   },
   "pt": {
    "nome": "portoghese",
-   "codici": 4960
+   "codici": 4959
   },
   "fa": {
    "nome": "persiano",
@@ -169,7 +169,7 @@
   },
   "nl": {
    "nome": "nederlandese",
-   "codici": 865
+   "codici": 866
   },
   "akk": {
    "nome": "accadico",
@@ -189,7 +189,7 @@
   },
   "ru": {
    "nome": "russo",
-   "codici": 464
+   "codici": 466
   },
   "ka": {
    "nome": "georgiano",
@@ -439,11 +439,11 @@
   },
   "classico-greco": {
    "nome": "classici greci",
-   "codici": 7448
+   "codici": 7449
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15696
+   "codici": 15698
   },
   "medievale": {
    "nome": "autori medievali",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532430
+   "codici": 532624
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -1808,7 +1808,7 @@
    "nome": "Luciano di Samosata",
    "latino": "Lucianus",
    "categoria": "classico-greco",
-   "codici": 128,
+   "codici": 129,
    "forme": [
     "Luciani",
     "Lukian",
@@ -2437,7 +2437,7 @@
    "nome": "Agostino",
    "latino": "Augustinus",
    "categoria": "cristiano",
-   "codici": 2981,
+   "codici": 2982,
    "forme": [
     "Augustini",
     "Augustino",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7134,
+   "codici": 7135,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -9087,7 +9087,7 @@
   },
   "polona": {
    "nome": "Polona: Biblioteka Narodowa e altre biblioteche polacche (polona.pl)",
-   "codici": 14102,
+   "codici": 14297,
    "carte": 2,
    "carte_stampa": 0,
    "miniati": 184,
@@ -9097,17 +9097,17 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 450,
+   "con_autori": 453,
    "lingue": {
-    "la": 3377,
-    "?": 1914,
-    "pl": 8319,
-    "de": 1229,
-    "fr": 1312,
-    "it": 130,
+    "la": 3397,
+    "?": 1917,
+    "pl": 8369,
+    "de": 1369,
+    "fr": 1320,
+    "it": 131,
     "cs": 31,
-    "en": 102,
-    "ru": 303,
+    "en": 103,
+    "ru": 305,
     "he": 19,
     "grc": 103,
     "ar": 28,
@@ -9115,12 +9115,12 @@
     "lt": 15,
     "hy": 27,
     "fa": 10,
-    "cu": 501,
+    "cu": 500,
     "be": 6,
     "yi": 2,
     "uk": 60,
     "tr": 19,
-    "nl": 7,
+    "nl": 8,
     "sa": 12,
     "hr": 3,
     "da": 1,
@@ -9145,7 +9145,7 @@
   },
   "manuscriptorium": {
    "nome": "Manuscriptorium: Národní knihovna České republiky e altre biblioteche (manuscriptorium.com)",
-   "codici": 15271,
+   "codici": 15270,
    "carte": 63,
    "carte_stampa": 0,
    "miniati": 22,
@@ -9158,7 +9158,7 @@
    "con_autori": 1518,
    "lingue": {
     "?": 1709,
-    "la": 6072,
+    "la": 6073,
     "de": 1662,
     "cs": 1137,
     "es": 684,
@@ -9166,7 +9166,7 @@
     "fr": 465,
     "ar": 98,
     "ca": 7,
-    "pt": 4770,
+    "pt": 4769,
     "it": 287,
     "grc": 37,
     "xx": 65,
@@ -9270,7 +9270,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "errore: HTTP 403",
+   "esito": "ok",
    "prefissi": [
     "uva-"
    ],
@@ -10893,12 +10893,12 @@
   {
    "file": "indice/polona-0.json",
    "fonte": "polona",
-   "righe": 14102
+   "righe": 14297
   },
   {
    "file": "indice/manuscriptorium-0.json",
    "fonte": "manuscriptorium",
-   "righe": 15271
+   "righe": 15270
   },
   {
    "file": "indice/kbdk-0.json",
@@ -20847,7 +20847,7 @@
   112,
   10,
   274,
-  5721,
+  5720,
   3,
   296,
   1159,
@@ -20876,7 +20876,7 @@
   4866,
   317,
   4,
-  7335,
+  7530,
   48,
   41,
   191,

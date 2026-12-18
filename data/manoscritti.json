@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T03:43:20.769Z",
+ "aggiornato": "2026-12-18T01:49:40.458Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -209,7 +209,7 @@
   },
   "polona": {
    "nome": "Polona: Biblioteka Narodowa e altre biblioteche polacche (polona.pl)",
-   "codici": 186,
+   "codici": 187,
    "esito": "ok"
   },
   "manuscriptorium": {
@@ -225,7 +225,7 @@
   "uva": {
    "nome": "Allard Pierson, Universiteit van Amsterdam (uvaerfgoed.nl)",
    "codici": 3,
-   "esito": "errore: HTTP 403"
+   "esito": "ok"
   },
   "vlaustria": {
    "nome": "Universitätsbibliothek Graz e Universitätsbibliothek Salzburg (unipub.uni-graz.at, eplus.uni-salzburg.at; elenco dalle sitemap, manifesti IIIF delle biblioteche)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11994,
+ "totale": 11995,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -139156,6 +139156,37 @@
    ],
    "manifest": "https://polona.pl/api/search-service/search/iiif/25b43d0a-c831-4688-bb29-b5339fec9e61/manifest.json",
    "pagina": "https://polona.pl/preview/25b43d0a-c831-4688-bb29-b5339fec9e61",
+   "licenza": "Domena Publiczna",
+   "immagini": null
+  },
+  {
+   "id": "pol-39f44bfd-d289-474b-bdde-b0a19f013d4e",
+   "fonte": "polona",
+   "biblioteca": "Biblioteka Narodowa",
+   "citta": "Varsavia",
+   "segnatura": "Rps 8786 I",
+   "datazione": "1863",
+   "secolo": [
+    19,
+    19
+   ],
+   "lingue": [
+    "pl"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Synoptyczna tablica znakomitych malarzy włoskich",
+   "autori": [
+    {
+     "id": "luciano",
+     "autore": "Luciano di Samosata",
+     "latino": "Lucianus",
+     "categoria": "classico-greco",
+     "opere": [],
+     "corrispondenza": "autore: «Weyssenhoff, Lucjan (1807-1881)»"
+    }
+   ],
+   "manifest": "https://polona.pl/api/search-service/search/iiif/39f44bfd-d289-474b-bdde-b0a19f013d4e/manifest.json",
+   "pagina": "https://polona.pl/preview/39f44bfd-d289-474b-bdde-b0a19f013d4e",
    "licenza": "Domena Publiczna",
    "immagini": null
   },
