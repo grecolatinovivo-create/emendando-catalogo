@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-18T01:49:40.458Z",
- "totale": 650828,
+ "aggiornato": "2026-12-18T01:57:58.727Z",
+ "totale": 650833,
  "con_autori": 37307,
- "miniati": 10998,
+ "miniati": 11002,
  "musica": 21143,
- "manoscritti": 537960,
+ "manoscritti": 537965,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10539
+   "codici": 10544
   },
   "zh": {
    "nome": "cinese",
@@ -237,7 +237,7 @@
   },
   "nah": {
    "nome": "nahuatl",
-   "codici": 100
+   "codici": 101
   },
   "hu": {
    "nome": "ungherese",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532624
+   "codici": 532629
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9550,10 +9550,10 @@
   },
   "realbiblioteca": {
    "nome": "Real Biblioteca (Palacio Real, Madrid) e Real Biblioteca del Monasterio de El Escorial (rbdigital.realbiblioteca.es, Patrimonio Nacional)",
-   "codici": 2188,
+   "codici": 2192,
    "carte": 1,
    "carte_stampa": 0,
-   "miniati": 143,
+   "miniati": 147,
    "musica": 30,
    "papiri": 0,
    "epigrafi": 0,
@@ -9563,7 +9563,7 @@
    "con_autori": 235,
    "lingue": {
     "fr": 59,
-    "es": 1102,
+    "es": 1106,
     "it": 63,
     "la": 178,
     "en": 9,
@@ -9576,7 +9576,7 @@
     "pt": 20,
     "grc": 1,
     "gn": 1,
-    "nah": 2,
+    "nah": 3,
     "he": 1,
     "?": 683
    },
@@ -9628,7 +9628,7 @@
   },
   "sevilla": {
    "nome": "Biblioteca de la Universidad de Sevilla (copie digitali su Internet Archive)",
-   "codici": 1164,
+   "codici": 1165,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 15,
@@ -9640,7 +9640,7 @@
    "edizioni_principi": 0,
    "con_autori": 79,
    "lingue": {
-    "es": 765,
+    "es": 766,
     "la": 364,
     "it": 3,
     "fr": 4,
@@ -10953,7 +10953,7 @@
   {
    "file": "indice/realbiblioteca-0.json",
    "fonte": "realbiblioteca",
-   "righe": 2188
+   "righe": 2192
   },
   {
    "file": "indice/ucm-0.json",
@@ -10963,7 +10963,7 @@
   {
    "file": "indice/sevilla-0.json",
    "fonte": "sevilla",
-   "righe": 1164
+   "righe": 1165
   },
   {
    "file": "indice/rah-0.json",
@@ -20805,7 +20805,7 @@
   245,
   69,
   2037,
-  1164,
+  1165,
   290,
   2,
   17,
@@ -22632,7 +22632,7 @@
   6,
   1,
   8,
-  1275,
+  1279,
   913,
   26,
   1,
