@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-18T04:36:17.946Z",
- "totale": 650834,
+ "aggiornato": "2026-12-18T05:20:57.960Z",
+ "totale": 650839,
  "con_autori": 37307,
  "miniati": 11002,
  "musica": 21143,
- "manoscritti": 537966,
+ "manoscritti": 537971,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -101,7 +101,7 @@
   },
   "it": {
    "nome": "italiano",
-   "codici": 8218
+   "codici": 8219
   },
   "en": {
    "nome": "inglese",
@@ -121,7 +121,7 @@
   },
   "fa": {
    "nome": "persiano",
-   "codici": 4954
+   "codici": 4958
   },
   "bo": {
    "nome": "tibetano",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532630
+   "codici": 532635
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9981,7 +9981,7 @@
   },
   "archive": {
    "nome": "Internet Archive (archive.org): manoscritti pubblicati da biblioteche di tutto il mondo (McGill, Columbia, BULAC, Sainte-Geneviève, Joppi di Udine, Starr di Berkeley, John Carter Brown Library, Newberry Library, Fragile Palm Leaves Foundation, biblioteche indiane e altre)",
-   "codici": 17183,
+   "codici": 17188,
    "carte": 70,
    "carte_stampa": 0,
    "miniati": 187,
@@ -9994,7 +9994,7 @@
    "con_autori": 149,
    "lingue": {
     "tr": 249,
-    "it": 1282,
+    "it": 1283,
     "xx": 9471,
     "la": 163,
     "grc": 10,
@@ -10012,7 +10012,7 @@
     "nl": 3,
     "ar": 659,
     "syr": 17,
-    "fa": 482,
+    "fa": 486,
     "ru": 1,
     "hy": 4,
     "ko": 1221,
@@ -11024,7 +11024,7 @@
   {
    "file": "indice/archive-0.json",
    "fonte": "archive",
-   "righe": 17183
+   "righe": 17188
   },
   {
    "file": "indice/crossasia-0.json",
@@ -21151,7 +21151,7 @@
   192,
   32,
   4,
-  904,
+  905,
   420,
   1,
   1,
@@ -21924,7 +21924,7 @@
   1,
   1,
   16,
-  829,
+  833,
   2,
   2,
   2,
