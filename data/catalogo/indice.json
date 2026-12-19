@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-19T03:26:02.215Z",
- "totale": 650839,
+ "aggiornato": "2026-12-19T09:50:10.477Z",
+ "totale": 650841,
  "con_autori": 37307,
  "miniati": 11002,
  "musica": 21143,
- "manoscritti": 537971,
+ "manoscritti": 537973,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35355
+   "codici": 35356
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -115,13 +115,13 @@
    "nome": "thai settentrionale (lanna)",
    "codici": 5516
   },
+  "fa": {
+   "nome": "persiano",
+   "codici": 4959
+  },
   "pt": {
    "nome": "portoghese",
    "codici": 4959
-  },
-  "fa": {
-   "nome": "persiano",
-   "codici": 4958
   },
   "bo": {
    "nome": "tibetano",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532635
+   "codici": 532637
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -7636,7 +7636,7 @@
     "pi": 1,
     "syr": 7
    },
-   "esito": "ok",
+   "esito": "errore: fetch failed",
    "prefissi": [
     "bod-"
    ],
@@ -8323,7 +8323,7 @@
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
-   "codici": 2987,
+   "codici": 2989,
    "carte": 167,
    "carte_stampa": 51,
    "miniati": 514,
@@ -8344,10 +8344,10 @@
     "es": 49,
     "it": 216,
     "?": 39,
-    "ar": 309,
+    "ar": 310,
     "syr": 9,
     "tr": 24,
-    "fa": 74,
+    "fa": 75,
     "jv": 2,
     "pt": 4,
     "da": 1,
@@ -8596,7 +8596,7 @@
     "tr": 8,
     "de": 1
    },
-   "esito": "ok",
+   "esito": "errore: This operation was aborted",
    "prefissi": [
     "loc-"
    ],
@@ -10769,7 +10769,7 @@
   {
    "file": "indice/yale-0.json",
    "fonte": "yale",
-   "righe": 2987
+   "righe": 2989
   },
   {
    "file": "indice/penn-0.json",
@@ -20739,7 +20739,7 @@
   3,
   38096,
   1,
-  2958,
+  2960,
   6093,
   2,
   1,
