@@ -1,6 +1,6 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-19T09:50:10.477Z",
+ "aggiornato": "2026-12-20T01:59:03.222Z",
  "totale": 650841,
  "con_autori": 37307,
  "miniati": 11002,
@@ -9271,7 +9271,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "errore: HTTP 403",
+   "esito": "ok",
    "prefissi": [
     "uva-"
    ],
