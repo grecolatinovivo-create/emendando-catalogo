@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-20T03:51:35.310Z",
- "totale": 650841,
- "con_autori": 37307,
- "miniati": 11002,
- "musica": 21143,
- "manoscritti": 537973,
+ "aggiornato": "2026-12-20T04:07:23.974Z",
+ "totale": 648971,
+ "con_autori": 36848,
+ "miniati": 10857,
+ "musica": 21085,
+ "manoscritti": 536103,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106205
+   "codici": 106204
   },
   "?": {
    "nome": "lingua non indicata",
@@ -45,11 +45,11 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 40133
+   "codici": 38928
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35356
+   "codici": 35051
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -77,7 +77,7 @@
   },
   "cu": {
    "nome": "slavo ecclesiastico",
-   "codici": 14261
+   "codici": 14199
   },
   "lo": {
    "nome": "lao",
@@ -109,19 +109,19 @@
   },
   "cop": {
    "nome": "copto",
-   "codici": 6708
+   "codici": 6707
   },
   "nod": {
    "nome": "thai settentrionale (lanna)",
    "codici": 5516
   },
-  "fa": {
-   "nome": "persiano",
-   "codici": 4959
-  },
   "pt": {
    "nome": "portoghese",
    "codici": 4959
+  },
+  "fa": {
+   "nome": "persiano",
+   "codici": 4957
   },
   "bo": {
    "nome": "tibetano",
@@ -149,11 +149,11 @@
   },
   "syr": {
    "nome": "siriaco",
-   "codici": 1580
+   "codici": 1397
   },
   "gez": {
    "nome": "etiopico",
-   "codici": 1252
+   "codici": 1246
   },
   "cs": {
    "nome": "ceco",
@@ -177,7 +177,7 @@
   },
   "hy": {
    "nome": "armeno",
-   "codici": 668
+   "codici": 636
   },
   "arc": {
    "nome": "aramaico",
@@ -190,10 +190,6 @@
   "ru": {
    "nome": "russo",
    "codici": 466
-  },
-  "ka": {
-   "nome": "georgiano",
-   "codici": 284
   },
   "vi": {
    "nome": "vietnamita (hán-nôm)",
@@ -209,6 +205,10 @@
   },
   "jv": {
    "nome": "giavanese",
+   "codici": 198
+  },
+  "ka": {
+   "nome": "georgiano",
    "codici": 198
   },
   "oc": {
@@ -439,21 +439,21 @@
   },
   "classico-greco": {
    "nome": "classici greci",
-   "codici": 7449
+   "codici": 7428
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15698
+   "codici": 15262
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9770
+   "codici": 9768
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532637
+   "codici": 530767
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -1388,7 +1388,7 @@
    "nome": "Omero",
    "latino": "Homerus",
    "categoria": "classico-greco",
-   "codici": 645,
+   "codici": 640,
    "forme": [
     "Homeri",
     "Homero",
@@ -1539,7 +1539,7 @@
    "nome": "Euripide",
    "latino": "Euripides",
    "categoria": "classico-greco",
-   "codici": 167,
+   "codici": 164,
    "forme": [
     "Euripidis",
     "Εὐριπίδης",
@@ -1624,7 +1624,7 @@
    "nome": "Aristotele",
    "latino": "Aristoteles",
    "categoria": "classico-greco",
-   "codici": 2330,
+   "codici": 2322,
    "forme": [
     "Aristotelis",
     "Aristotle",
@@ -1708,7 +1708,7 @@
    "nome": "Antifonte",
    "latino": "Antiphon",
    "categoria": "classico-greco",
-   "codici": 6,
+   "codici": 5,
    "forme": [
     "Antiphontis",
     "Ἀντιφῶν",
@@ -1794,7 +1794,7 @@
    "nome": "Plutarco",
    "latino": "Plutarchus",
    "categoria": "classico-greco",
-   "codici": 344,
+   "codici": 343,
    "forme": [
     "Plutarchi",
     "Plutarcho",
@@ -1979,7 +1979,7 @@
    "nome": "Ippocrate",
    "latino": "Hippocrates",
    "categoria": "classico-greco",
-   "codici": 425,
+   "codici": 422,
    "forme": [
     "Hippocratis",
     "Hippokrates",
@@ -2238,7 +2238,7 @@
    "nome": "Libanio",
    "latino": "Libanius",
    "categoria": "classico-greco",
-   "codici": 155,
+   "codici": 154,
    "forme": [
     "Libanii",
     "Libanios",
@@ -2494,7 +2494,7 @@
    "nome": "Gregorio Magno",
    "latino": "Gregorius Magnus",
    "categoria": "cristiano",
-   "codici": 955,
+   "codici": 954,
    "forme": [
     "Gregorii Magni",
     "Gregorius I papa",
@@ -2511,7 +2511,7 @@
    "nome": "Basilio Magno",
    "latino": "Basilius Magnus",
    "categoria": "cristiano",
-   "codici": 568,
+   "codici": 564,
    "forme": [
     "Basilius Caesariensis",
     "Basilii Magni",
@@ -2530,7 +2530,7 @@
    "nome": "Gregorio di Nazianzo",
    "latino": "Gregorius Nazianzenus",
    "categoria": "cristiano",
-   "codici": 529,
+   "codici": 527,
    "forme": [
     "Gregorii Nazianzeni",
     "Gregorius Theologus",
@@ -2549,7 +2549,7 @@
    "nome": "Giovanni Crisostomo",
    "latino": "Iohannes Chrysostomus",
    "categoria": "cristiano",
-   "codici": 1250,
+   "codici": 1233,
    "forme": [
     "Ioannes Chrysostomus",
     "Johannes Chrysostomus",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 7135,
+   "codici": 6750,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -2713,7 +2713,7 @@
    "nome": "Atanasio",
    "latino": "Athanasius",
    "categoria": "cristiano",
-   "codici": 400,
+   "codici": 398,
    "forme": [
     "Athanasii",
     "Athanase",
@@ -2727,7 +2727,7 @@
    "nome": "Gregorio di Nissa",
    "latino": "Gregorius Nyssenus",
    "categoria": "cristiano",
-   "codici": 266,
+   "codici": 264,
    "forme": [
     "Gregorii Nysseni",
     "Gregory of Nyssa",
@@ -2742,7 +2742,7 @@
    "nome": "Giovanni Damasceno",
    "latino": "Iohannes Damascenus",
    "categoria": "cristiano",
-   "codici": 338,
+   "codici": 329,
    "forme": [
     "Ioannes Damascenus",
     "Johannes Damascenus",
@@ -2851,7 +2851,7 @@
    "nome": "Tommaso d'Aquino",
    "latino": "Thomas de Aquino",
    "categoria": "medievale",
-   "codici": 734,
+   "codici": 732,
    "forme": [
     "Thomae de Aquino",
     "Thomas Aquinas",
@@ -3193,7 +3193,7 @@
    "nome": "Giovanni Climaco",
    "latino": "Iohannes Climacus",
    "categoria": "cristiano",
-   "codici": 195,
+   "codici": 178,
    "forme": [
     "Johannes Climacus",
     "Ioannes Climacus",
@@ -5711,7 +5711,6 @@
   "Mirna Peč, Gorenji Globodol, Haus Nr. 29, vermauert",
   "Mittheilung der Neusten und Vortheilhafthen Practischen Destileur Kunst und Liquerfabrikation JER NLI (copia digitale della National Library of Israel)",
   "Monastero di Rousanou, Meteore (copie digitali della Biblioteca di Kalambaka), Meteore (Kalambaka)",
-  "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress), Sinai (Egitto)",
   "Mönchengladbach, Städt. Mus. Schloss Rheydt",
   "Mondragone, Antiq. Civ.?",
   "Mondsee, S. Michael, Klosterkirche, Vorhalle, vermauert",
@@ -6176,7 +6175,6 @@
   "Paroisse catholique Saint-Laurent, Estavayer-le-Lac",
   "Partida Fredats",
   "Patara",
-  "Patriarcato armeno di Gerusalemme (microfilm della Library of Congress)",
   "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
   "Pavia",
   "Pavia, Mus. Arch. (Università degli Studi)",
@@ -8571,36 +8569,33 @@
   },
   "loc": {
    "nome": "Library of Congress: microfilm del Sinai e dei Patriarcati di Gerusalemme (loc.gov; manifesti scritti dal catalogo)",
-   "codici": 2670,
+   "codici": 800,
    "carte": 0,
    "carte_stampa": 0,
-   "miniati": 174,
-   "musica": 64,
+   "miniati": 29,
+   "musica": 6,
    "papiri": 0,
    "epigrafi": 0,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 673,
+   "con_autori": 214,
    "lingue": {
-    "ar": 410,
-    "grc": 1753,
-    "fa": 5,
-    "cop": 1,
-    "gez": 27,
-    "ka": 212,
-    "hy": 33,
-    "cu": 62,
-    "la": 2,
-    "syr": 183,
+    "ar": 105,
+    "fa": 3,
     "tr": 8,
-    "de": 1
+    "grc": 548,
+    "gez": 21,
+    "ka": 126,
+    "hy": 1,
+    "de": 1,
+    "la": 1
    },
-   "esito": "errore: This operation was aborted",
+   "esito": "ok",
    "prefissi": [
     "loc-"
    ],
-   "pezzi_voci": 4,
+   "pezzi_voci": 1,
    "indice": [
     "indice/loc-0.json"
    ]
@@ -10789,7 +10784,7 @@
   {
    "file": "indice/loc-0.json",
    "fonte": "loc",
-   "righe": 2670
+   "righe": 800
   },
   {
    "file": "indice/nlg-0.json",
@@ -12606,7 +12601,6 @@
   "museo",
   "biblioteca",
   "biblioteca",
-  "biblioteca",
   "museo",
   "museo",
   "museo",
@@ -13071,7 +13065,6 @@
   "biblioteca",
   "museo",
   "museo",
-  "biblioteca",
   "biblioteca",
   "museo",
   "museo",
@@ -14268,7 +14261,7 @@
   "biblioteca"
  ],
  "totali": {
-  "biblioteche": 1458,
+  "biblioteche": 1456,
   "musei": 1679,
   "senza_luogo": 1947
  },
@@ -17006,13 +16999,6 @@
    "lat": 46.4289,
    "lon": 9.7636
   },
-  "sinai": {
-   "nome": "Sinai, Santa Caterina",
-   "en": "Sinai, Saint Catherine",
-   "paese": "EG",
-   "lat": 28.5619,
-   "lon": 33.9493
-  },
   "sion": {
    "nome": "Sion",
    "paese": "CH",
@@ -18844,7 +18830,6 @@
   null,
   "gerusalemme",
   "meteore",
-  "sinai",
   null,
   null,
   null,
@@ -19309,7 +19294,6 @@
   "estavayer",
   null,
   null,
-  "gerusalemme",
   "gerusalemme",
   null,
   null,
@@ -21984,7 +21968,6 @@
   1,
   1,
   38,
-  1668,
   1,
   1,
   1,
@@ -22449,8 +22432,7 @@
   4,
   1,
   1,
-  31,
-  971,
+  800,
   2,
   2,
   1,

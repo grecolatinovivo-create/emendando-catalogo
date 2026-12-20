@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T01:49:40.458Z",
+ "aggiornato": "2026-12-20T04:07:23.974Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -25,7 +25,7 @@
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
    "codici": 478,
-   "esito": "ok"
+   "esito": "errore: fetch failed"
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
@@ -70,7 +70,7 @@
   "malatestiana": {
    "nome": "Biblioteca Malatestiana, Cesena (Catalogo aperto dei manoscritti malatestiani; manifesti scritti dal catalogo)",
    "codici": 94,
-   "esito": "errore: schede lette in parte (mancano 65): riprenderà alla prossima esecuzione"
+   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione"
   },
   "classense": {
    "nome": "Biblioteca Classense, Ravenna (www.cdc.classense.ra.it; elenco raccolto dal browser)",
@@ -80,7 +80,7 @@
   "leiden": {
    "nome": "Universiteitsbibliotheek Leiden (digitalcollections.universiteitleiden.nl)",
    "codici": 510,
-   "esito": "ok"
+   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 92): riprenderà alla prossima esecuzione"
   },
   "bamberga": {
    "nome": "Staatsbibliothek Bamberg, Bamberga (dati dal Handschriftenportal, handschriftenportal.de)",
@@ -120,7 +120,7 @@
   "onb": {
    "nome": "Österreichische Nationalbibliothek, Vienna (onb.digital; manifesti api.onb.ac.at)",
    "codici": 367,
-   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)"
+   "esito": "errore: fetch failed"
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
@@ -144,7 +144,7 @@
   },
   "loc": {
    "nome": "Library of Congress: microfilm del Sinai e dei Patriarcati di Gerusalemme (loc.gov; manifesti scritti dal catalogo)",
-   "codici": 34,
+   "codici": 13,
    "esito": "ok"
   },
   "nlg": {
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11995,
+ "totale": 11974,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -339666,425 +339666,6 @@
    "immagini": 45
   },
   {
-   "id": "loc-00279387247-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Georgian 87",
-   "datazione": null,
-   "secolo": null,
-   "lingue": [
-    "ka",
-    "hy"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Aristotle's Categoriae with Commentary (Armenian)",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [
-      "Categorie"
-     ],
-     "corrispondenza": "titolo: «Aristotle's Categoriae with Commentary (Armenian)»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279387247-ms.json",
-   "pagina": "https://www.loc.gov/item/00279387247-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 197
-  },
-  {
-   "id": "loc-0027107671a-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1195",
-   "datazione": "1400",
-   "secolo": [
-    14,
-    14
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Euripides",
-   "autori": [
-    {
-     "id": "euripide",
-     "autore": "Euripide",
-     "latino": "Euripides",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Euripides»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/0027107671A-ms.json",
-   "pagina": "https://www.loc.gov/item/0027107671A-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 140
-  },
-  {
-   "id": "loc-00271076721-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1196",
-   "datazione": "1300",
-   "secolo": [
-    13,
-    13
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Euripides with Scholia",
-   "autori": [
-    {
-     "id": "euripide",
-     "autore": "Euripide",
-     "latino": "Euripides",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Euripides with Scholia»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00271076721-ms.json",
-   "pagina": "https://www.loc.gov/item/00271076721-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 54
-  },
-  {
-   "id": "loc-00271076757-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1198",
-   "datazione": "1200",
-   "secolo": [
-    12,
-    12
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Libanius",
-   "autori": [
-    {
-     "id": "libanio",
-     "autore": "Libanio",
-     "latino": "Libanius",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Libanius»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00271076757-ms.json",
-   "pagina": "https://www.loc.gov/item/00271076757-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 119
-  },
-  {
-   "id": "loc-00271076228-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1322",
-   "datazione": "1500",
-   "secolo": [
-    15,
-    15
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Antiphon-Kontakia",
-   "autori": [
-    {
-     "id": "antifonte",
-     "autore": "Antifonte",
-     "latino": "Antiphon",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Antiphon-Kontakia»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00271076228-ms.json",
-   "pagina": "https://www.loc.gov/item/00271076228-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 152
-  },
-  {
-   "id": "loc-00279382481-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1386",
-   "datazione": "1700",
-   "secolo": [
-    17,
-    17
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Metaphysics",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [
-      "Metafisica"
-     ],
-     "corrispondenza": "titolo: «Metaphysics»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279382481-ms.json",
-   "pagina": "https://www.loc.gov/item/00279382481-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 156
-  },
-  {
-   "id": "loc-0027938247a-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1387",
-   "datazione": "1400",
-   "secolo": [
-    14,
-    14
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Hippocrates",
-   "autori": [
-    {
-     "id": "ippocrate",
-     "autore": "Ippocrate",
-     "latino": "Hippocrates",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Hippocrates»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/0027938247A-ms.json",
-   "pagina": "https://www.loc.gov/item/0027938247A-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 123
-  },
-  {
-   "id": "loc-00279382687-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1397",
-   "datazione": "1700",
-   "secolo": [
-    17,
-    17
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Iliad (I-V)",
-   "autori": [
-    {
-     "id": "omero",
-     "autore": "Omero",
-     "latino": "Homerus",
-     "categoria": "classico-greco",
-     "opere": [
-      "Iliade"
-     ],
-     "corrispondenza": "titolo: «Iliad (I-V)»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279382687-ms.json",
-   "pagina": "https://www.loc.gov/item/00279382687-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 173
-  },
-  {
-   "id": "loc-0027938278a-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1415",
-   "datazione": "1465",
-   "secolo": [
-    15,
-    15
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Euripides",
-   "autori": [
-    {
-     "id": "euripide",
-     "autore": "Euripide",
-     "latino": "Euripides",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Euripides»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/0027938278A-ms.json",
-   "pagina": "https://www.loc.gov/item/0027938278A-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 142
-  },
-  {
-   "id": "loc-00279382110-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1660",
-   "datazione": "1500",
-   "secolo": [
-    15,
-    15
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Hippocrates",
-   "autori": [
-    {
-     "id": "ippocrate",
-     "autore": "Ippocrate",
-     "latino": "Hippocrates",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Hippocrates»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279382110-ms.json",
-   "pagina": "https://www.loc.gov/item/00279382110-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 86
-  },
-  {
-   "id": "loc-00279383151-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1831",
-   "datazione": "1700",
-   "secolo": [
-    17,
-    17
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Plutarch, Homer, et. al",
-   "autori": [
-    {
-     "id": "omero",
-     "autore": "Omero",
-     "latino": "Homerus",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Plutarch, Homer, et. al»"
-    },
-    {
-     "id": "plutarco",
-     "autore": "Plutarco",
-     "latino": "Plutarchus",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Plutarch, Homer, et. al»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279383151-ms.json",
-   "pagina": "https://www.loc.gov/item/00279383151-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 227
-  },
-  {
-   "id": "loc-00279383138-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1838",
-   "datazione": "1700",
-   "secolo": [
-    17,
-    17
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Iliad, Homilies",
-   "autori": [
-    {
-     "id": "omero",
-     "autore": "Omero",
-     "latino": "Homerus",
-     "categoria": "classico-greco",
-     "opere": [
-      "Iliade"
-     ],
-     "corrispondenza": "titolo: «Iliad, Homilies»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279383138-ms.json",
-   "pagina": "https://www.loc.gov/item/00279383138-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 246
-  },
-  {
-   "id": "loc-00279383205-ms",
-   "fonte": "loc",
-   "biblioteca": "Monastero di Santa Caterina del Sinai (microfilm della Library of Congress)",
-   "citta": "Sinai (Egitto)",
-   "segnatura": "Greek 1857",
-   "datazione": "1700",
-   "secolo": [
-    17,
-    17
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Iliad, Patristica",
-   "autori": [
-    {
-     "id": "omero",
-     "autore": "Omero",
-     "latino": "Homerus",
-     "categoria": "classico-greco",
-     "opere": [
-      "Iliade"
-     ],
-     "corrispondenza": "titolo: «Iliad, Patristica»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279383205-ms.json",
-   "pagina": "https://www.loc.gov/item/00279383205-ms/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 312
-  },
-  {
    "id": "bnf-btv1b10556805x",
    "fonte": "gallica",
    "biblioteca": "Montpellier Méditerranée Métropole - Médiathèque centrale Emile Zola",
@@ -362337,132 +361918,6 @@
    "immagini": 179
   },
   {
-   "id": "loc-00279391408-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Panagios Taphos 102",
-   "datazione": "18th cent.",
-   "secolo": [
-    18,
-    18
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Explanation of Hippocratic Aphorisms",
-   "autori": [
-    {
-     "id": "ippocrate",
-     "autore": "Ippocrate",
-     "latino": "Hippocrates",
-     "categoria": "classico-greco",
-     "opere": [
-      "Aforismi"
-     ],
-     "corrispondenza": "titolo: «Explanation of Hippocratic Aphorisms»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279391408-jo.json",
-   "pagina": "https://www.loc.gov/item/00279391408-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 234
-  },
-  {
-   "id": "loc-00279392097-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Panagios Taphos 150",
-   "datazione": "14th cent.",
-   "secolo": [
-    14,
-    14
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Aristotle",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Aristotle»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279392097-jo.json",
-   "pagina": "https://www.loc.gov/item/00279392097-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 220
-  },
-  {
-   "id": "loc-00279392115-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Panagios Taphos 163",
-   "datazione": "15th cent.",
-   "secolo": [
-    15,
-    15
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Michael Psellus on Aristotle",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «Michael Psellus on Aristotle»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279392115-jo.json",
-   "pagina": "https://www.loc.gov/item/00279392115-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 143
-  },
-  {
-   "id": "loc-00279393387-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Panagios Taphos 232",
-   "datazione": "17th cent.",
-   "secolo": [
-    17,
-    17
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "John Maimes on Aristotle",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «John Maimes on Aristotle»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279393387-jo.json",
-   "pagina": "https://www.loc.gov/item/00279393387-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 241
-  },
-  {
    "id": "loc-00279391561-jo",
    "fonte": "loc",
    "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
@@ -362669,68 +362124,6 @@
    "immagini": 285
   },
   {
-   "id": "loc-00279392528-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Panagios Taphos 417",
-   "datazione": "18th cent.",
-   "secolo": [
-    18,
-    18
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "On Aristotle",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «On Aristotle»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279392528-jo.json",
-   "pagina": "https://www.loc.gov/item/00279392528-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 237
-  },
-  {
-   "id": "loc-00279392760-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Panagios Taphos 484",
-   "datazione": "1716 A.D.",
-   "secolo": [
-    18,
-    18
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "On Aristotle",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [],
-     "corrispondenza": "titolo: «On Aristotle»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279392760-jo.json",
-   "pagina": "https://www.loc.gov/item/00279392760-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 41
-  },
-  {
    "id": "loc-00279392838-jo",
    "fonte": "loc",
    "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
@@ -362760,72 +362153,6 @@
    "pagina": "https://www.loc.gov/item/00279392838-jo/",
    "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
    "immagini": 16
-  },
-  {
-   "id": "loc-00279395104-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Photios 10",
-   "datazione": "18th cent.",
-   "secolo": [
-    18,
-    18
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Homer: Iliad (A-H)",
-   "autori": [
-    {
-     "id": "omero",
-     "autore": "Omero",
-     "latino": "Homerus",
-     "categoria": "classico-greco",
-     "opere": [
-      "Iliade"
-     ],
-     "corrispondenza": "titolo: «Homer: Iliad (A-H)»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279395104-jo.json",
-   "pagina": "https://www.loc.gov/item/00279395104-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 172
-  },
-  {
-   "id": "loc-00279395220-jo",
-   "fonte": "loc",
-   "biblioteca": "Patriarcato greco-ortodosso di Gerusalemme (microfilm della Library of Congress)",
-   "citta": "Gerusalemme",
-   "segnatura": "Photios 45",
-   "datazione": "19th cent.",
-   "secolo": [
-    19,
-    19
-   ],
-   "lingue": [
-    "grc"
-   ],
-   "lingua_dedotta": false,
-   "titolo": "Aristotle, Physics, etc",
-   "autori": [
-    {
-     "id": "aristotele",
-     "autore": "Aristotele",
-     "latino": "Aristoteles",
-     "categoria": "classico-greco",
-     "opere": [
-      "Fisica"
-     ],
-     "corrispondenza": "titolo: «Aristotle, Physics, etc»"
-    }
-   ],
-   "manifest": "https://raw.githubusercontent.com/grecolatinovivo-create/emendando-catalogo/manifesti/data/manifesti/loc/00279395220-jo.json",
-   "pagina": "https://www.loc.gov/item/00279395220-jo/",
-   "licenza": "Nessuna restrizione nota all'uso e alla riproduzione (Library of Congress: «no known restrictions on use or reproduction»)",
-   "immagini": 171
   },
   {
    "id": "bod-7cb5d829-baa7-4ee6-aa4f-f8c832a685c8",
