@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T04:07:23.974Z",
+ "aggiornato": "2026-12-23T02:56:47.638Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -59,7 +59,7 @@
   },
   "bncf": {
    "nome": "Biblioteca Nazionale Centrale di Firenze (manoscritti pubblicati dalla Biblioteca su Internet Archive, archive.org)",
-   "codici": 77,
+   "codici": 78,
    "esito": "ok"
   },
   "vallicelliana": {
@@ -70,7 +70,7 @@
   "malatestiana": {
    "nome": "Biblioteca Malatestiana, Cesena (Catalogo aperto dei manoscritti malatestiani; manifesti scritti dal catalogo)",
    "codici": 94,
-   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione"
+   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione"
   },
   "classense": {
    "nome": "Biblioteca Classense, Ravenna (www.cdc.classense.ra.it; elenco raccolto dal browser)",
@@ -80,7 +80,7 @@
   "leiden": {
    "nome": "Universiteitsbibliotheek Leiden (digitalcollections.universiteitleiden.nl)",
    "codici": 510,
-   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 92): riprenderà alla prossima esecuzione"
+   "esito": "errore: raccolta incompleta (bnm, pagina 58): riprenderà alla prossima esecuzione"
   },
   "bamberga": {
    "nome": "Staatsbibliothek Bamberg, Bamberga (dati dal Handschriftenportal, handschriftenportal.de)",
@@ -120,7 +120,7 @@
   "onb": {
    "nome": "Österreichische Nationalbibliothek, Vienna (onb.digital; manifesti api.onb.ac.at)",
    "codici": 367,
-   "esito": "errore: fetch failed"
+   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)"
   },
   "yale": {
    "nome": "Yale University Library, Beinecke e altre (collections.library.yale.edu)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11974,
+ "totale": 11975,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -130336,6 +130336,39 @@
    ],
    "manifest": "https://iiif.archive.org/iiif/3/fondo-nazionale-ii.-iii.-428/manifest.json",
    "pagina": "https://archive.org/details/fondo-nazionale-ii.-iii.-428",
+   "licenza": "Biblioteca Nazionale Centrale di Firenze: pubblico dominio, riproduzioni solo per fini non commerciali (art. 108 del Codice dei Beni Culturali)",
+   "immagini": null
+  },
+  {
+   "id": "bncf-ii.-iv.-102",
+   "fonte": "bncf",
+   "biblioteca": "Biblioteca Nazionale Centrale di Firenze",
+   "citta": "Firenze",
+   "segnatura": "Fondo Nazionale II.IV.102",
+   "datazione": "sec. XV",
+   "secolo": [
+    15,
+    15
+   ],
+   "lingue": [
+    "it"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Cicerone Marco Tullio, Dell'Amicizia, volgarizzato , ms., sec. XV, cart.,",
+   "autori": [
+    {
+     "id": "cicerone",
+     "autore": "Cicerone",
+     "latino": "Cicero",
+     "categoria": "classico-latino",
+     "opere": [
+      "Laelius de amicitia"
+     ],
+     "corrispondenza": "autore: «Cicerone Marco Tullio»"
+    }
+   ],
+   "manifest": "https://iiif.archive.org/iiif/3/ii.-iv.-102/manifest.json",
+   "pagina": "https://archive.org/details/ii.-iv.-102",
    "licenza": "Biblioteca Nazionale Centrale di Firenze: pubblico dominio, riproduzioni solo per fini non commerciali (art. 108 del Codice dei Beni Culturali)",
    "immagini": null
   },
