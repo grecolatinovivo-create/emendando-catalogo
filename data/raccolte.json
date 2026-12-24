@@ -80,9 +80,9 @@
   "ultimo_ok": "2026-12-23T03:15:31.201Z"
  },
  "crossasia": {
-  "quando": "2026-12-23T01:21:16.076Z",
+  "quando": "2026-12-24T01:52:48.457Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-23T01:21:16.076Z"
+  "ultimo_ok": "2026-12-24T01:52:48.457Z"
  },
  "cudl": {
   "quando": "2026-12-23T04:35:26.133Z",
@@ -270,9 +270,9 @@
   "ultimo_ok": "2026-12-23T04:35:26.133Z"
  },
  "nomfoundation": {
-  "quando": "2026-12-23T01:21:16.076Z",
+  "quando": "2026-12-24T01:52:48.457Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-23T01:21:16.076Z"
+  "ultimo_ok": "2026-12-24T01:52:48.457Z"
  },
  "northwestern": {
   "quando": "2026-12-23T06:56:52.918Z",
@@ -330,13 +330,13 @@
   "ultimo_ok": "2026-12-23T06:56:52.918Z"
  },
  "sbbasia": {
-  "quando": "2026-12-23T01:21:16.076Z",
+  "quando": "2026-12-24T01:52:48.457Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-23T01:21:16.076Z"
+  "ultimo_ok": "2026-12-24T01:52:48.457Z"
  },
  "sbbor": {
-  "quando": "2026-12-23T01:21:16.076Z",
-  "esito": "ok",
+  "quando": "2026-12-24T01:52:48.457Z",
+  "esito": "errore: raccolta incompleta (444 pagine): riprenderà alla prossima esecuzione",
   "ultimo_ok": "2026-12-23T01:21:16.076Z"
  },
  "sevilla": {
