@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-24T03:50:14.378Z",
- "totale": 637737,
- "con_autori": 36832,
+ "aggiornato": "2026-12-24T04:40:17.970Z",
+ "totale": 637734,
+ "con_autori": 36831,
  "miniati": 10073,
  "musica": 21085,
- "manoscritti": 524869,
+ "manoscritti": 524866,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -41,7 +41,7 @@
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59004
+   "codici": 59002
   },
   "grc": {
    "nome": "greco",
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 34325
+   "codici": 34322
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -61,7 +61,7 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23491
+   "codici": 23492
   },
   "xx": {
    "nome": "altre lingue",
@@ -85,7 +85,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10520
+   "codici": 10521
   },
   "zh": {
    "nome": "cinese",
@@ -447,13 +447,13 @@
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9768
+   "codici": 9767
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 519533
+   "codici": 519530
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -3259,7 +3259,7 @@
    "nome": "Avicenna",
    "latino": "Avicenna",
    "categoria": "medievale",
-   "codici": 569,
+   "codici": 568,
    "forme": [
     "Avicennae",
     "Ibn Sina",
@@ -8543,7 +8543,7 @@
   },
   "wellcome": {
    "nome": "Wellcome Collection, Londra (api.wellcomecollection.org)",
-   "codici": 1622,
+   "codici": 1619,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 126,
@@ -8553,13 +8553,13 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 87,
+   "con_autori": 86,
    "lingue": {
     "grc": 14,
-    "es": 8,
+    "es": 9,
     "gn": 1,
-    "?": 359,
-    "ar": 198,
+    "?": 357,
+    "ar": 195,
     "fa": 10,
     "pi": 1,
     "zh": 3,
@@ -8576,7 +8576,7 @@
     "en": 469,
     "it": 107,
     "fr": 140,
-    "de": 80,
+    "de": 81,
     "nl": 4,
     "ca": 3,
     "pt": 2
@@ -10699,7 +10699,7 @@
   {
    "file": "indice/wellcome-0.json",
    "fonte": "wellcome",
-   "righe": 1622
+   "righe": 1619
   },
   {
    "file": "indice/bl-0.json",
@@ -23142,7 +23142,7 @@
   1,
   3,
   2,
-  1622,
+  1619,
   12,
   1,
   1,
