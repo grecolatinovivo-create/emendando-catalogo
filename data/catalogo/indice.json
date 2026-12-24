@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-24T01:08:37.604Z",
- "totale": 637722,
- "con_autori": 36831,
+ "aggiornato": "2026-12-24T03:45:55.651Z",
+ "totale": 637738,
+ "con_autori": 36836,
  "miniati": 10073,
  "musica": 21085,
- "manoscritti": 524854,
+ "manoscritti": 524870,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106225
+   "codici": 106236
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59004
+   "codici": 59000
   },
   "grc": {
    "nome": "greco",
@@ -61,7 +61,7 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23483
+   "codici": 23491
   },
   "xx": {
    "nome": "altre lingue",
@@ -81,7 +81,7 @@
   },
   "sa": {
    "nome": "sanscrito",
-   "codici": 10596
+   "codici": 10597
   },
   "es": {
    "nome": "spagnolo",
@@ -167,13 +167,13 @@
    "nome": "svedese",
    "codici": 873
   },
+  "nl": {
+   "nome": "nederlandese",
+   "codici": 825
+  },
   "akk": {
    "nome": "accadico",
    "codici": 825
-  },
-  "nl": {
-   "nome": "nederlandese",
-   "codici": 824
   },
   "hy": {
    "nome": "armeno",
@@ -439,21 +439,21 @@
   },
   "classico-greco": {
    "nome": "classici greci",
-   "codici": 7428
+   "codici": 7430
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15245
+   "codici": 15247
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9768
+   "codici": 9770
   }
  },
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 519518
+   "codici": 519534
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -1624,7 +1624,7 @@
    "nome": "Aristotele",
    "latino": "Aristoteles",
    "categoria": "classico-greco",
-   "codici": 2322,
+   "codici": 2323,
    "forme": [
     "Aristotelis",
     "Aristotle",
@@ -2380,7 +2380,7 @@
    "nome": "Ateneo",
    "latino": "Athenaeus",
    "categoria": "classico-greco",
-   "codici": 5,
+   "codici": 6,
    "forme": [
     "Athenaeus Naucratita",
     "Ateneo di Naucrati",
@@ -2437,7 +2437,7 @@
    "nome": "Agostino",
    "latino": "Augustinus",
    "categoria": "cristiano",
-   "codici": 2982,
+   "codici": 2983,
    "forme": [
     "Augustini",
     "Augustino",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 6733,
+   "codici": 6734,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -2771,7 +2771,7 @@
    "nome": "Isidoro di Siviglia",
    "latino": "Isidorus Hispalensis",
    "categoria": "medievale",
-   "codici": 685,
+   "codici": 686,
    "forme": [
     "Isidori Hispalensis",
     "Isidore of Seville",
@@ -2919,7 +2919,7 @@
    "nome": "Graziano",
    "latino": "Gratianus",
    "categoria": "medievale",
-   "codici": 252,
+   "codici": 253,
    "forme": [
     "Gratiani",
     "Gratian",
@@ -3104,7 +3104,7 @@
    "nome": "Francesco Petrarca",
    "latino": "Franciscus Petrarca",
    "categoria": "medievale",
-   "codici": 462,
+   "codici": 463,
    "forme": [
     "Francisci Petrarcae",
     "Petrarca",
@@ -7282,7 +7282,7 @@
  "fonti": {
   "heidelberg": {
    "nome": "Heidelberg (digi.ub.uni-heidelberg.de)",
-   "codici": 7789,
+   "codici": 7794,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 18,
@@ -7294,7 +7294,7 @@
    "edizioni_principi": 0,
    "con_autori": 443,
    "lingue": {
-    "de": 1487,
+    "de": 1492,
     "la": 1307,
     "ar": 308,
     "he": 48,
@@ -7372,7 +7372,7 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 28917,
+   "codici": 28927,
    "carte": 197,
    "carte_stampa": 1,
    "miniati": 1158,
@@ -7382,19 +7382,19 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 2663,
+   "con_autori": 2664,
    "lingue": {
     "?": 5812,
     "it": 529,
-    "de": 11361,
-    "la": 8550,
+    "de": 11364,
+    "la": 8556,
     "fr": 962,
     "xx": 379,
     "en": 138,
     "he": 540,
     "sv": 7,
     "es": 74,
-    "nl": 32,
+    "nl": 33,
     "hy": 7,
     "zh": 195,
     "grc": 658,
@@ -7418,7 +7418,7 @@
     "ms": 9,
     "lo": 7,
     "mnc": 4,
-    "sa": 37,
+    "sa": 38,
     "th": 20,
     "km": 1,
     "cu": 10,
@@ -7554,7 +7554,7 @@
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
-   "codici": 68446,
+   "codici": 68447,
    "carte": 85,
    "carte_stampa": 2,
    "miniati": 1968,
@@ -7564,10 +7564,10 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 9628,
+   "con_autori": 9629,
    "lingue": {
     "fr": 19837,
-    "la": 13167,
+    "la": 13168,
     "grc": 4110,
     "?": 4283,
     "he": 1567,
@@ -7868,7 +7868,7 @@
     "la": 88,
     "it": 7
    },
-   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione",
+   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione",
    "prefissi": [
     "mala-"
    ],
@@ -8191,8 +8191,8 @@
    "edizioni_principi": 0,
    "con_autori": 757,
    "lingue": {
-    "?": 1429,
-    "la": 2126,
+    "?": 1428,
+    "la": 2127,
     "fr": 204,
     "es": 51,
     "it": 206,
@@ -8412,7 +8412,7 @@
     "hu": 1,
     "ban": 2
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 502 https://catalog.digital-scriptorium.org/query/sparql?query=PREFIX%20wdt%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fqualifier%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0ASELECT%20%3Fds%20%3Fm%20%3Fist%20%3Fseg%20%3Flink%20WHERE%20%7B%20%3Fr%20wdt%3AP41%20%3Fm%20%3B%20wdt%3AP3%20%3Fms%20.%20%3Fms%20wdt%3AP1%20%3Fds%20.%20%3Fms%20wdt%3AP2%20%3Fh%20.%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP5%20%3Fist%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP8%20%3Fseg%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP9%20%3Flink%20%7D%20%7D",
    "prefissi": [
     "ds-"
    ],
@@ -10067,7 +10067,7 @@
     "jv": 6,
     "ms": 1
    },
-   "esito": "ok",
+   "esito": "errore: raccolta incompleta (444 pagine): riprenderà alla prossima esecuzione",
    "prefissi": [
     "sbbor-"
    ],
@@ -10243,12 +10243,12 @@
    "incunaboli": 15590,
    "stampe": 72,
    "edizioni_principi": 172,
-   "con_autori": 4906,
+   "con_autori": 4908,
    "lingue": {
     "grc": 178,
-    "la": 6501,
+    "la": 6504,
     "de": 825,
-    "?": 7100,
+    "?": 7097,
     "it": 303,
     "es": 28,
     "fr": 726,
@@ -10491,7 +10491,7 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 1672,
+   "con_autori": 1673,
    "lingue": {
     "la": 21113,
     "it": 470,
@@ -10529,7 +10529,7 @@
   {
    "file": "indice/heidelberg-0.json",
    "fonte": "heidelberg",
-   "righe": 7789
+   "righe": 7794
   },
   {
    "file": "indice/ecodices-0.json",
@@ -10544,7 +10544,7 @@
   {
    "file": "indice/bsb-1.json",
    "fonte": "bsb",
-   "righe": 8917
+   "righe": 8927
   },
   {
    "file": "indice/berlino-0.json",
@@ -10574,7 +10574,7 @@
   {
    "file": "indice/gallica-3.json",
    "fonte": "gallica",
-   "righe": 8446
+   "righe": 8447
   },
   {
    "file": "indice/laurenziana-0.json",
@@ -20426,7 +20426,7 @@
   10,
   1,
   3,
-  38096,
+  38106,
   1,
   2960,
   6093,
@@ -20618,7 +20618,7 @@
   1,
   1553,
   24,
-  62712,
+  62713,
   28,
   752,
   4,
@@ -23018,7 +23018,7 @@
   241,
   1,
   1,
-  129,
+  134,
   22,
   1,
   1343,

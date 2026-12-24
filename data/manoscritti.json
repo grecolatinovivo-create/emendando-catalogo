@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T07:02:37.374Z",
+ "aggiornato": "2026-12-24T03:45:55.651Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -14,7 +14,7 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 940,
+   "codici": 941,
    "esito": "ok"
   },
   "berlino": {
@@ -70,7 +70,7 @@
   "malatestiana": {
    "nome": "Biblioteca Malatestiana, Cesena (Catalogo aperto dei manoscritti malatestiani; manifesti scritti dal catalogo)",
    "codici": 94,
-   "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione"
+   "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione"
   },
   "classense": {
    "nome": "Biblioteca Classense, Ravenna (www.cdc.classense.ra.it; elenco raccolto dal browser)",
@@ -135,7 +135,7 @@
   "ds": {
    "nome": "Digital Scriptorium: istituzioni statunitensi (search.digital-scriptorium.org)",
    "codici": 189,
-   "esito": "ok"
+   "esito": "errore: HTTP 502 https://catalog.digital-scriptorium.org/query/sparql?query=PREFIX%20wdt%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fqualifier%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0ASELECT%20%3Fds%20%3Fm%20%3Fist%20%3Fseg%20%3Flink%20WHERE%20%7B%20%3Fr%20wdt%3AP41%20%3Fm%20%3B%20wdt%3AP3%20%3Fms%20.%20%3Fms%20wdt%3AP1%20%3Fds%20.%20%3Fms%20wdt%3AP2%20%3Fh%20.%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP5%20%3Fist%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP8%20%3Fseg%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP9%20%3Flink%20%7D%20%7D"
   },
   "harvard": {
    "nome": "Harvard Library: Houghton, Harvard-Yenching, Islamic Heritage Project (LibraryCloud, elenco raccolto dal browser; manifesti nrs.lib.harvard.edu)",
@@ -355,7 +355,7 @@
   "sbbor": {
    "nome": "Staatsbibliothek zu Berlin: manoscritti non europei (tibetani, mongoli, sanscriti, islamici, ebraici, cristiano-orientali, africani; oai.sbb.berlin)",
    "codici": 11,
-   "esito": "ok"
+   "esito": "errore: raccolta incompleta (444 pagine): riprenderà alla prossima esecuzione"
   },
   "nomfoundation": {
    "nome": "Vietnamese Nôm Preservation Foundation: Biblioteca nazionale del Vietnam e templi Thắng Nghiêm e Phổ Nhân (lib.nomfoundation.org; manifesti scritti dal catalogo)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11974,
+ "totale": 11975,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -17906,6 +17906,47 @@
    "immagini": null
   },
   {
+   "id": "bsb-bsb00162977",
+   "fonte": "bsb",
+   "biblioteca": "Bayerische Staatsbibliothek",
+   "citta": "München",
+   "segnatura": "Clm 17188",
+   "datazione": "14. Jahrhundert",
+   "secolo": [
+    14,
+    14
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Uberti tractatus de nomine Jhesu. De confessione \"Confessio circa penitentem taliter poterit se habere\". Epitome aliquot librorum Bibliae. Secreta secretorum Aristotelis ad Alexandrum \"Das ist die potschaft die Aristoteles sant Alexandro\". Rhetorica (de arte epistolandi), quam a. 1400 rector scolarum Scheftlarnensium scripsit. Diplomata quaedam Johannis abbatis Scheftlarnensis",
+   "autori": [
+    {
+     "id": "aristotele",
+     "autore": "Aristotele",
+     "latino": "Aristoteles",
+     "categoria": "classico-greco",
+     "opere": [
+      "Retorica"
+     ],
+     "corrispondenza": "titolo: «…um \"Das ist die potschaft die Aristoteles sant Alexandro\". Rhetorica (d…»"
+    },
+    {
+     "id": "bibbia",
+     "autore": "Bibbia",
+     "latino": "Biblia",
+     "categoria": "cristiano",
+     "opere": [],
+     "corrispondenza": "titolo: «…re\". Epitome aliquot librorum Bibliae. Secreta secretorum Aristotel…»"
+    }
+   ],
+   "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00162977/manifest",
+   "pagina": "https://www.digitale-sammlungen.de/view/bsb00162977",
+   "licenza": null,
+   "immagini": null
+  },
+  {
    "id": "bsb-bsb00148478",
    "fonte": "bsb",
    "biblioteca": "Bayerische Staatsbibliothek",
@@ -20386,7 +20427,7 @@
    "biblioteca": "Bayerische Staatsbibliothek",
    "citta": "München",
    "segnatura": "Clm 23613",
-   "datazione": "15. Jahrhundert",
+   "datazione": "Um 1470",
    "secolo": [
     15,
     15
