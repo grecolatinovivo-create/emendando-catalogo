@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-23T07:02:37.374Z",
- "totale": 637697,
+ "aggiornato": "2026-12-24T01:08:37.604Z",
+ "totale": 637722,
  "con_autori": 36831,
  "miniati": 10073,
  "musica": 21085,
- "manoscritti": 524829,
+ "manoscritti": 524854,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -41,7 +41,7 @@
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59000
+   "codici": 59004
   },
   "grc": {
    "nome": "greco",
@@ -129,7 +129,7 @@
   },
   "is": {
    "nome": "islandese e norreno",
-   "codici": 3443
+   "codici": 3463
   },
   "ca": {
    "nome": "catalano",
@@ -181,7 +181,7 @@
   },
   "da": {
    "nome": "danese",
-   "codici": 612
+   "codici": 613
   },
   "arc": {
    "nome": "aramaico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 519493
+   "codici": 519518
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -8116,7 +8116,7 @@
   },
   "tubinga": {
    "nome": "Universitätsbibliothek Tübingen, Tubinga (dati dal Handschriftenportal, handschriftenportal.de)",
-   "codici": 286,
+   "codici": 290,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 0,
@@ -8134,7 +8134,7 @@
     "he": 2,
     "fr": 1,
     "it": 2,
-    "?": 12
+    "?": 16
    },
    "esito": "ok",
    "prefissi": [
@@ -8952,7 +8952,7 @@
   },
   "handrit": {
    "nome": "handrit.is: Reykjavík e Copenaghen (descrizioni TEI da github.com/Handrit/Manuscripts; manifesti scritti dal catalogo)",
-   "codici": 3834,
+   "codici": 3855,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 9,
@@ -8965,9 +8965,9 @@
    "con_autori": 88,
    "lingue": {
     "xx": 28,
-    "da": 227,
+    "da": 228,
     "la": 293,
-    "is": 3080,
+    "is": 3100,
     "?": 252,
     "de": 29,
     "sv": 20,
@@ -10654,7 +10654,7 @@
   {
    "file": "indice/tubinga-0.json",
    "fonte": "tubinga",
-   "righe": 286
+   "righe": 290
   },
   {
    "file": "indice/darmstadt-0.json",
@@ -10789,7 +10789,7 @@
   {
    "file": "indice/handrit-0.json",
    "fonte": "handrit",
-   "righe": 3834
+   "righe": 3855
   },
   {
    "file": "indice/polona-0.json",
@@ -21402,7 +21402,7 @@
   4,
   8,
   22,
-  2167,
+  2175,
   1,
   1,
   4,
@@ -22635,7 +22635,7 @@
   61,
   958,
   4,
-  932,
+  945,
   3,
   60,
   1,
@@ -23026,7 +23026,7 @@
   1937,
   2678,
   20,
-  286,
+  290,
   1,
   299,
   2,
