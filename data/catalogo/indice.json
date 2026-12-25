@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-25T03:28:22.330Z",
- "totale": 649758,
- "con_autori": 36850,
+ "aggiornato": "2026-12-25T04:13:56.464Z",
+ "totale": 649776,
+ "con_autori": 36851,
  "miniati": 10864,
  "musica": 21085,
- "manoscritti": 536890,
+ "manoscritti": 536908,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106264
+   "codici": 106265
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59002
+   "codici": 59019
   },
   "grc": {
    "nome": "greco",
@@ -443,7 +443,7 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15263
+   "codici": 15264
   },
   "medievale": {
    "nome": "autori medievali",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531554
+   "codici": 531572
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -2624,7 +2624,7 @@
    "nome": "Lattanzio",
    "latino": "Lactantius",
    "categoria": "cristiano",
-   "codici": 145,
+   "codici": 146,
    "forme": [
     "Lactantii",
     "Lactance",
@@ -10211,7 +10211,7 @@
   },
   "nb": {
    "nome": "Nasjonalbiblioteket, Oslo: manoscritti, manoscritti musicali e carte geografiche (api.nb.no; manifesti IIIF della biblioteca)",
-   "codici": 16771,
+   "codici": 16788,
    "carte": 477,
    "carte_stampa": 3145,
    "miniati": 8,
@@ -10223,7 +10223,7 @@
    "edizioni_principi": 0,
    "con_autori": 99,
    "lingue": {
-    "?": 16396,
+    "?": 16413,
     "grc": 27,
     "de": 107,
     "la": 131,
@@ -10245,7 +10245,7 @@
   },
   "manuscripta": {
    "nome": "manuscripta.se: Kungliga biblioteket, Uppsala universitetsbibliotek e altre biblioteche svedesi (manifesti IIIF di manuscripta.se)",
-   "codici": 1633,
+   "codici": 1634,
    "carte": 1,
    "carte_stampa": 0,
    "miniati": 0,
@@ -10255,12 +10255,12 @@
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
-   "con_autori": 102,
+   "con_autori": 103,
    "lingue": {
     "grc": 126,
     "da": 39,
     "sv": 828,
-    "la": 403,
+    "la": 404,
     "de": 35,
     "fr": 25,
     "it": 3,
@@ -11056,12 +11056,12 @@
   {
    "file": "indice/nb-0.json",
    "fonte": "nb",
-   "righe": 16771
+   "righe": 16788
   },
   {
    "file": "indice/manuscripta-0.json",
    "fonte": "manuscripta",
-   "righe": 1633
+   "righe": 1634
   },
   {
    "file": "indice/bnl-0.json",
@@ -22195,7 +22195,7 @@
   82,
   3,
   40,
-  16771,
+  16788,
   67,
   1,
   1,
@@ -23062,7 +23062,7 @@
   958,
   4,
   945,
-  3,
+  4,
   60,
   1,
   1,
