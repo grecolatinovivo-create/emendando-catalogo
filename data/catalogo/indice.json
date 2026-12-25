@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-25T04:13:56.464Z",
- "totale": 649776,
+ "aggiornato": "2026-12-25T04:27:19.858Z",
+ "totale": 649777,
  "con_autori": 36851,
  "miniati": 10864,
  "musica": 21085,
- "manoscritti": 536908,
+ "manoscritti": 536909,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -41,7 +41,7 @@
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59019
+   "codici": 59020
   },
   "grc": {
    "nome": "greco",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531572
+   "codici": 531573
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9289,7 +9289,7 @@
   },
   "vlaustria": {
    "nome": "Universitätsbibliothek Graz e Universitätsbibliothek Salzburg (unipub.uni-graz.at, eplus.uni-salzburg.at; elenco dalle sitemap, manifesti IIIF delle biblioteche)",
-   "codici": 1365,
+   "codici": 1366,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 351,
@@ -9301,7 +9301,7 @@
    "edizioni_principi": 0,
    "con_autori": 208,
    "lingue": {
-    "?": 1150,
+    "?": 1151,
     "la": 184,
     "de": 89,
     "it": 2,
@@ -10921,7 +10921,7 @@
   {
    "file": "indice/vlaustria-0.json",
    "fonte": "vlaustria",
-   "righe": 1365
+   "righe": 1366
   },
   {
    "file": "indice/elte-0.json",
@@ -23451,7 +23451,7 @@
   2237,
   1937,
   2678,
-  20,
+  21,
   290,
   1,
   299,

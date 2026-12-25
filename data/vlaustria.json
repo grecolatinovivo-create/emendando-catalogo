@@ -1,4 +1,4 @@
-{"aggiornato":"2026-12-24T04:18:14.602Z","completato":"2026-12-10T04:24:07.992Z","elenco":"2026-12-10T04:24:07.968Z","totali":{"ubgraz":1370,"ubsbg":1767},"voci":{
+{"aggiornato":"2026-12-25T04:19:21.980Z","completato":"2026-12-25T04:19:21.980Z","elenco":"2026-12-25T04:19:20.348Z","totali":{"ubgraz":1370,"ubsbg":1768},"voci":{
 "ubgraz-2334620":{"c":"obvugrscript","s":"Graz, Universitätsbibliothek Ms 2039","t":"Catalogus Antiquus Bibliothecae Seccoviensis","d":"Seckau (?), 1. Hälfte des 18. Jahrhunderts","u":"221 Blatt 30 x 19 cm (Folio), Maße samt Einband","m":"Papier","n":451},
 "ubgraz-2534169":{"c":"obvugrscript","s":"Graz, Universitätsbibliothek Ms 0416","t":"Catalogus universalis alphabeticus librorum in bibliotheca monasterii St. Lamberti","d":"St. Lambrecht, 18. Jahrhundert","u":"476 Blatt 32 x 21 cm (Folio), Maße samt Einband","m":"Papier","n":965},
 "ubgraz-3240187":{"c":"obvugrscript","s":"Graz, Universitätsbibliothek Ms 0088","t":"Lectiones et homiliae ss. Patrum in matutinis de tempore. Pars aestiva","d":"Seckau (?), 1. Hälfte des 12. Jahrhunderts","u":"207 Blatt 39 x 28 cm (Folio), Maße samt Einband : Illustrationen (Federzeichnungen, einfarbig rot)","m":"Pergament, Papier (Spiegelblätter)","n":429},
@@ -1451,6 +1451,7 @@
 "ubsbg-10489110":{"c":"usbhandschriften","s":"UBS M I 397","t":"Nicolaus Cusanus","d":"Salzburg (?), 3. Viertel 15. Jahrhundert","u":"167 Blätter (21,1-21,3) x (14,3-14,4) cm","m":"Papier","n":1},
 "ubsbg-10489111":{"c":"usbhandschriften","s":"UBS M I 398","t":"Iohannes Geuss. Wolfgangus de Stein. Nicolaus de Dinkelsbühl. Cristannus de Huerben. Bernardus de Kraiburg","d":"Wien, 1442","u":"219 Blätter (21,6-21,9) x 14,5 cm","m":"Papier","n":1},
 "ubsbg-10489112":{"c":"usbhandschriften","s":"UBS M I 399","t":"Theologische Sammelhandschrift","d":"Wien (?), 1443","u":"377 Blätter (21,6-22,1) x 14,5 cm","m":"Papier","n":1},
+"ubsbg-10489115":{"c":"usbhandschriften","s":"UBS M I 451","t":"Chronica Hungarorum","d":"Ende 15. Jahrhundert","u":"55 Blätter, 33 Zeilen 23,7 x 17,2 cm","m":"Papier","n":111},
 "ubsbg-10489119":{"c":"usbhandschriften","s":"UBS M I 456","t":"Definitiones philosophicae. Ps. Seneca","d":"Wittenberg, Frankfurt a.M. ; Bayern/Österreich, 1543-1550","l":["Latein","Deutsch"],"u":"361 Blätter 15 x 9,6 cm","m":"Papier","n":1},
 "ubsbg-10489120":{"c":"usbhandschriften","s":"UBS M I 457","t":"De calendario correcto","d":"Salzburg (?), ca. 1584","u":"6 Blätter 15 x 10 cm","m":"Papier","n":1},
 "ubsbg-10489121":{"c":"usbhandschriften","s":"UBS M I 458","t":"Jacopo Sannazaro: De morte Christi dni ad mortales lamentatio","d":"Dole/Burgund (?), 4. Viertel 16. Jahrhundert","a":["Sannazaro, Jacopo [1456-1530]"],"u":"3 Blätter 16 x 10 cm","m":"Papier","n":1},
