@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-24T12:40:00.880Z",
- "totale": 649755,
+ "aggiornato": "2026-12-25T01:58:32.644Z",
+ "totale": 649758,
  "con_autori": 36850,
- "miniati": 10862,
+ "miniati": 10864,
  "musica": 21085,
- "manoscritti": 536887,
+ "manoscritti": 536890,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10545
+   "codici": 10548
   },
   "zh": {
    "nome": "cinese",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531551
+   "codici": 531554
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9278,7 +9278,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "ok",
+   "esito": "errore: HTTP 403",
    "prefissi": [
     "uva-"
    ],
@@ -9558,10 +9558,10 @@
   },
   "realbiblioteca": {
    "nome": "Real Biblioteca (Palacio Real, Madrid) e Real Biblioteca del Monasterio de El Escorial (rbdigital.realbiblioteca.es, Patrimonio Nacional)",
-   "codici": 2192,
+   "codici": 2195,
    "carte": 1,
    "carte_stampa": 0,
-   "miniati": 147,
+   "miniati": 149,
    "musica": 30,
    "papiri": 0,
    "epigrafi": 0,
@@ -9571,7 +9571,7 @@
    "con_autori": 235,
    "lingue": {
     "fr": 59,
-    "es": 1106,
+    "es": 1109,
     "it": 63,
     "la": 178,
     "en": 9,
@@ -10961,7 +10961,7 @@
   {
    "file": "indice/realbiblioteca-0.json",
    "fonte": "realbiblioteca",
-   "righe": 2192
+   "righe": 2195
   },
   {
    "file": "indice/ucm-0.json",
@@ -22651,7 +22651,7 @@
   6,
   1,
   8,
-  1279,
+  1282,
   913,
   26,
   1,
