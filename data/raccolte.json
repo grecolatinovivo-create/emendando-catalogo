@@ -1,8 +1,8 @@
 {
  "ambrosiana": {
-  "quando": "2026-12-25T02:51:39.684Z",
+  "quando": "2026-12-26T02:51:59.617Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T02:51:39.684Z"
+  "ultimo_ok": "2026-12-26T02:51:59.617Z"
  },
  "archive": {
   "quando": "2026-12-25T05:17:17.552Z",
@@ -40,9 +40,9 @@
   "ultimo_ok": "2026-12-25T04:49:47.890Z"
  },
  "bncf": {
-  "quando": "2026-12-25T02:51:39.684Z",
+  "quando": "2026-12-26T02:51:59.617Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T02:51:39.684Z"
+  "ultimo_ok": "2026-12-26T02:51:59.617Z"
  },
  "bnl": {
   "quando": "2026-12-25T04:08:04.025Z",
@@ -60,12 +60,12 @@
   "ultimo_ok": "2026-12-25T03:09:53.958Z"
  },
  "bub": {
-  "quando": "2026-12-25T02:51:39.684Z",
+  "quando": "2026-12-26T02:51:59.617Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T02:51:39.684Z"
+  "ultimo_ok": "2026-12-26T02:51:59.617Z"
  },
  "casanatense": {
-  "quando": "2026-12-25T02:51:39.684Z",
+  "quando": "2026-12-26T02:51:59.617Z",
   "esito": "errore: HTTP 403",
   "ultimo_ok": "2026-11-19T10:54:09.134Z"
  },
@@ -205,8 +205,8 @@
   "ultimo_ok": "2026-12-25T03:47:10.167Z"
  },
  "malatestiana": {
-  "quando": "2026-12-25T02:51:39.684Z",
-  "esito": "errore: schede lette in parte (mancano 61): riprenderà alla prossima esecuzione",
+  "quando": "2026-12-26T02:51:59.617Z",
+  "esito": "errore: schede lette in parte (mancano 60): riprenderà alla prossima esecuzione",
   "ultimo_ok": null
  },
  "manchester": {
@@ -230,9 +230,9 @@
   "ultimo_ok": "2026-12-26T02:07:29.070Z"
  },
  "montecassino": {
-  "quando": "2026-12-25T02:51:39.684Z",
+  "quando": "2026-12-26T02:51:59.617Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T02:51:39.684Z"
+  "ultimo_ok": "2026-12-26T02:51:59.617Z"
  },
  "musei": {
   "quando": "2026-12-25T04:34:04.515Z",
@@ -380,9 +380,9 @@
   "ultimo_ok": "2026-12-26T01:02:54.552Z"
  },
  "vallicelliana": {
-  "quando": "2026-12-25T02:51:39.684Z",
+  "quando": "2026-12-26T02:51:59.617Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T02:51:39.684Z"
+  "ultimo_ok": "2026-12-26T02:51:59.617Z"
  },
  "vaticana": {
   "quando": "2026-12-26T00:37:35.385Z",
