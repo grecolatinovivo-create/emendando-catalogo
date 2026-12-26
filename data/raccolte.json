@@ -130,9 +130,9 @@
   "ultimo_ok": "2026-12-26T03:11:54.048Z"
  },
  "getty": {
-  "quando": "2026-12-25T03:47:10.167Z",
+  "quando": "2026-12-26T03:47:10.421Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T03:47:10.167Z"
+  "ultimo_ok": "2026-12-26T03:47:10.421Z"
  },
  "giappone": {
   "quando": "2026-12-25T04:23:24.954Z",
@@ -145,9 +145,9 @@
   "ultimo_ok": "2026-12-26T01:02:54.552Z"
  },
  "harvard": {
-  "quando": "2026-12-25T03:47:10.167Z",
+  "quando": "2026-12-26T03:47:10.421Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T03:47:10.167Z"
+  "ultimo_ok": "2026-12-26T03:47:10.421Z"
  },
  "heidelberg": {
   "quando": "2026-12-26T03:11:54.048Z",
@@ -200,9 +200,9 @@
   "ultimo_ok": "2026-12-26T03:11:54.048Z"
  },
  "loc": {
-  "quando": "2026-12-25T03:47:10.167Z",
+  "quando": "2026-12-26T03:47:10.421Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-25T03:47:10.167Z"
+  "ultimo_ok": "2026-12-26T03:47:10.421Z"
  },
  "malatestiana": {
   "quando": "2026-12-26T02:51:59.617Z",
@@ -295,7 +295,7 @@
   "ultimo_ok": "2026-12-25T04:36:27.487Z"
  },
  "penn": {
-  "quando": "2026-12-25T03:47:10.167Z",
+  "quando": "2026-12-26T03:47:10.421Z",
   "esito": "errore: HTTP 406",
   "ultimo_ok": "2026-11-19T13:11:14.420Z"
  },
@@ -395,7 +395,7 @@
   "ultimo_ok": "2026-12-25T04:23:22.191Z"
  },
  "walters": {
-  "quando": "2026-12-25T03:47:10.167Z",
+  "quando": "2026-12-26T03:47:10.421Z",
   "esito": "sospesa: le immagini di thedigitalwalters.org non si caricano nemmeno dal browser (errore 522 del server del museo, 25 ottobre 2026)",
   "ultimo_ok": null
  },
