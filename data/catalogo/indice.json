@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-27T04:10:14.264Z",
- "totale": 649913,
+ "aggiornato": "2026-12-27T09:27:46.005Z",
+ "totale": 649919,
  "con_autori": 36851,
  "miniati": 10865,
  "musica": 21085,
- "manoscritti": 537045,
+ "manoscritti": 537051,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106266
+   "codici": 106272
   },
   "?": {
    "nome": "lingua non indicata",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531709
+   "codici": 531715
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -10588,7 +10588,7 @@
   },
   "vaticana": {
    "nome": "Biblioteca Apostolica Vaticana (digi.vatlib.it)",
-   "codici": 31030,
+   "codici": 31036,
    "carte": 2,
    "carte_stampa": 0,
    "miniati": 5,
@@ -10600,7 +10600,7 @@
    "edizioni_principi": 0,
    "con_autori": 1672,
    "lingue": {
-    "la": 21113,
+    "la": 21119,
     "it": 470,
     "?": 3893,
     "grc": 2983,
@@ -11131,7 +11131,7 @@
   {
    "file": "indice/vaticana-1.json",
    "fonte": "vaticana",
-   "righe": 11030
+   "righe": 11036
   }
  ],
  "biblioteche_tipo": [
@@ -20790,7 +20790,7 @@
   3,
   2,
   3,
-  31035,
+  31041,
   43,
   8,
   701,
