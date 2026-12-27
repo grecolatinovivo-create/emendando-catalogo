@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-27T03:28:40.981Z",
- "totale": 649779,
+ "aggiornato": "2026-12-27T04:10:14.264Z",
+ "totale": 649913,
  "con_autori": 36851,
  "miniati": 10865,
  "musica": 21085,
- "manoscritti": 536911,
+ "manoscritti": 537045,
  "papiri": 46179,
  "epigrafi": 51027,
  "stampe_antiche": 15662,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106265
+   "codici": 106266
   },
   "?": {
    "nome": "lingua non indicata",
@@ -77,7 +77,7 @@
   },
   "cu": {
    "nome": "slavo ecclesiastico",
-   "codici": 14199
+   "codici": 14332
   },
   "lo": {
    "nome": "lao",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531575
+   "codici": 531709
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -8603,7 +8603,7 @@
     "de": 1,
     "la": 1
    },
-   "esito": "ok",
+   "esito": "errore: terminated",
    "prefissi": [
     "loc-"
    ],
@@ -9958,7 +9958,7 @@
   },
   "libfond": {
    "nome": "Biblioteca Statale Russa (Reparto manoscritti) e Accademia Teologica di Mosca: copie digitali della Trinità-San Sergio (lib-fond.ru; manifesti scritti dal catalogo)",
-   "codici": 13379,
+   "codici": 13513,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 0,
@@ -9970,8 +9970,8 @@
    "edizioni_principi": 0,
    "con_autori": 143,
    "lingue": {
-    "cu": 12940,
-    "la": 202,
+    "cu": 13073,
+    "la": 203,
     "grc": 353,
     "ar": 26,
     "hy": 10,
@@ -11026,7 +11026,7 @@
   {
    "file": "indice/libfond-0.json",
    "fonte": "libfond",
-   "righe": 13379
+   "righe": 13513
   },
   {
    "file": "indice/archive-0.json",
@@ -20887,7 +20887,7 @@
   99,
   2408,
   210,
-  13379,
+  13513,
   907,
   17,
   708,
