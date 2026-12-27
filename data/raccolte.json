@@ -225,9 +225,9 @@
   "ultimo_ok": "2026-12-27T01:06:00.322Z"
  },
  "mdc": {
-  "quando": "2026-12-26T02:07:29.070Z",
+  "quando": "2026-12-27T01:51:41.113Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-26T02:07:29.070Z"
+  "ultimo_ok": "2026-12-27T01:51:41.113Z"
  },
  "montecassino": {
   "quando": "2026-12-26T02:51:59.617Z",
@@ -310,14 +310,14 @@
   "ultimo_ok": "2026-12-27T01:06:00.322Z"
  },
  "rah": {
-  "quando": "2026-12-26T02:07:29.070Z",
-  "esito": "errore: HTTP 500 https://bibliotecadigital.rah.es/es/oai/oai.do?verb=ListRecords&resumptionToken=1070f30e-3f67-4c53-95ad-53b2be3a1921",
-  "ultimo_ok": "2026-12-25T01:54:09.522Z"
+  "quando": "2026-12-27T01:51:41.113Z",
+  "esito": "ok",
+  "ultimo_ok": "2026-12-27T01:51:41.113Z"
  },
  "realbiblioteca": {
-  "quando": "2026-12-26T02:07:29.070Z",
+  "quando": "2026-12-27T01:51:41.113Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-26T02:07:29.070Z"
+  "ultimo_ok": "2026-12-27T01:51:41.113Z"
  },
  "romani": {
   "quando": "2026-12-26T04:47:35.833Z",
@@ -340,9 +340,9 @@
   "ultimo_ok": "2026-12-27T01:20:57.137Z"
  },
  "sevilla": {
-  "quando": "2026-12-26T02:07:29.070Z",
+  "quando": "2026-12-27T01:51:41.113Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-26T02:07:29.070Z"
+  "ultimo_ok": "2026-12-27T01:51:41.113Z"
  },
  "stampe": {
   "quando": "2026-12-26T04:28:48.551Z",
@@ -365,13 +365,13 @@
   "ultimo_ok": "2026-12-27T01:06:00.322Z"
  },
  "ub": {
-  "quando": "2026-12-26T02:07:29.070Z",
+  "quando": "2026-12-27T01:51:41.113Z",
   "esito": "ok",
-  "ultimo_ok": "2026-12-26T02:07:29.070Z"
+  "ultimo_ok": "2026-12-27T01:51:41.113Z"
  },
  "ucm": {
-  "quando": "2026-12-26T02:07:29.070Z",
-  "esito": "ok",
+  "quando": "2026-12-27T01:51:41.113Z",
+  "esito": "errore: fetch failed",
   "ultimo_ok": "2026-12-26T02:07:29.070Z"
  },
  "uva": {
