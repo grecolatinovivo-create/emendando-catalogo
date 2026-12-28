@@ -1,15 +1,15 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-28T03:30:25.544Z",
- "totale": 649919,
- "con_autori": 36851,
+ "aggiornato": "2026-12-28T05:14:55.800Z",
+ "totale": 649926,
+ "con_autori": 36854,
  "miniati": 10865,
  "musica": 21085,
  "manoscritti": 537051,
  "papiri": 46179,
  "epigrafi": 51027,
- "stampe_antiche": 15662,
- "incunaboli": 15590,
+ "stampe_antiche": 15669,
+ "incunaboli": 15597,
  "edizioni_principi": 172,
  "nota": "Catalogo aperto dei manoscritti digitalizzati (IIIF) delle biblioteche agganciate, di ogni lingua ed epoca. Le righe dell'indice seguono «campi»; «biblioteca» è la posizione in «biblioteche»; «lingue» sono codici (vedi «lingue»), dichiarati dalla fonte oppure dedotti da fondo, segnatura o titolo quando «lingua_dedotta» è 1; il pezzo delle voci complete di un codice è fnv1a(id) % pezzi_voci della sua fonte (data/catalogo/voci/<fonte>-<pezzo>.json); la fonte di un id si riconosce dal prefisso; «tipo» è «carta» per le carte geografiche manoscritte, «carta_stampa» per le carte a stampa (categorie a parte, conteggi in «tipi» e, per fonte, in «carte» e «carte_stampa») e vuoto per i codici; «miniato» è 1 per i codici con miniature, iniziali decorate, disegni o illustrazioni e «musica» è 1 per i codici musicali (notazione, libri di canto, polifonia, intavolature, partiture, teoria), riconosciuti dai metadati delle fonti (conteggi in «miniati» e «musica» e, per fonte, negli stessi campi); «tipo» è «incunabolo» per gli stampati fino al 1500 e «stampa» per le edizioni principi del Cinquecento (stampe antiche, dal 27 ottobre 2026: contano in «totale» e in «biblioteche_n»; «manoscritti» e «stampe_antiche» sono i totali separati); «tipo» è «papiro» per i papiri (dal 28 ottobre 2026: fonte «papiri», con i dati papirologici nella voce completa in «papiro», e i papiri di Heidelberg e della BSB; contano in «totale» e in «biblioteche_n», totale separato in «papiri» e, per fonte, nello stesso campo); «tipo» è «epigrafe» per le iscrizioni (dal 28 ottobre 2026: fonte «epigrafi», con i dati epigrafici nella voce completa in «epigrafe», compresa «licenza_metadati»; contano in «totale» e in «biblioteche_n», totale separato in «epigrafi» e, per fonte, nello stesso campo); «editio_princeps» è l'id dell'edizione principe dei classici greci e latini (elenco curato in «edizioni_principi_elenco», con le copie digitali trovate; conteggio delle voci in «edizioni_principi»); «biblioteche_tipo» (dal 28 ottobre 2026), parallelo a «biblioteche», dice se il luogo è una «biblioteca» o un «museo» (musei e luoghi di conservazione di epigrafi e oggetti) oppure «non_indicato» (voce unica che riunisce i luoghi vuoti o segnaposto), e «totali» conta biblioteche e musei veri («totali.biblioteche», «totali.musei») e le voci senza luogo («totali.senza_luogo»); «biblioteche_luogo» dà per ogni biblioteca l'id del suo luogo in «luoghi» (città con paese ISO, lat e lon, da data/luoghi.json) o null.",
  "campi": [
@@ -41,7 +41,7 @@
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59020
+   "codici": 59021
   },
   "grc": {
    "nome": "greco",
@@ -61,7 +61,7 @@
   },
   "de": {
    "nome": "tedesco",
-   "codici": 23539
+   "codici": 23545
   },
   "xx": {
    "nome": "altre lingue",
@@ -443,11 +443,11 @@
   },
   "cristiano": {
    "nome": "autori cristiani",
-   "codici": 15264
+   "codici": 15265
   },
   "medievale": {
    "nome": "autori medievali",
-   "codici": 9768
+   "codici": 9770
   }
  },
  "tipi": {
@@ -465,7 +465,7 @@
   },
   "incunabolo": {
    "nome": "incunaboli",
-   "codici": 15590
+   "codici": 15597
   },
   "stampa": {
    "nome": "edizioni principi del Cinquecento",
@@ -2569,7 +2569,7 @@
    "nome": "Bibbia",
    "latino": "Biblia",
    "categoria": "cristiano",
-   "codici": 6751,
+   "codici": 6752,
    "forme": [
     "Bibliae",
     "Biblia sacra",
@@ -3118,7 +3118,7 @@
    "nome": "Giovanni Boccaccio",
    "latino": "Iohannes Boccaccius",
    "categoria": "medievale",
-   "codici": 314,
+   "codici": 316,
    "forme": [
     "Johannes Boccaccius",
     "Boccaccio",
@@ -8455,7 +8455,7 @@
     "cu": 1,
     "lo": 1
    },
-   "esito": "errore: HTTP 406",
+   "esito": "errore: fetch failed",
    "prefissi": [
     "upenn-"
    ],
@@ -8603,7 +8603,7 @@
     "de": 1,
     "la": 1
    },
-   "esito": "errore: terminated",
+   "esito": "ok",
    "prefissi": [
     "loc-"
    ],
@@ -10340,22 +10340,22 @@
   },
   "stampe": {
    "nome": "Stampe antiche: incunaboli e edizioni principi dei classici (Bayerische Staatsbibliothek e biblioteche bavaresi, Heidelberg, Bodleian, Cambridge, Boston Public Library e National Library of Medicine su Internet Archive, Vaticana, Gallica dal browser)",
-   "codici": 15662,
+   "codici": 15669,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 8,
    "musica": 17,
    "papiri": 0,
    "epigrafi": 0,
-   "incunaboli": 15590,
+   "incunaboli": 15597,
    "stampe": 72,
    "edizioni_principi": 172,
-   "con_autori": 4906,
+   "con_autori": 4909,
    "lingue": {
     "grc": 178,
     "la": 6501,
-    "de": 825,
-    "?": 7100,
+    "de": 831,
+    "?": 7101,
     "it": 303,
     "es": 28,
     "fr": 726,
@@ -11076,7 +11076,7 @@
   {
    "file": "indice/stampe-0.json",
    "fonte": "stampe",
-   "righe": 15662
+   "righe": 15669
   },
   {
    "file": "indice/papiri-0.json",
@@ -20757,7 +20757,7 @@
   10,
   1,
   3,
-  38106,
+  38112,
   1,
   2962,
   6093,
@@ -23069,7 +23069,7 @@
   1,
   1,
   1,
-  1,
+  2,
   3,
   1,
   48,
