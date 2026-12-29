@@ -1,13 +1,13 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-29T03:33:49.960Z",
- "totale": 649926,
+ "aggiornato": "2026-12-29T04:28:40.098Z",
+ "totale": 650157,
  "con_autori": 36854,
  "miniati": 10865,
  "musica": 21085,
  "manoscritti": 537051,
  "papiri": 46179,
- "epigrafi": 51027,
+ "epigrafi": 51258,
  "stampe_antiche": 15669,
  "incunaboli": 15597,
  "edizioni_principi": 172,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106272
+   "codici": 106274
   },
   "?": {
    "nome": "lingua non indicata",
@@ -45,7 +45,7 @@
   },
   "grc": {
    "nome": "greco",
-   "codici": 38928
+   "codici": 39133
   },
   "ar": {
    "nome": "arabo",
@@ -109,7 +109,7 @@
   },
   "cop": {
    "nome": "copto",
-   "codici": 6707
+   "codici": 6730
   },
   "nod": {
    "nome": "thai settentrionale (lanna)",
@@ -141,7 +141,7 @@
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
-   "codici": 2414
+   "codici": 2415
   },
   "ko": {
    "nome": "coreano",
@@ -477,7 +477,7 @@
   },
   "epigrafe": {
    "nome": "epigrafi",
-   "codici": 51027
+   "codici": 51258
   }
  },
  "autori": {
@@ -4462,6 +4462,7 @@
   "Basel, Mus. Basler Papiermühle",
   "Basilica of Sant'Ambrogio",
   "Bath, Roman Baths Mus.",
+  "Baths of Diocletian",
   "Baulmes",
   "Bayerische Staatsbibliothek, Cambridge",
   "Bayerische Staatsbibliothek, München",
@@ -5255,7 +5256,6 @@
   "Innsbruck, Tiroler Landesmus. Ferdinandeum",
   "Innsbruck, Tiroler Landesmus. Ferdinandeum; S. Peter in Holz, Römermus. Teurnia (Kopie)",
   "Innsbruck, Universität",
-  "Inscriptiones Latinae Selectae",
   "Institut Bibliothèque Polonaise de Paris",
   "Iraqi Jewish Archive (U.S. National Archives and Records Administration), College Park (Stati Uniti), dalla comunità ebraica di Baghdad",
   "Irish Jesuit Archives, Dublino",
@@ -5565,7 +5565,7 @@
   "Lons-le-Saunier, Mus. d'Arch.",
   "Lorsch, Museumszentrum Lorsch",
   "Los Bañales, Museo Virtual, Uncastillo",
-  "Louvre Museum",
+  "Louvre",
   "Louvre, Cambridge",
   "Lucus Feroniae",
   "Lugdunum Musée et Théâtres",
@@ -5768,7 +5768,6 @@
   "Museo archeologico",
   "Museo archeologico al teatro romano",
   "Museo archeologico del territorio di Suasa",
-  "Museo archeologico nazionale di Parma",
   "Museo Arqueológico de Córdoba",
   "Museo centrale della prefettura di Chiba, documenti di Inaba Mokusai (千葉県立中央博物館 上総道学・稲葉黙斎資料)",
   "Museo Civico Archeologico",
@@ -8455,7 +8454,7 @@
     "cu": 1,
     "lo": 1
    },
-   "esito": "errore: fetch failed",
+   "esito": "errore: HTTP 406",
    "prefissi": [
     "upenn-"
    ],
@@ -10420,29 +10419,29 @@
   },
   "epigrafi": {
    "nome": "Epigrafi: Epigraphic Database Heidelberg (foto IIIF di heidICON), The Metropolitan Museum of Art e Wikidata con Wikimedia Commons",
-   "codici": 14093,
+   "codici": 14324,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 0,
    "musica": 0,
    "papiri": 0,
-   "epigrafi": 14093,
+   "epigrafi": 14324,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
    "con_autori": 0,
    "lingue": {
-    "la": 12340,
+    "la": 12342,
     "xx": 38,
     "sa": 1,
-    "grc": 409,
+    "grc": 614,
     "?": 1007,
     "syr": 1,
     "sux": 2,
-    "cop": 71,
+    "cop": 94,
     "elx": 4,
     "peo": 5,
-    "egy": 265,
+    "egy": 266,
     "akk": 6,
     "he": 9,
     "phn": 5,
@@ -11096,7 +11095,7 @@
   {
    "file": "indice/epigrafi-0.json",
    "fonte": "epigrafi",
-   "righe": 14093
+   "righe": 14324
   },
   {
    "file": "indice/musei-0.json",
@@ -11365,6 +11364,7 @@
   "museo",
   "museo",
   "museo",
+  "museo",
   "biblioteca",
   "biblioteca",
   "museo",
@@ -12152,7 +12152,6 @@
   "museo",
   "museo",
   "biblioteca",
-  "museo",
   "museo",
   "museo",
   "museo",
@@ -12667,7 +12666,6 @@
   "biblioteca",
   "museo",
   "biblioteca",
-  "museo",
   "museo",
   "museo",
   "museo",
@@ -14286,8 +14284,8 @@
  ],
  "totali": {
   "biblioteche": 1468,
-  "musei": 1679,
-  "senza_luogo": 1947
+  "musei": 1678,
+  "senza_luogo": 1948
  },
  "luoghi": {
   "aarau": {
@@ -17606,6 +17604,7 @@
   null,
   null,
   null,
+  null,
   "cambridge",
   "monaco-di-baviera",
   null,
@@ -18398,7 +18397,6 @@
   "innsbruck",
   "innsbruck",
   "innsbruck",
-  null,
   "parigi",
   null,
   "dublino",
@@ -18908,7 +18906,6 @@
   "parigi",
   null,
   "jurevec",
-  null,
   null,
   null,
   null,
@@ -20756,6 +20753,7 @@
   1,
   10,
   1,
+  1,
   3,
   38112,
   1,
@@ -20777,7 +20775,7 @@
   4,
   1,
   1,
-  93,
+  322,
   1,
   3,
   8,
@@ -21023,7 +21021,7 @@
   19,
   7,
   1955,
-  12,
+  13,
   3,
   4,
   1,
@@ -21195,8 +21193,8 @@
   244,
   18,
   9,
-  8,
   13,
+  17,
   1,
   29,
   3,
@@ -21548,7 +21546,6 @@
   1,
   1,
   4,
-  1,
   29,
   49,
   12,
@@ -21653,7 +21650,7 @@
   2,
   1,
   1,
-  15,
+  9,
   16,
   57,
   29,
@@ -21861,12 +21858,12 @@
   1,
   11,
   1,
-  5,
+  6,
   4,
   9,
   1,
   5,
-  1947,
+  1948,
   1,
   1,
   2,
@@ -22062,7 +22059,6 @@
   1,
   2,
   1,
-  5,
   117,
   4,
   3,
@@ -23153,7 +23149,7 @@
   1,
   383,
   7,
-  1091,
+  1092,
   6,
   1,
   9,
