@@ -1,13 +1,13 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-29T04:28:40.098Z",
- "totale": 650157,
+ "aggiornato": "2026-12-29T05:13:43.132Z",
+ "totale": 650181,
  "con_autori": 36854,
  "miniati": 10865,
  "musica": 21085,
  "manoscritti": 537051,
  "papiri": 46179,
- "epigrafi": 51258,
+ "epigrafi": 51282,
  "stampe_antiche": 15669,
  "incunaboli": 15597,
  "edizioni_principi": 172,
@@ -37,11 +37,11 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106274
+   "codici": 106275
   },
   "?": {
    "nome": "lingua non indicata",
-   "codici": 59021
+   "codici": 59024
   },
   "grc": {
    "nome": "greco",
@@ -141,7 +141,7 @@
   },
   "egy": {
    "nome": "egiziano antico (geroglifico, ieratico, demotico)",
-   "codici": 2415
+   "codici": 2417
   },
   "ko": {
    "nome": "coreano",
@@ -173,7 +173,7 @@
   },
   "akk": {
    "nome": "accadico",
-   "codici": 825
+   "codici": 843
   },
   "hy": {
    "nome": "armeno",
@@ -477,7 +477,7 @@
   },
   "epigrafe": {
    "nome": "epigrafi",
-   "codici": 51258
+   "codici": 51282
   }
  },
  "autori": {
@@ -10462,23 +10462,23 @@
   },
   "musei": {
    "nome": "Musei: oggetti scritti del Museo Egizio di Torino (immagini CC0) e modelli 3D di oggetti scritti su Sketchfab",
-   "codici": 2256,
+   "codici": 2280,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 0,
    "musica": 0,
    "papiri": 248,
-   "epigrafi": 2006,
+   "epigrafi": 2030,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
    "con_autori": 3,
    "lingue": {
-    "?": 190,
-    "la": 56,
+    "?": 193,
+    "la": 57,
     "grc": 81,
-    "akk": 807,
-    "egy": 1093,
+    "akk": 825,
+    "egy": 1095,
     "arc": 8,
     "phn": 2,
     "xib": 5,
@@ -11100,7 +11100,7 @@
   {
    "file": "indice/musei-0.json",
    "fonte": "musei",
-   "righe": 2256
+   "righe": 2280
   },
   {
    "file": "indice/giappone-0.json",
@@ -21423,7 +21423,7 @@
   2,
   5,
   6,
-  97,
+  98,
   6,
   1,
   1,
@@ -21489,7 +21489,7 @@
   14,
   2,
   2,
-  798,
+  816,
   1,
   2,
   8,
@@ -21789,7 +21789,7 @@
   4,
   36,
   4,
-  8,
+  9,
   22,
   2175,
   1,
@@ -22091,7 +22091,7 @@
   1,
   1,
   81,
-  1059,
+  1060,
   1,
   339,
   313,
@@ -23145,7 +23145,7 @@
   27,
   1,
   31,
-  38,
+  39,
   1,
   383,
   7,
@@ -23464,7 +23464,7 @@
   3,
   4,
   1,
-  9,
+  11,
   181,
   1230,
   232,
