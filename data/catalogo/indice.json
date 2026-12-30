@@ -1,13 +1,13 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-30T12:15:56.533Z",
- "totale": 650207,
+ "aggiornato": "2026-12-30T13:43:00.975Z",
+ "totale": 650208,
  "con_autori": 36854,
  "miniati": 10865,
  "musica": 21085,
  "manoscritti": 537051,
  "papiri": 46179,
- "epigrafi": 51308,
+ "epigrafi": 51309,
  "stampe_antiche": 15669,
  "incunaboli": 15597,
  "edizioni_principi": 172,
@@ -37,7 +37,7 @@
   },
   "la": {
    "nome": "latino",
-   "codici": 106301
+   "codici": 106302
   },
   "?": {
    "nome": "lingua non indicata",
@@ -477,7 +477,7 @@
   },
   "epigrafe": {
    "nome": "epigrafi",
-   "codici": 51308
+   "codici": 51309
   }
  },
  "autori": {
@@ -10531,19 +10531,19 @@
   },
   "romani": {
    "nome": "Instrumentum romano: oggetti scritti del Portable Antiquities Scheme (British Museum; foto e schede CC BY-SA da Wikimedia Commons) e tavolette di Vindolanda (foto di Wikimedia Commons, testi di RIB online CC BY 4.0)",
-   "codici": 4857,
+   "codici": 4858,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 0,
    "musica": 0,
    "papiri": 0,
-   "epigrafi": 4857,
+   "epigrafi": 4858,
    "incunaboli": 0,
    "stampe": 0,
    "edizioni_principi": 0,
    "con_autori": 0,
    "lingue": {
-    "la": 4773,
+    "la": 4774,
     "?": 84
    },
    "esito": "ok",
@@ -11116,7 +11116,7 @@
   {
    "file": "indice/romani-0.json",
    "fonte": "romani",
-   "righe": 4857
+   "righe": 4858
   },
   {
    "file": "indice/epibrowser-0.json",
@@ -22560,7 +22560,7 @@
   60,
   162,
   3,
-  82,
+  83,
   1,
   40,
   31,
