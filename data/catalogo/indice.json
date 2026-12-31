@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-31T04:26:11.823Z",
- "totale": 650253,
+ "aggiornato": "2026-12-31T04:50:36.709Z",
+ "totale": 650251,
  "con_autori": 36865,
  "miniati": 10865,
  "musica": 21085,
- "manoscritti": 537095,
+ "manoscritti": 537093,
  "papiri": 46179,
  "epigrafi": 51310,
  "stampe_antiche": 15669,
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35054
+   "codici": 35052
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531759
+   "codici": 531757
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -8646,7 +8646,7 @@
   },
   "wellcome": {
    "nome": "Wellcome Collection, Londra (api.wellcomecollection.org)",
-   "codici": 1619,
+   "codici": 1617,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 126,
@@ -8662,7 +8662,7 @@
     "es": 9,
     "gn": 1,
     "?": 357,
-    "ar": 195,
+    "ar": 193,
     "fa": 10,
     "pi": 1,
     "zh": 3,
@@ -10806,7 +10806,7 @@
   {
    "file": "indice/wellcome-0.json",
    "fonte": "wellcome",
-   "righe": 1619
+   "righe": 1617
   },
   {
    "file": "indice/bl-0.json",
@@ -23575,7 +23575,7 @@
   1,
   3,
   2,
-  1619,
+  1617,
   12,
   1,
   1,
