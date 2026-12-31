@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-31T04:50:36.709Z",
- "totale": 650251,
+ "aggiornato": "2026-12-31T06:25:46.717Z",
+ "totale": 650658,
  "con_autori": 36865,
  "miniati": 10865,
  "musica": 21085,
- "manoscritti": 537093,
+ "manoscritti": 537500,
  "papiri": 46179,
  "epigrafi": 51310,
  "stampe_antiche": 15669,
@@ -49,7 +49,7 @@
   },
   "ar": {
    "nome": "arabo",
-   "codici": 35052
+   "codici": 35053
   },
   "ojp": {
    "nome": "giapponese antico",
@@ -65,7 +65,7 @@
   },
   "xx": {
    "nome": "altre lingue",
-   "codici": 21585
+   "codici": 21991
   },
   "he": {
    "nome": "ebraico",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 531757
+   "codici": 532164
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -7646,7 +7646,7 @@
     "pi": 1,
     "syr": 7
    },
-   "esito": "errore: fetch failed",
+   "esito": "ok",
    "prefissi": [
     "bod-"
    ],
@@ -9011,7 +9011,7 @@
     "ko": 30,
     "?": 4
    },
-   "esito": "ok",
+   "esito": "errore: raccolta incompleta (75000 record letti su 116313): riprenderà alla prossima esecuzione",
    "prefissi": [
     "ndl-"
    ],
@@ -9988,7 +9988,7 @@
   },
   "archive": {
    "nome": "Internet Archive (archive.org): manoscritti pubblicati da biblioteche di tutto il mondo (McGill, Columbia, BULAC, Sainte-Geneviève, Joppi di Udine, Starr di Berkeley, John Carter Brown Library, Newberry Library, Fragile Palm Leaves Foundation, biblioteche indiane e altre)",
-   "codici": 17203,
+   "codici": 17610,
    "carte": 70,
    "carte_stampa": 0,
    "miniati": 187,
@@ -10002,7 +10002,7 @@
    "lingue": {
     "tr": 249,
     "it": 1283,
-    "xx": 9484,
+    "xx": 9890,
     "la": 163,
     "grc": 10,
     "fr": 330,
@@ -10017,7 +10017,7 @@
     "hu": 1,
     "ja": 93,
     "nl": 3,
-    "ar": 662,
+    "ar": 663,
     "syr": 17,
     "fa": 487,
     "ru": 1,
@@ -10042,7 +10042,7 @@
    "prefissi": [
     "ia-"
    ],
-   "pezzi_voci": 22,
+   "pezzi_voci": 23,
    "indice": [
     "indice/archive-0.json"
    ]
@@ -11031,7 +11031,7 @@
   {
    "file": "indice/archive-0.json",
    "fonte": "archive",
-   "righe": 17203
+   "righe": 17610
   },
   {
    "file": "indice/crossasia-0.json",
@@ -20967,7 +20967,7 @@
   1,
   15,
   6,
-  797,
+  798,
   18,
   1,
   1,
@@ -21376,7 +21376,7 @@
   1,
   1,
   2,
-  8246,
+  8652,
   1,
   1,
   1,
