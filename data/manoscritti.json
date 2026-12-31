@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T09:01:32.111Z",
+ "aggiornato": "2026-12-31T04:20:48.535Z",
  "nota": "Formato 1, per compatibilità: solo i codici con autori classici. Il catalogo completo è in data/catalogo/ (indice.json).",
  "fonti": {
   "heidelberg": {
@@ -14,18 +14,18 @@
   },
   "bsb": {
    "nome": "Bayerische Staatsbibliothek (digitale-sammlungen.de)",
-   "codici": 941,
+   "codici": 943,
    "esito": "ok"
   },
   "berlino": {
    "nome": "Staatsbibliothek zu Berlin (digital.staatsbibliothek-berlin.de)",
-   "codici": 138,
+   "codici": 141,
    "esito": "ok"
   },
   "bodleian": {
    "nome": "Bodleian Libraries, Oxford (digital.bodleian.ox.ac.uk)",
    "codici": 478,
-   "esito": "ok"
+   "esito": "errore: fetch failed"
   },
   "gallica": {
    "nome": "Bibliothèque nationale de France (gallica.bnf.fr)",
@@ -80,7 +80,7 @@
   "leiden": {
    "nome": "Universiteitsbibliotheek Leiden (digitalcollections.universiteitleiden.nl)",
    "codici": 510,
-   "esito": "ok"
+   "esito": "errore: raccolta incompleta (ubl_manuscripts, pagina 183): riprenderà alla prossima esecuzione"
   },
   "bamberga": {
    "nome": "Staatsbibliothek Bamberg, Bamberga (dati dal Handschriftenportal, handschriftenportal.de)",
@@ -135,7 +135,7 @@
   "ds": {
    "nome": "Digital Scriptorium: istituzioni statunitensi (search.digital-scriptorium.org)",
    "codici": 189,
-   "esito": "errore: HTTP 502 https://catalog.digital-scriptorium.org/query/sparql?query=PREFIX%20wdt%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fqualifier%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0ASELECT%20%3Fds%20%3Fm%20%3Fist%20%3Fseg%20%3Flink%20WHERE%20%7B%20%3Fr%20wdt%3AP41%20%3Fm%20%3B%20wdt%3AP3%20%3Fms%20.%20%3Fms%20wdt%3AP1%20%3Fds%20.%20%3Fms%20wdt%3AP2%20%3Fh%20.%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP5%20%3Fist%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP8%20%3Fseg%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP9%20%3Flink%20%7D%20%7D"
+   "esito": "errore: HTTP 500 https://search.digital-scriptorium.org/catalog.json?f%5Bimages_facet%5D%5B%5D=Yes&per_page=100&page=124"
   },
   "harvard": {
    "nome": "Harvard Library: Houghton, Harvard-Yenching, Islamic Heritage Project (LibraryCloud, elenco raccolto dal browser; manifesti nrs.lib.harvard.edu)",
@@ -170,7 +170,7 @@
   "manchester": {
    "nome": "John Rylands Research Institute and Library, Manchester (digitalcollections.manchester.ac.uk)",
    "codici": 8,
-   "esito": "ok"
+   "esito": "errore: fetch failed"
   },
   "cudl": {
    "nome": "Cambridge Digital Library: University Library e college (cudl.lib.cam.ac.uk)",
@@ -225,7 +225,7 @@
   "uva": {
    "nome": "Allard Pierson, Universiteit van Amsterdam (uvaerfgoed.nl)",
    "codici": 3,
-   "esito": "ok"
+   "esito": "errore: HTTP 403"
   },
   "vlaustria": {
    "nome": "Universitätsbibliothek Graz e Universitätsbibliothek Salzburg (unipub.uni-graz.at, eplus.uni-salzburg.at; elenco dalle sitemap, manifesti IIIF delle biblioteche)",
@@ -265,7 +265,7 @@
   "auc": {
    "nome": "American University in Cairo, Rare Books and Special Collections Library (digitalcollections.aucegypt.edu)",
    "codici": 1,
-   "esito": "errore: fetch failed"
+   "esito": "ok"
   },
   "realbiblioteca": {
    "nome": "Real Biblioteca (Palacio Real, Madrid) e Real Biblioteca del Monasterio de El Escorial (rbdigital.realbiblioteca.es, Patrimonio Nacional)",
@@ -305,7 +305,7 @@
   "rousanou": {
    "nome": "Monastero di Rousanou, Meteore (copie digitali della Biblioteca di Kalambaka, opac.kalambakalibrary.org; elenco da searchculture.gr)",
    "codici": 1,
-   "esito": "ok"
+   "esito": "errore: HTTP 523 https://opac.kalambakalibrary.org/iguana/iiif/3_28/manifest"
   },
   "northwestern": {
    "nome": "Northwestern University Libraries, Herskovits Library of African Studies, Evanston: manoscritti arabi e in ajami dell'Africa occidentale (api.dc.library.northwestern.edu)",
@@ -315,7 +315,7 @@
   "nli": {
    "nome": "National Library of Israel, Gerusalemme: manoscritti di Ktiv (elenco da Europeana; manifesti iiif.nli.org.il)",
    "codici": 1,
-   "esito": "errore: manifesti letti in parte (mancano 6886): riprenderà alla prossima esecuzione"
+   "esito": "ok"
   },
   "getty": {
    "nome": "J. Paul Getty Museum, Los Angeles: manoscritti (data.getty.edu; manifesti media.getty.edu)",
@@ -355,7 +355,7 @@
   "sbbor": {
    "nome": "Staatsbibliothek zu Berlin: manoscritti non europei (tibetani, mongoli, sanscriti, islamici, ebraici, cristiano-orientali, africani; oai.sbb.berlin)",
    "codici": 11,
-   "esito": "errore: raccolta incompleta (444 pagine): riprenderà alla prossima esecuzione"
+   "esito": "ok"
   },
   "nomfoundation": {
    "nome": "Vietnamese Nôm Preservation Foundation: Biblioteca nazionale del Vietnam e templi Thắng Nghiêm e Phổ Nhân (lib.nomfoundation.org; manifesti scritti dal catalogo)",
@@ -423,7 +423,7 @@
    "esito": "ok"
   }
  },
- "totale": 11976,
+ "totale": 11981,
  "manoscritti": [
   {
    "id": "nijl-100319217",
@@ -12868,6 +12868,80 @@
    ],
    "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00164230/manifest",
    "pagina": "https://www.digitale-sammlungen.de/view/bsb00164230",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "bsb-bsb00164279",
+   "fonte": "bsb",
+   "biblioteca": "Bayerische Staatsbibliothek",
+   "citta": "München",
+   "segnatura": "Clm 5030",
+   "datazione": "15. Jahrhundert",
+   "secolo": [
+    15,
+    15
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Bernhardi scala claustralium [u.a.]",
+   "autori": [
+    {
+     "id": "boezio",
+     "autore": "Boezio",
+     "latino": "Boethius",
+     "categoria": "classico-latino",
+     "opere": [
+      "De consolatione philosophiae"
+     ],
+     "corrispondenza": "descrizione: «…Fragmente aus dem 5. Buch von Boethius Trost der Philosophie auf Per…»"
+    }
+   ],
+   "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00164279/manifest",
+   "pagina": "https://www.digitale-sammlungen.de/view/bsb00164279",
+   "licenza": null,
+   "immagini": null
+  },
+  {
+   "id": "bsb-bsb00164280",
+   "fonte": "bsb",
+   "biblioteca": "Bayerische Staatsbibliothek",
+   "citta": "München",
+   "segnatura": "Clm 5031",
+   "datazione": "15. Jahrhundert",
+   "secolo": [
+    15,
+    15
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Alanus de maximis theologicae. Fol. 118 Idem de arte praedicandi. Fol. 230 Augustini speculum mortis",
+   "autori": [
+    {
+     "id": "boezio",
+     "autore": "Boezio",
+     "latino": "Boethius",
+     "categoria": "classico-latino",
+     "opere": [
+      "De consolatione philosophiae"
+     ],
+     "corrispondenza": "descrizione: «…des 12./13. Jahrhunderts aus Boethius Trost der Philosophie ; Kurza…»"
+    },
+    {
+     "id": "agostino",
+     "autore": "Agostino",
+     "latino": "Augustinus",
+     "categoria": "cristiano",
+     "opere": [],
+     "corrispondenza": "titolo: «…de arte praedicandi. Fol. 230 Augustini speculum mortis»"
+    }
+   ],
+   "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00164280/manifest",
+   "pagina": "https://www.digitale-sammlungen.de/view/bsb00164280",
    "licenza": null,
    "immagini": null
   },
@@ -375987,6 +376061,39 @@
    "immagini": null
   },
   {
+   "id": "sbb-PPN1010342312",
+   "fonte": "berlino",
+   "biblioteca": "Staatsbibliothek zu Berlin",
+   "citta": "Berlin",
+   "segnatura": "Ms. lat. fol. 753",
+   "datazione": "1400",
+   "secolo": [
+    14,
+    14
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Almagestum",
+   "autori": [
+    {
+     "id": "tolomeo",
+     "autore": "Tolomeo",
+     "latino": "Ptolemaeus",
+     "categoria": "classico-greco",
+     "opere": [
+      "Almagesto"
+     ],
+     "corrispondenza": "titolo: «Almagestum»"
+    }
+   ],
+   "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1010342312/manifest",
+   "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1010342312",
+   "licenza": "Public Domain Mark 1.0",
+   "immagini": null
+  },
+  {
    "id": "sbb-PPN768030854",
    "fonte": "berlino",
    "biblioteca": "Staatsbibliothek zu Berlin",
@@ -376320,6 +376427,45 @@
    "immagini": null
   },
   {
+   "id": "sbb-PPN872416313",
+   "fonte": "berlino",
+   "biblioteca": "Staatsbibliothek zu Berlin",
+   "citta": "Berlin",
+   "segnatura": "Ms. lat. qu. 510",
+   "datazione": "1200",
+   "secolo": [
+    12,
+    12
+   ],
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "Euclides - Jordanus Nemorarius - Gerardus Bruxellensis - Archimedes - Johannes de Tinemue - Theodosius Bithynius - Geber - Alfraganus et alia",
+   "autori": [
+    {
+     "id": "euclide",
+     "autore": "Euclide",
+     "latino": "Euclides",
+     "categoria": "classico-greco",
+     "opere": [],
+     "corrispondenza": "autore: «Euclides ; Iordanus < Nemorarius> ; Ar…»"
+    },
+    {
+     "id": "archimede",
+     "autore": "Archimede",
+     "latino": "Archimedes",
+     "categoria": "classico-greco",
+     "opere": [],
+     "corrispondenza": "autore: «…es ; Iordanus < Nemorarius> ; Archimedes ; Johannes < de Tinemue> ; Th…»"
+    }
+   ],
+   "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN872416313/manifest",
+   "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN872416313",
+   "licenza": "Public Domain Mark 1.0",
+   "immagini": null
+  },
+  {
    "id": "sbb-PPN689602758",
    "fonte": "berlino",
    "biblioteca": "Staatsbibliothek zu Berlin",
@@ -376439,6 +376585,36 @@
    ],
    "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN768028965/manifest",
    "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN768028965",
+   "licenza": "Public Domain Mark 1.0",
+   "immagini": null
+  },
+  {
+   "id": "sbb-PPN78156137X",
+   "fonte": "berlino",
+   "biblioteca": "Staatsbibliothek zu Berlin",
+   "citta": "Berlin",
+   "segnatura": "Ms. lat. qu. 735",
+   "datazione": null,
+   "secolo": null,
+   "lingue": [
+    "la"
+   ],
+   "lingua_dedotta": false,
+   "titolo": "De architectura libri decem",
+   "autori": [
+    {
+     "id": "vitruvio",
+     "autore": "Vitruvio",
+     "latino": "Vitruvius",
+     "categoria": "classico-latino",
+     "opere": [
+      "De architectura"
+     ],
+     "corrispondenza": "titolo: «De architectura libri decem»"
+    }
+   ],
+   "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN78156137X/manifest",
+   "pagina": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN78156137X",
    "licenza": "Public Domain Mark 1.0",
    "immagini": null
   },
