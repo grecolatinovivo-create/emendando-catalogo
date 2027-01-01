@@ -1,11 +1,11 @@
 {
  "versione": 2,
- "aggiornato": "2026-12-31T06:43:08.255Z",
- "totale": 650658,
+ "aggiornato": "2027-01-01T02:02:27.247Z",
+ "totale": 650659,
  "con_autori": 36865,
  "miniati": 10865,
  "musica": 21085,
- "manoscritti": 537500,
+ "manoscritti": 537501,
  "papiri": 46179,
  "epigrafi": 51310,
  "stampe_antiche": 15669,
@@ -89,7 +89,7 @@
   },
   "es": {
    "nome": "spagnolo",
-   "codici": 10548
+   "codici": 10549
   },
   "zh": {
    "nome": "cinese",
@@ -453,7 +453,7 @@
  "tipi": {
   "codice": {
    "nome": "codici",
-   "codici": 532164
+   "codici": 532165
   },
   "carta": {
    "nome": "carte manoscritte",
@@ -9278,7 +9278,7 @@
     "fr": 3,
     "it": 1
    },
-   "esito": "errore: HTTP 403",
+   "esito": "ok",
    "prefissi": [
     "uva-"
    ],
@@ -9636,7 +9636,7 @@
   },
   "sevilla": {
    "nome": "Biblioteca de la Universidad de Sevilla (copie digitali su Internet Archive)",
-   "codici": 1165,
+   "codici": 1166,
    "carte": 0,
    "carte_stampa": 0,
    "miniati": 15,
@@ -9648,7 +9648,7 @@
    "edizioni_principi": 0,
    "con_autori": 79,
    "lingue": {
-    "es": 766,
+    "es": 767,
     "la": 364,
     "it": 3,
     "fr": 4,
@@ -10971,7 +10971,7 @@
   {
    "file": "indice/sevilla-0.json",
    "fonte": "sevilla",
-   "righe": 1165
+   "righe": 1166
   },
   {
    "file": "indice/rah-0.json",
@@ -20833,7 +20833,7 @@
   245,
   69,
   2037,
-  1165,
+  1166,
   290,
   2,
   17,
