@@ -20,14 +20,14 @@
   "ultimo_ok": "2026-12-22T05:15:28.936Z"
  },
  "bamberga": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "berlino": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "bl": {
   "quando": "2027-01-01T04:37:35.364Z",
@@ -55,9 +55,9 @@
   "ultimo_ok": "2027-01-01T04:27:52.208Z"
  },
  "bsb": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "bub": {
   "quando": "2027-01-02T02:51:51.527Z",
@@ -75,9 +75,9 @@
   "ultimo_ok": "2027-01-01T04:37:35.364Z"
  },
  "colonia": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "crossasia": {
   "quando": "2027-01-02T01:20:43.943Z",
@@ -100,14 +100,14 @@
   "ultimo_ok": "2027-01-02T01:00:47.951Z"
  },
  "ds": {
-  "quando": "2027-01-01T03:24:18.664Z",
-  "esito": "errore: fetch failed",
+  "quando": "2027-01-02T03:16:41.492Z",
+  "esito": "errore: HTTP 502 https://catalog.digital-scriptorium.org/query/sparql?query=PREFIX%20wdt%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20p%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2F%3E%0APREFIX%20ps%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fstatement%2F%3E%0APREFIX%20pq%3A%20%3Chttps%3A%2F%2Fcatalog.digital-scriptorium.org%2Fprop%2Fqualifier%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0ASELECT%20%3Fds%20%3Fm%20%3Fist%20%3Fseg%20%3Flink%20WHERE%20%7B%20%3Fr%20wdt%3AP41%20%3Fm%20%3B%20wdt%3AP3%20%3Fms%20.%20%3Fms%20wdt%3AP1%20%3Fds%20.%20%3Fms%20wdt%3AP2%20%3Fh%20.%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP5%20%3Fist%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP8%20%3Fseg%20%7D%20OPTIONAL%20%7B%20%3Fh%20wdt%3AP9%20%3Flink%20%7D%20%7D",
   "ultimo_ok": "2026-12-23T03:15:31.201Z"
  },
  "ecodices": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "elte": {
   "quando": "2027-01-01T04:23:15.956Z",
@@ -125,9 +125,9 @@
   "ultimo_ok": "2027-01-02T01:00:47.951Z"
  },
  "gallica": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "getty": {
   "quando": "2027-01-01T03:46:42.580Z",
@@ -150,9 +150,9 @@
   "ultimo_ok": "2027-01-01T03:46:42.580Z"
  },
  "heidelberg": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "ija": {
   "quando": "2027-01-01T04:56:11.112Z",
@@ -165,7 +165,7 @@
   "ultimo_ok": "2027-01-01T04:37:35.364Z"
  },
  "karlsruhe": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "sospesa: digital.blb-karlsruhe.de risponde 403",
   "ultimo_ok": "2026-10-24T19:49:16.763Z"
  },
@@ -180,14 +180,14 @@
   "ultimo_ok": "2027-01-01T05:47:05.545Z"
  },
  "laurenziana": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "errore: plutei: HTTP 403",
   "ultimo_ok": "2026-11-24T13:11:54.059Z"
  },
  "leiden": {
-  "quando": "2027-01-01T03:24:18.664Z",
-  "esito": "errore: raccolta incompleta (bnm, pagina 59): riprenderà alla prossima esecuzione",
-  "ultimo_ok": "2026-12-29T03:17:17.870Z"
+  "quando": "2027-01-02T03:16:41.492Z",
+  "esito": "ok",
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "libfond": {
   "quando": "2027-01-02T02:58:51.697Z",
@@ -195,9 +195,9 @@
   "ultimo_ok": "2027-01-02T02:58:51.697Z"
  },
  "lipsia": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "loc": {
   "quando": "2027-01-01T03:46:42.580Z",
@@ -255,9 +255,9 @@
   "ultimo_ok": "2027-01-01T05:47:05.545Z"
  },
  "nlg": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "ok",
-  "ultimo_ok": "2027-01-01T03:24:18.664Z"
+  "ultimo_ok": "2027-01-02T03:16:41.492Z"
  },
  "nli": {
   "quando": "2027-01-01T05:47:05.545Z",
@@ -280,7 +280,7 @@
   "ultimo_ok": "2027-01-01T05:47:05.545Z"
  },
  "onb": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "errore: ricerca di ÖNB Digital non leggibile (HTTP 403, da 0)",
   "ultimo_ok": "2026-11-21T10:47:39.517Z"
  },
@@ -350,7 +350,7 @@
   "ultimo_ok": "2027-01-01T04:29:22.991Z"
  },
  "stoccarda": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "sospesa: manifesti di Marburgo non raggiungibili",
   "ultimo_ok": "2026-10-24T19:49:16.763Z"
  },
@@ -405,7 +405,7 @@
   "ultimo_ok": "2027-01-01T04:37:35.364Z"
  },
  "wolfenbuettel": {
-  "quando": "2027-01-01T03:24:18.664Z",
+  "quando": "2027-01-02T03:16:41.492Z",
   "esito": "sospesa: server iiif.hab.de non raggiungibile",
   "ultimo_ok": "2026-10-24T19:49:16.763Z"
  },
